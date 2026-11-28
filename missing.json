@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 20:39",
- "count": 39,
+ "updated_utc": "2026-11-28 21:09",
+ "count": 42,
  "matches": [
   {
    "id": 902728184,
@@ -699,6 +699,60 @@
    ],
    "markets": [
     "dc"
+   ]
+  },
+  {
+   "id": 902745136,
+   "home": "Fanatico U20",
+   "away": "Hope International U20",
+   "league": "Copa Parana U20",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:30",
+   "kickoff_utc": "2026-11-28 18:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
+   "id": 902720910,
+   "home": "Berazategui",
+   "away": "Sportivo Barracas",
+   "league": "Primera C Metropolitana",
+   "country": "Argentina",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:30",
+   "kickoff_utc": "2026-11-28 18:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902720911,
+   "home": "Canuelas",
+   "away": "Estrella del Sur Alejandro Korn",
+   "league": "Primera C Metropolitana",
+   "country": "Argentina",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:30",
+   "kickoff_utc": "2026-11-28 18:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

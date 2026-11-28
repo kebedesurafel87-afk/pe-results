@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 22:24",
- "count": 41,
+ "updated_utc": "2026-11-28 22:39",
+ "count": 43,
  "matches": [
   {
    "id": 902728184,
@@ -731,6 +731,41 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902724463,
+   "home": "Extremadura UD",
+   "away": "Cacereno",
+   "league": "Primera Division RFEF Group 1",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 23:00",
+   "kickoff_utc": "2026-11-28 20:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "3-1"
+  },
+  {
+   "id": 902744500,
+   "home": "Alianza Lima (R)",
+   "away": "Pacifico",
+   "league": "Terceira Division",
+   "country": "Peru",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 23:00",
+   "kickoff_utc": "2026-11-28 20:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 19:09",
- "count": 38,
+ "updated_utc": "2026-11-28 19:24",
+ "count": 37,
  "matches": [
   {
    "id": 902728184,
@@ -412,23 +412,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902720890,
-   "home": "FK Zemun",
-   "away": "Radnicki Kragujevas",
-   "league": "Super Liga",
-   "country": "Serbia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   },
   {

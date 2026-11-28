@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 21:09",
- "count": 42,
+ "updated_utc": "2026-11-28 21:39",
+ "count": 44,
  "matches": [
   {
    "id": 902728184,
@@ -632,24 +632,6 @@
    ]
   },
   {
-   "id": 902745354,
-   "home": "Riachao",
-   "away": "Sete de Junho EC",
-   "league": "Sergipano A3",
-   "country": "Brazil",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 21:00",
-   "kickoff_utc": "2026-11-28 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou25"
-   ]
-  },
-  {
    "id": 902743719,
    "home": "Canoneros Marina",
    "away": "Halcones Negros",
@@ -702,6 +684,24 @@
    ]
   },
   {
+   "id": 902745354,
+   "home": "Riachao",
+   "away": "Sete de Junho EC",
+   "league": "Sergipano A3",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:00",
+   "kickoff_utc": "2026-11-28 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "ou25"
+   ]
+  },
+  {
    "id": 902745136,
    "home": "Fanatico U20",
    "away": "Hope International U20",
@@ -721,24 +721,6 @@
    ]
   },
   {
-   "id": 902720910,
-   "home": "Berazategui",
-   "away": "Sportivo Barracas",
-   "league": "Primera C Metropolitana",
-   "country": "Argentina",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 21:30",
-   "kickoff_utc": "2026-11-28 18:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902720911,
    "home": "Canuelas",
    "away": "Estrella del Sur Alejandro Korn",
@@ -753,6 +735,58 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902720910,
+   "home": "Berazategui",
+   "away": "Sportivo Barracas",
+   "league": "Primera C Metropolitana",
+   "country": "Argentina",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:30",
+   "kickoff_utc": "2026-11-28 18:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902729617,
+   "home": "Union Rochefortoise",
+   "away": "Royale Union Saint-Gilloise II",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 22:00",
+   "kickoff_utc": "2026-11-28 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902731285,
+   "home": "Gualberto Villarroel",
+   "away": "Real Potosi",
+   "league": "Primera Division",
+   "country": "Bolivia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 22:00",
+   "kickoff_utc": "2026-11-28 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

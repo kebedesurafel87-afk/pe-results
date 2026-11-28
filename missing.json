@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 18:54",
- "count": 39,
+ "updated_utc": "2026-11-28 19:09",
+ "count": 38,
  "matches": [
   {
    "id": 902728184,
@@ -679,24 +679,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902734811,
-   "home": "BAI Bureh Warriors",
-   "away": "Kamboi Eagles FC",
-   "league": "Premier League",
-   "country": "Sierra Leone",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 19:15",
-   "kickoff_utc": "2026-11-28 16:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance"
    ]
   }
  ]

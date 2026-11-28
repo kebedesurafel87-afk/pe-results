@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 22:09",
- "count": 42,
+ "updated_utc": "2026-11-28 22:24",
+ "count": 41,
  "matches": [
   {
    "id": 902728184,
@@ -605,7 +605,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "btts",
     "pb_cor_ou_10_5"
    ]
@@ -683,23 +682,6 @@
    ]
   },
   {
-   "id": 902720911,
-   "home": "Canuelas",
-   "away": "Estrella del Sur Alejandro Korn",
-   "league": "Primera C Metropolitana",
-   "country": "Argentina",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 21:30",
-   "kickoff_utc": "2026-11-28 18:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902720910,
    "home": "Berazategui",
    "away": "Sportivo Barracas",
@@ -748,8 +730,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "over_under_3_5"
+    "1x2"
    ]
   }
  ]

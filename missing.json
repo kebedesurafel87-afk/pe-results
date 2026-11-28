@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 23:09",
- "count": 44,
+ "updated_utc": "2026-11-28 23:24",
+ "count": 43,
  "matches": [
   {
    "id": 902728184,
@@ -626,24 +626,6 @@
     "1x2",
     "ou25",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902743719,
-   "home": "Canoneros Marina",
-   "away": "Halcones Negros",
-   "league": "Liga Premier. Serie A",
-   "country": "Mexico",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 21:00",
-   "kickoff_utc": "2026-11-28 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
    ]
   },
   {

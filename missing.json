@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 21:54",
- "count": 44,
+ "updated_utc": "2026-11-28 22:09",
+ "count": 42,
  "matches": [
   {
    "id": 902728184,
@@ -488,25 +488,6 @@
    ]
   },
   {
-   "id": 902730907,
-   "home": "Guiseley AFC",
-   "away": "Whitby Town",
-   "league": "Northern Premier League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 18:00",
-   "kickoff_utc": "2026-11-28 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902749292,
    "home": "Barwell",
    "away": "Boston Town",
@@ -572,6 +553,24 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902730907,
+   "home": "Guiseley AFC",
+   "away": "Whitby Town",
+   "league": "Northern Premier League",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 18:00",
+   "kickoff_utc": "2026-11-28 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
    ]
   },
   {
@@ -646,23 +645,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902750256,
-   "home": "Standard Liege II",
-   "away": "R.O.C. de Charleroi-Marchienne",
-   "league": "First Amateur Division",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 21:00",
-   "kickoff_utc": "2026-11-28 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -768,23 +750,6 @@
    "markets": [
     "1x2",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902731285,
-   "home": "Gualberto Villarroel",
-   "away": "Real Potosi",
-   "league": "Primera Division",
-   "country": "Bolivia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 22:00",
-   "kickoff_utc": "2026-11-28 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   }
  ]

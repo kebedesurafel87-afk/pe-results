@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 19:54",
- "count": 37,
+ "updated_utc": "2026-11-28 20:09",
+ "count": 36,
  "matches": [
   {
    "id": 902728184,
@@ -627,25 +627,6 @@
     "1x2",
     "btts",
     "pb_cor_ou_10_5"
-   ]
-  },
-  {
-   "id": 902743754,
-   "home": "Cambuur U21",
-   "away": "Feyenoord U21",
-   "league": "League U21",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 20:00",
-   "kickoff_utc": "2026-11-28 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc"
    ]
   },
   {

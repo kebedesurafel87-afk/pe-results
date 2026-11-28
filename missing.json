@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 20:09",
- "count": 36,
+ "updated_utc": "2026-11-28 20:39",
+ "count": 39,
  "matches": [
   {
    "id": 902728184,
@@ -330,23 +330,6 @@
    ]
   },
   {
-   "id": 902744538,
-   "home": "Aarau U19",
-   "away": "Luzern U19",
-   "league": "U19 Championship",
-   "country": "Switzerland",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902741057,
    "home": "VFB Oldenburg",
    "away": "SV Todesfelde",
@@ -646,6 +629,76 @@
     "1x2",
     "ou25",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902745354,
+   "home": "Riachao",
+   "away": "Sete de Junho EC",
+   "league": "Sergipano A3",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:00",
+   "kickoff_utc": "2026-11-28 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "ou25"
+   ]
+  },
+  {
+   "id": 902743719,
+   "home": "Canoneros Marina",
+   "away": "Halcones Negros",
+   "league": "Liga Premier. Serie A",
+   "country": "Mexico",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:00",
+   "kickoff_utc": "2026-11-28 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902750256,
+   "home": "Standard Liege II",
+   "away": "R.O.C. de Charleroi-Marchienne",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:00",
+   "kickoff_utc": "2026-11-28 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902745629,
+   "home": "Atletico Goianiense U20",
+   "away": "Goias EC U20",
+   "league": "Copa Goias U20",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 21:00",
+   "kickoff_utc": "2026-11-28 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

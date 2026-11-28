@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-28 19:39",
+ "updated_utc": "2026-11-28 19:54",
  "count": 37,
  "matches": [
   {
@@ -488,23 +488,6 @@
    ]
   },
   {
-   "id": 902738677,
-   "home": "Juventude Evora",
-   "away": "Santa Clara B",
-   "league": "Campeonato de Portugal",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 17:00",
-   "kickoff_utc": "2026-11-28 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902729543,
    "home": "Anstey Nomads",
    "away": "Stratford Town",
@@ -536,7 +519,6 @@
     "ft"
    ],
    "markets": [
-    "over_under_1_5",
     "pbx_1x2_10m"
    ]
   },
@@ -664,6 +646,25 @@
     "1x2",
     "3_way",
     "dc"
+   ]
+  },
+  {
+   "id": 902722052,
+   "home": "Holywell",
+   "away": "Llandudno",
+   "league": "Premier League",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-11-28 20:15",
+   "kickoff_utc": "2026-11-28 17:15",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "ou25",
+    "over_under_2_5"
    ]
   }
  ]

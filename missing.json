@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 15:25",
- "count": 37,
+ "updated_utc": "2026-11-29 15:41",
+ "count": 42,
  "matches": [
   {
    "id": 902728184,
@@ -510,7 +510,6 @@
    "markets": [
     "1x2",
     "btts",
-    "dc",
     "over_under_1_5"
    ]
   },
@@ -566,39 +565,7 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902750261,
-   "home": "Kedus Giorgis",
-   "away": "Wolaita Dicha",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 15:30",
-   "kickoff_utc": "2026-11-29 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_1_0",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_iou_t1_h2_0_5",
-    "pbx_rtg_1_5",
-    "pbx_sbh_t2",
-    "pbx_tsg_t2_h1"
    ]
   },
   {
@@ -695,7 +662,117 @@
    "markets": [
     "1x2",
     "btts",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902744225,
+   "home": "Drochtersen-Assel",
+   "away": "Hamburger SV II",
+   "league": "Regionalliga Nord",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:00",
+   "kickoff_utc": "2026-11-29 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902751075,
+   "home": "Bench Maji Buna FC",
+   "away": "Nib FC",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:00",
+   "kickoff_utc": "2026-11-29 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
     "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902750566,
+   "home": "Winterthur (W)",
+   "away": "FC Ostermundigen (W)",
+   "league": "Nationalliga B Women",
+   "country": "Switzerland",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:00",
+   "kickoff_utc": "2026-11-29 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902744227,
+   "home": "Phonix Lubeck",
+   "away": "Kickers Emden",
+   "league": "Regionalliga Nord",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:00",
+   "kickoff_utc": "2026-11-29 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902749206,
+   "home": "Imigresen FC",
+   "away": "Kuala Lumpur City",
+   "league": "Super League",
+   "country": "Malaysia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:00",
+   "kickoff_utc": "2026-11-29 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "btts",
+    "ou35"
+   ]
+  },
+  {
+   "id": 902744226,
+   "home": "St Pauli II",
+   "away": "Hannover 96 2",
+   "league": "Regionalliga Nord",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:00",
+   "kickoff_utc": "2026-11-29 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
     "over_under_1_5"
    ]
   }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 21:41",
- "count": 51,
+ "updated_utc": "2026-11-29 21:56",
+ "count": 50,
  "matches": [
   {
    "id": 902728184,
@@ -862,25 +862,6 @@
    "markets": [
     "1x2",
     "dc"
-   ]
-  },
-  {
-   "id": 902752648,
-   "home": "Toluca U19",
-   "away": "Pachuca U19",
-   "league": "Liga MX U19",
-   "country": "Mexico",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 20:30",
-   "kickoff_utc": "2026-11-29 17:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_2_5"
    ]
   },
   {

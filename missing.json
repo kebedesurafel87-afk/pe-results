@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 15:56",
- "count": 43,
+ "updated_utc": "2026-11-29 16:11",
+ "count": 52,
  "matches": [
   {
    "id": 902728184,
@@ -799,6 +799,169 @@
     "over_under_4_5",
     "pbx_dc_h2",
     "pbx_weh"
+   ]
+  },
+  {
+   "id": 902748519,
+   "home": "PSG U19",
+   "away": "Rouen U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902748512,
+   "home": "Lens U19",
+   "away": "USL Dunkerque U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts"
+   ]
+  },
+  {
+   "id": 902748510,
+   "home": "Amiens U19",
+   "away": "Orleans U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts"
+   ]
+  },
+  {
+   "id": 902748508,
+   "home": "Chartres U19",
+   "away": "Valenciennes U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts"
+   ]
+  },
+  {
+   "id": 902717151,
+   "home": "Banik Ostrava B",
+   "away": "SK Kladno",
+   "league": "2nd League",
+   "country": "Czech Republic",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts",
+    "dc",
+    "double_chance",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902741049,
+   "home": "USD Casatese",
+   "away": "Pontedera",
+   "league": "Serie D",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902748509,
+   "home": "Dijon U19",
+   "away": "Sochaux U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "btts",
+    "dc"
+   ]
+  },
+  {
+   "id": 902748516,
+   "home": "Versailles U19",
+   "away": "Quevilly U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts"
+   ]
+  },
+  {
+   "id": 902748511,
+   "home": "Stade de Reims U19",
+   "away": "Metz U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

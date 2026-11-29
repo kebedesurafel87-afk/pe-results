@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 15:41",
- "count": 42,
+ "updated_utc": "2026-11-29 15:56",
+ "count": 43,
  "matches": [
   {
    "id": 902728184,
@@ -661,8 +661,7 @@
    ],
    "markets": [
     "1x2",
-    "btts",
-    "over_under_1_5"
+    "btts"
    ]
   },
   {
@@ -774,6 +773,32 @@
    "markets": [
     "1x2",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902751943,
+   "home": "Botev Vratsa",
+   "away": "Ludogorets",
+   "league": "First Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:15",
+   "kickoff_utc": "2026-11-29 13:15",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "halftime_fulltime",
+    "handicap_hcp_0_1",
+    "over_under_1_5",
+    "over_under_4_5",
+    "pbx_dc_h2",
+    "pbx_weh"
    ]
   }
  ]

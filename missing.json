@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 15:10",
+ "updated_utc": "2026-11-29 15:25",
  "count": 37,
  "matches": [
   {
@@ -224,7 +224,6 @@
     "1x2",
     "competitor2_total_0_5",
     "dc",
-    "over_under_1_5",
     "pbx_1x2_10m"
    ]
   },
@@ -677,8 +676,7 @@
    ],
    "markets": [
     "1x2",
-    "dc",
-    "ou25"
+    "dc"
    ]
   },
   {

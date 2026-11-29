@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 14:25",
+ "updated_utc": "2026-11-29 14:40",
  "count": 32,
  "matches": [
   {
@@ -510,7 +510,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "competitor1_over_under_0_5",
     "dc",
     "ou35"
@@ -576,20 +575,22 @@
    ]
   },
   {
-   "id": 902746882,
-   "home": "Deportivo Alaves III",
-   "away": "Durango",
-   "league": "Tercera Div. RFEF Group 4",
-   "country": "Spain",
+   "id": 902751466,
+   "home": "Borac Cacak",
+   "away": "FK Dubocica",
+   "league": "First League",
+   "country": "Serbia",
    "sport": "football",
-   "kickoff_eat": "2026-11-29 14:30",
-   "kickoff_utc": "2026-11-29 11:30",
+   "kickoff_eat": "2026-11-29 14:59",
+   "kickoff_utc": "2026-11-29 11:59",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "1x2"
+    "1x2",
+    "dc",
+    "over_under_1_5"
    ]
   }
  ]

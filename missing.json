@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 00:39",
+ "updated_utc": "2026-11-29 02:09",
  "count": 26,
  "matches": [
   {
@@ -447,15 +447,15 @@
    "sport": "football",
    "kickoff_eat": "2026-11-28 23:30",
    "kickoff_utc": "2026-11-28 20:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "dc",
     "pb_cor_ou_8_5"
-   ]
+   ],
+   "stored_ft": "1-1"
   },
   {
    "id": 902743720,

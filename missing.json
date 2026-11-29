@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 16:26",
- "count": 52,
+ "updated_utc": "2026-11-29 16:41",
+ "count": 62,
  "matches": [
   {
    "id": 902728184,
@@ -511,23 +511,6 @@
    ]
   },
   {
-   "id": 902718884,
-   "home": "Rekord Bielsko-Biala",
-   "away": "KS Lechia Zielona Gora",
-   "league": "2nd League",
-   "country": "Poland",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 14:00",
-   "kickoff_utc": "2026-11-29 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts"
-   ]
-  },
-  {
    "id": 902712006,
    "home": "Volendam",
    "away": "Eindhoven",
@@ -561,7 +544,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "over_under_1_5"
    ]
   },
@@ -618,7 +600,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc"
    ]
   },
@@ -654,8 +635,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "btts"
+    "1x2"
    ]
   },
   {
@@ -875,11 +855,9 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "btts",
     "dc",
-    "double_chance",
-    "over_under_1_5"
+    "double_chance"
    ]
   },
   {
@@ -948,6 +926,276 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902712323,
+   "home": "IF Elfsborg",
+   "away": "Gais",
+   "league": "Allsvenskan",
+   "country": "Sweden",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pbx_1x2_15m",
+    "pbx_ou_0_15_0_5"
+   ]
+  },
+  {
+   "id": 902712617,
+   "home": "HNK Gorica",
+   "away": "NK Dinamo Zagreb",
+   "league": "HNL",
+   "country": "Croatia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1x2",
+    "3_way_over_under_1_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_1_5",
+    "competitor2_total_3_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_2_5",
+    "over_under_2_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_ou_t1_1_5",
+    "pb_cor_ou_t1_2_5",
+    "pbx_rtgnlo_t2_2_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902714294,
+   "home": "Degerfors",
+   "away": "Orgryte Gothenburg",
+   "league": "Allsvenskan",
+   "country": "Sweden",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "ou35",
+    "over_under_2_5",
+    "pbx_1x2_15m",
+    "pbx_ou_0_15_0_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902718890,
+   "home": "Goteborg",
+   "away": "Sirius",
+   "league": "Allsvenskan",
+   "country": "Sweden",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "ou35",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902714296,
+   "home": "Vasteras",
+   "away": "Hammarby IF",
+   "league": "Allsvenskan",
+   "country": "Sweden",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "3_way_over_under_1_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_3_5",
+    "dc",
+    "double_chance",
+    "ou35",
+    "over_under_2_5",
+    "pb_cor_ou_t1_4_5"
+   ]
+  },
+  {
+   "id": 902714295,
+   "home": "Kalmar FF",
+   "away": "AIK",
+   "league": "Allsvenskan",
+   "country": "Sweden",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "ou35",
+    "over_under_2_5",
+    "pbx_1x2_15m"
+   ]
+  },
+  {
+   "id": 902712324,
+   "home": "Felgueiras 1932",
+   "away": "Porto II",
+   "league": "Segunda Division",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_competitor1_over_under_0_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "handicap_hcp_0_2",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902718413,
+   "home": "Spartak Kostroma",
+   "away": "Chelyabinsk",
+   "league": "1st Division",
+   "country": "Russia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "double_chance",
+    "over_under_2_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902737520,
+   "home": "Biellesse",
+   "away": "Fezzanese",
+   "league": "Serie D",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902748514,
+   "home": "Nice U19",
+   "away": "Beziers U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902750565,
+   "home": "Oud-Heverlee Leuven II",
+   "away": "RFC Mandel United",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:00",
+   "kickoff_utc": "2026-11-29 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "pbx_dc_h2"
    ]
   }
  ]

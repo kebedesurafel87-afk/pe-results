@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 10:55",
+ "updated_utc": "2026-11-29 11:40",
  "count": 27,
  "matches": [
   {
@@ -369,23 +369,6 @@
    ]
   },
   {
-   "id": 902720910,
-   "home": "Berazategui",
-   "away": "Sportivo Barracas",
-   "league": "Primera C Metropolitana",
-   "country": "Argentina",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 21:30",
-   "kickoff_utc": "2026-11-28 18:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902745136,
    "home": "Fanatico U20",
    "away": "Hope International U20",
@@ -489,6 +472,23 @@
    ],
    "markets": [
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902744197,
+   "home": "VUE Nay Pyi Taw",
+   "away": "Junior Lions",
+   "league": "League 2",
+   "country": "Myanmar",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 12:00",
+   "kickoff_utc": "2026-11-29 09:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

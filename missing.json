@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 14:10",
- "count": 33,
+ "updated_utc": "2026-11-29 14:25",
+ "count": 32,
  "matches": [
   {
    "id": 902728184,
@@ -513,8 +513,7 @@
     "both_teams_to_score",
     "competitor1_over_under_0_5",
     "dc",
-    "ou35",
-    "pbx_ou_0_15_0_5"
+    "ou35"
    ]
   },
   {
@@ -574,28 +573,6 @@
     "dc",
     "double_chance",
     "pb_cor_ou_3w_10"
-   ]
-  },
-  {
-   "id": 902712015,
-   "home": "Arda",
-   "away": "CSKA 1948 Sofia",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 14:30",
-   "kickoff_utc": "2026-11-29 11:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "competitor1_over_under_0_5",
-    "dc",
-    "halftime_fulltime",
-    "over_under_1_5"
    ]
   },
   {

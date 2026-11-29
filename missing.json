@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 16:11",
+ "updated_utc": "2026-11-29 16:26",
  "count": 52,
  "matches": [
   {
@@ -484,11 +484,9 @@
    "kickoff_utc": "2026-11-29 10:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "3_way",
     "dc"
@@ -509,7 +507,6 @@
    ],
    "markets": [
     "1x2",
-    "btts",
     "over_under_1_5"
    ]
   },
@@ -602,7 +599,6 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "over_under_1_5"
    ]
   },
@@ -617,11 +613,9 @@
    "kickoff_utc": "2026-11-29 12:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -693,11 +687,9 @@
    "kickoff_utc": "2026-11-29 13:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "dc",
     "double_chance"
@@ -832,8 +824,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "btts"
+    "1x2"
    ]
   },
   {
@@ -850,8 +841,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "btts"
+    "1x2"
    ]
   },
   {
@@ -868,8 +858,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "btts"
+    "1x2"
    ]
   },
   {
@@ -894,24 +883,6 @@
    ]
   },
   {
-   "id": 902741049,
-   "home": "USD Casatese",
-   "away": "Pontedera",
-   "league": "Serie D",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902748509,
    "home": "Dijon U19",
    "away": "Sochaux U19",
@@ -925,7 +896,6 @@
     "ft"
    ],
    "markets": [
-    "btts",
     "dc"
    ]
   },
@@ -943,8 +913,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "btts"
+    "1x2"
    ]
   },
   {
@@ -956,6 +925,23 @@
    "sport": "football",
    "kickoff_eat": "2026-11-29 16:30",
    "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902749186,
+   "home": "Ibri",
+   "away": "Al Shabab Sib",
+   "league": "Sultan Cup",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:55",
+   "kickoff_utc": "2026-11-29 13:55",
    "status": "no_result",
    "needs": [
     "ft"

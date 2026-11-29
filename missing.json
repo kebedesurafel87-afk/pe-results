@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 13:10",
- "count": 28,
+ "updated_utc": "2026-11-29 13:25",
+ "count": 27,
  "matches": [
   {
    "id": 902728184,
@@ -471,8 +471,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc"
+    "1x2"
    ]
   },
   {
@@ -494,23 +493,6 @@
     "1x2",
     "3_way",
     "dc"
-   ]
-  },
-  {
-   "id": 902746901,
-   "home": "Tainan City",
-   "away": "New Taipei Hangyuan FC",
-   "league": "Premier League",
-   "country": "Chinese Taipei",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 13:30",
-   "kickoff_utc": "2026-11-29 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   }
  ]

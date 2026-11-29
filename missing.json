@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 18:41",
+ "updated_utc": "2026-11-29 18:56",
  "count": 50,
  "matches": [
   {
@@ -693,23 +693,6 @@
    ]
   },
   {
-   "id": 902748519,
-   "home": "PSG U19",
-   "away": "Rouen U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902748510,
    "home": "Amiens U19",
    "away": "Orleans U19",
@@ -744,6 +727,23 @@
    ]
   },
   {
+   "id": 902748519,
+   "home": "PSG U19",
+   "away": "Rouen U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
    "id": 902717151,
    "home": "Banik Ostrava B",
    "away": "SK Kladno",
@@ -757,8 +757,7 @@
     "ft"
    ],
    "markets": [
-    "btts",
-    "dc"
+    "btts"
    ]
   },
   {
@@ -821,6 +820,24 @@
    ]
   },
   {
+   "id": 902748224,
+   "home": "Heart of Lions",
+   "away": "Vision FC (GHA)",
+   "league": "Premier League",
+   "country": "Ghana",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 18:00",
+   "kickoff_utc": "2026-11-29 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
    "id": 902751076,
    "home": "Sululta Ketema",
    "away": "Shashemene Kenema FC",
@@ -835,7 +852,6 @@
    ],
    "markets": [
     "both_teams_to_score",
-    "dc",
     "double_chance",
     "over_under_1_5"
    ]
@@ -854,26 +870,7 @@
     "ft"
    ],
    "markets": [
-    "btts",
-    "dc"
-   ]
-  },
-  {
-   "id": 902748224,
-   "home": "Heart of Lions",
-   "away": "Vision FC (GHA)",
-   "league": "Premier League",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:00",
-   "kickoff_utc": "2026-11-29 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
+    "btts"
    ]
   },
   {

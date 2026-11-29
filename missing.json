@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 13:25",
- "count": 27,
+ "updated_utc": "2026-11-29 13:40",
+ "count": 31,
  "matches": [
   {
    "id": 902728184,
@@ -493,6 +493,83 @@
     "1x2",
     "3_way",
     "dc"
+   ]
+  },
+  {
+   "id": 902751127,
+   "home": "Costa Adeje Tenerife B (W)",
+   "away": "Real Sociedad II (W)",
+   "league": "Primera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 14:00",
+   "kickoff_utc": "2026-11-29 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902716422,
+   "home": "Kryvbas Kryvyi Rih",
+   "away": "Veres Rivne",
+   "league": "Premier League",
+   "country": "Ukraine",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 14:00",
+   "kickoff_utc": "2026-11-29 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "ou35",
+    "pbx_ou_0_15_0_5"
+   ]
+  },
+  {
+   "id": 902748517,
+   "home": "Saint-Etienne U19",
+   "away": "Gazelec Ajaccio U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 14:00",
+   "kickoff_utc": "2026-11-29 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902718884,
+   "home": "Rekord Bielsko-Biala",
+   "away": "KS Lechia Zielona Gora",
+   "league": "2nd League",
+   "country": "Poland",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 14:00",
+   "kickoff_utc": "2026-11-29 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "btts"
    ]
   }
  ]

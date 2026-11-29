@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 13:40",
- "count": 31,
+ "updated_utc": "2026-11-29 13:55",
+ "count": 32,
  "matches": [
   {
    "id": 902728184,
@@ -496,24 +496,6 @@
    ]
   },
   {
-   "id": 902751127,
-   "home": "Costa Adeje Tenerife B (W)",
-   "away": "Real Sociedad II (W)",
-   "league": "Primera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 14:00",
-   "kickoff_utc": "2026-11-29 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902716422,
    "home": "Kryvbas Kryvyi Rih",
    "away": "Veres Rivne",
@@ -570,6 +552,80 @@
    ],
    "markets": [
     "btts"
+   ]
+  },
+  {
+   "id": 902619943,
+   "home": "ADO Den Haag",
+   "away": "Utrecht",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 14:15",
+   "kickoff_utc": "2026-11-29 11:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_1_5",
+    "2nd_half_over_under_2_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_10",
+    "pb_cor_ou_3w_9",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pbx_1x2_10m",
+    "pbx_1x2_15m",
+    "pbx_dc_30m",
+    "pbx_ou_0_15_0_5"
+   ],
+   "stored_ft": "3-4"
+  },
+  {
+   "id": 902712006,
+   "home": "Volendam",
+   "away": "Eindhoven",
+   "league": "Eerste Divisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 14:15",
+   "kickoff_utc": "2026-11-29 11:15",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "pb_cor_ou_3w_10"
    ]
   }
  ]

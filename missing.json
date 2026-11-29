@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 20:56",
+ "updated_utc": "2026-11-29 21:26",
  "count": 51,
  "matches": [
   {
@@ -772,27 +772,7 @@
    "markets": [
     "1x2",
     "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "competitor2_total_2_5",
-    "double_chance"
-   ]
-  },
-  {
-   "id": 902724995,
-   "home": "FC Atert Bissen",
-   "away": "Differdange 03",
-   "league": "Premier league",
-   "country": "Luxembourg",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:00",
-   "kickoff_utc": "2026-11-29 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou25"
+    "competitor2_total_2_5"
    ]
   },
   {
@@ -811,6 +791,23 @@
    "markets": [
     "1x2",
     "dc"
+   ]
+  },
+  {
+   "id": 902724995,
+   "home": "FC Atert Bissen",
+   "away": "Differdange 03",
+   "league": "Premier league",
+   "country": "Luxembourg",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 18:00",
+   "kickoff_utc": "2026-11-29 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 19:41",
+ "updated_utc": "2026-11-29 19:56",
  "count": 49,
  "matches": [
   {
@@ -222,7 +222,6 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "pbx_1x2_10m"
    ]
   },
@@ -505,7 +504,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "dc"
    ]
   },
@@ -683,7 +681,6 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "double_chance",
     "halftime_fulltime",
     "handicap_hcp_0_1",
@@ -795,7 +792,6 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "ou25"
    ]
   },

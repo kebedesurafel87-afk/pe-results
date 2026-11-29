@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 18:11",
- "count": 56,
+ "updated_utc": "2026-11-29 18:26",
+ "count": 49,
  "matches": [
   {
    "id": 902728184,
@@ -689,8 +689,7 @@
     "double_chance",
     "halftime_fulltime",
     "handicap_hcp_0_1",
-    "over_under_1_5",
-    "over_under_4_5"
+    "over_under_1_5"
    ]
   },
   {
@@ -763,108 +762,6 @@
    ]
   },
   {
-   "id": 902748509,
-   "home": "Dijon U19",
-   "away": "Sochaux U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
-   "id": 902748508,
-   "home": "Chartres U19",
-   "away": "Valenciennes U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902748516,
-   "home": "Versailles U19",
-   "away": "Quevilly U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902748511,
-   "home": "Stade de Reims U19",
-   "away": "Metz U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902748514,
-   "home": "Nice U19",
-   "away": "Beziers U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 17:00",
-   "kickoff_utc": "2026-11-29 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902748513,
-   "home": "Montfermeil FC U19",
-   "away": "Lyon U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 17:30",
-   "kickoff_utc": "2026-11-29 14:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902752425,
    "home": "CD Parquesol CF (W)",
    "away": "Capiscol (W)",
@@ -920,8 +817,7 @@
    "markets": [
     "1x2",
     "dc",
-    "ou25",
-    "ou35"
+    "ou25"
    ]
   },
   {
@@ -995,23 +891,6 @@
    ],
    "markets": [
     "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902751717,
-   "home": "Stella",
-   "away": "Korhogo",
-   "league": "League 1",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:30",
-   "kickoff_utc": "2026-11-29 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
     "dc"
    ]
   }

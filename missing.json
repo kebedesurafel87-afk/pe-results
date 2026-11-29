@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 18:56",
- "count": 50,
+ "updated_utc": "2026-11-29 19:11",
+ "count": 48,
  "matches": [
   {
    "id": 902728184,
@@ -761,23 +761,6 @@
    ]
   },
   {
-   "id": 902752425,
-   "home": "CD Parquesol CF (W)",
-   "away": "Capiscol (W)",
-   "league": "Tercera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 17:45",
-   "kickoff_utc": "2026-11-29 14:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902712014,
    "home": "Septemvri Sofia",
    "away": "Levski Sofia",
@@ -889,24 +872,6 @@
    "markets": [
     "1x2",
     "dc"
-   ]
-  },
-  {
-   "id": 902748214,
-   "home": "Colombe du Dja et Lobo",
-   "away": "Canon de Yaounde",
-   "league": "Elite One",
-   "country": "Cameroon",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 19:00",
-   "kickoff_utc": "2026-11-29 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
    ]
   }
  ]

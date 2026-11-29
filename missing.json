@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 14:40",
- "count": 32,
+ "updated_utc": "2026-11-29 15:10",
+ "count": 37,
  "matches": [
   {
    "id": 902728184,
@@ -496,26 +496,6 @@
    ]
   },
   {
-   "id": 902716422,
-   "home": "Kryvbas Kryvyi Rih",
-   "away": "Veres Rivne",
-   "league": "Premier League",
-   "country": "Ukraine",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 14:00",
-   "kickoff_utc": "2026-11-29 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "competitor1_over_under_0_5",
-    "dc",
-    "ou35"
-   ]
-  },
-  {
    "id": 902748517,
    "home": "Saint-Etienne U19",
    "away": "Gazelec Ajaccio U19",
@@ -563,15 +543,13 @@
    "kickoff_utc": "2026-11-29 11:15",
    "status": "no_result",
    "needs": [
-    "corners",
     "ft"
    ],
    "markets": [
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
-    "pb_cor_ou_3w_10"
+    "double_chance"
    ]
   },
   {
@@ -589,6 +567,136 @@
    ],
    "markets": [
     "1x2",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902750261,
+   "home": "Kedus Giorgis",
+   "away": "Wolaita Dicha",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 15:30",
+   "kickoff_utc": "2026-11-29 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_iou_t1_h2_0_5",
+    "pbx_rtg_1_5",
+    "pbx_sbh_t2",
+    "pbx_tsg_t2_h1"
+   ]
+  },
+  {
+   "id": 902717152,
+   "home": "Vlasim",
+   "away": "Karvina",
+   "league": "2nd League",
+   "country": "Czech Republic",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 15:30",
+   "kickoff_utc": "2026-11-29 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902718639,
+   "home": "Etar 1924 Veliko Tarnovo",
+   "away": "Nesebar",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 15:30",
+   "kickoff_utc": "2026-11-29 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902718640,
+   "home": "Spartak Pleven",
+   "away": "Yantra Gabrovo",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 15:30",
+   "kickoff_utc": "2026-11-29 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc"
+   ]
+  },
+  {
+   "id": 902744224,
+   "home": "Bremer",
+   "away": "Lubeck",
+   "league": "Regionalliga Nord",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 15:30",
+   "kickoff_utc": "2026-11-29 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou25"
+   ]
+  },
+  {
+   "id": 902718638,
+   "home": "Ludogorets II",
+   "away": "Rilski Sportist",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 15:30",
+   "kickoff_utc": "2026-11-29 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts",
     "dc",
     "over_under_1_5"
    ]

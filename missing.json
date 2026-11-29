@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 17:11",
- "count": 53,
+ "updated_utc": "2026-11-29 17:26",
+ "count": 51,
  "matches": [
   {
    "id": 902728184,
@@ -506,8 +506,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "over_under_1_5"
+    "1x2"
    ]
   },
   {
@@ -527,23 +526,6 @@
     "1x2",
     "both_teams_to_score",
     "dc"
-   ]
-  },
-  {
-   "id": 902751466,
-   "home": "Borac Cacak",
-   "away": "FK Dubocica",
-   "league": "First League",
-   "country": "Serbia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 14:59",
-   "kickoff_utc": "2026-11-29 11:59",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
    ]
   },
   {
@@ -637,25 +619,6 @@
    ]
   },
   {
-   "id": 902751075,
-   "home": "Bench Maji Buna FC",
-   "away": "Nib FC",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:00",
-   "kickoff_utc": "2026-11-29 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance"
-   ]
-  },
-  {
    "id": 902744225,
    "home": "Drochtersen-Assel",
    "away": "Hamburger SV II",
@@ -671,24 +634,6 @@
    "markets": [
     "1x2",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902750566,
-   "home": "Winterthur (W)",
-   "away": "FC Ostermundigen (W)",
-   "league": "Nationalliga B Women",
-   "country": "Switzerland",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:00",
-   "kickoff_utc": "2026-11-29 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_3_5"
    ]
   },
   {
@@ -787,11 +732,11 @@
    ]
   },
   {
-   "id": 902748512,
-   "home": "Lens U19",
-   "away": "USL Dunkerque U19",
-   "league": "League U19",
-   "country": "France",
+   "id": 902717151,
+   "home": "Banik Ostrava B",
+   "away": "SK Kladno",
+   "league": "2nd League",
+   "country": "Czech Republic",
    "sport": "football",
    "kickoff_eat": "2026-11-29 16:30",
    "kickoff_utc": "2026-11-29 13:30",
@@ -800,7 +745,9 @@
     "ft"
    ],
    "markets": [
-    "1x2"
+    "btts",
+    "dc",
+    "double_chance"
    ]
   },
   {
@@ -821,9 +768,9 @@
    ]
   },
   {
-   "id": 902748508,
-   "home": "Chartres U19",
-   "away": "Valenciennes U19",
+   "id": 902748512,
+   "home": "Lens U19",
+   "away": "USL Dunkerque U19",
    "league": "League U19",
    "country": "France",
    "sport": "football",
@@ -835,25 +782,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902717151,
-   "home": "Banik Ostrava B",
-   "away": "SK Kladno",
-   "league": "2nd League",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts",
-    "dc",
-    "double_chance"
    ]
   },
   {
@@ -871,6 +799,23 @@
    ],
    "markets": [
     "dc"
+   ]
+  },
+  {
+   "id": 902748508,
+   "home": "Chartres U19",
+   "away": "Valenciennes U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 16:30",
+   "kickoff_utc": "2026-11-29 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   },
   {
@@ -956,6 +901,23 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902752425,
+   "home": "CD Parquesol CF (W)",
+   "away": "Capiscol (W)",
+   "league": "Tercera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 17:45",
+   "kickoff_utc": "2026-11-29 14:45",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

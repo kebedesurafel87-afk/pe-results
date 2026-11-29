@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-28 23:24",
- "count": 43,
+ "updated_utc": "2026-11-29 00:09",
+ "count": 25,
  "matches": [
   {
    "id": 902728184,
@@ -156,23 +156,6 @@
    ]
   },
   {
-   "id": 902743558,
-   "home": "Slavia Prague III",
-   "away": "Sparta Prague B",
-   "league": "3rd League",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 12:15",
-   "kickoff_utc": "2026-11-28 09:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902737772,
    "home": "Binh Minh Saigon",
    "away": "B.Binh Duong",
@@ -222,179 +205,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902741061,
-   "home": "1. FC Bocholt",
-   "away": "Hilden",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "double_chance",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902741063,
-   "home": "SG Wattenscheid 09",
-   "away": "Ssg Bergisch Gladbach 09",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902741064,
-   "home": "SC Wiedenbrück 2000",
-   "away": "Koln II",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902744248,
-   "home": "Rodinghausen",
-   "away": "Borussia Monchengladbach II",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902741056,
-   "home": "FSV Schoningen",
-   "away": "Werder Bremen II",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902741557,
-   "home": "TSV Steinbach",
-   "away": "Sandhausen",
-   "league": "Regionalliga Sudwest",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902741057,
-   "home": "VFB Oldenburg",
-   "away": "SV Todesfelde",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902741054,
-   "home": "Eimsbutteler",
-   "away": "Eintracht Norderstedt",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902714324,
-   "home": "Ansbach",
-   "away": "Memmingen",
-   "league": "Regionalliga Bayern",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902741055,
-   "home": "Weiche Flensburg",
-   "away": "HSC Hannover",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:00",
-   "kickoff_utc": "2026-11-28 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -454,40 +264,6 @@
    ]
   },
   {
-   "id": 902741058,
-   "home": "SV Atlas Delmenhorst",
-   "away": "SSV Jeddeloh",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 17:00",
-   "kickoff_utc": "2026-11-28 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902726585,
-   "home": "Harrogate Town",
-   "away": "Yeovil Town",
-   "league": "National League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 18:00",
-   "kickoff_utc": "2026-11-28 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "pbx_1x2_10m"
-   ]
-  },
-  {
    "id": 902749292,
    "home": "Barwell",
    "away": "Boston Town",
@@ -522,58 +298,6 @@
    ]
   },
   {
-   "id": 902729543,
-   "home": "Anstey Nomads",
-   "away": "Stratford Town",
-   "league": "Southern Premier League Central",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 18:00",
-   "kickoff_utc": "2026-11-28 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "pbx_iou_t1_h1_0_5"
-   ]
-  },
-  {
-   "id": 902729554,
-   "home": "Plymouth Parkway",
-   "away": "Sholing",
-   "league": "Southern Premier League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 18:00",
-   "kickoff_utc": "2026-11-28 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902730907,
-   "home": "Guiseley AFC",
-   "away": "Whitby Town",
-   "league": "Northern Premier League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 18:00",
-   "kickoff_utc": "2026-11-28 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902741882,
    "home": "Montpellier U19",
    "away": "Olympique Rovenain U19",
@@ -588,25 +312,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902706259,
-   "home": "Emmen",
-   "away": "Helmond Sport",
-   "league": "Eerste Divisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 18:30",
-   "kickoff_utc": "2026-11-28 15:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "btts",
-    "pb_cor_ou_10_5"
    ]
   },
   {
@@ -696,23 +401,6 @@
    "markets": [
     "1x2",
     "dc"
-   ]
-  },
-  {
-   "id": 902729617,
-   "home": "Union Rochefortoise",
-   "away": "Royale Union Saint-Gilloise II",
-   "league": "First Amateur Division",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 22:00",
-   "kickoff_utc": "2026-11-28 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {

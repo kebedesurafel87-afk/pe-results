@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 19:56",
- "count": 49,
+ "updated_utc": "2026-11-29 20:11",
+ "count": 51,
  "matches": [
   {
    "id": 902728184,
@@ -876,15 +876,53 @@
    "sport": "football",
    "kickoff_eat": "2026-11-29 20:00",
    "kickoff_utc": "2026-11-29 17:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
     "1st_half_3_way",
     "1x2",
     "ou15"
+   ],
+   "stored_ft": "4-0"
+  },
+  {
+   "id": 902752620,
+   "home": "Pumas UNAM U19",
+   "away": "Monterrey U19",
+   "league": "Liga MX U19",
+   "country": "Mexico",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 20:30",
+   "kickoff_utc": "2026-11-29 17:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902752648,
+   "home": "Toluca U19",
+   "away": "Pachuca U19",
+   "league": "Liga MX U19",
+   "country": "Mexico",
+   "sport": "football",
+   "kickoff_eat": "2026-11-29 20:30",
+   "kickoff_utc": "2026-11-29 17:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_2_5"
    ]
   }
  ]

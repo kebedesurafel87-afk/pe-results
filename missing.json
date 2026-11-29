@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29 10:40",
+ "updated_utc": "2026-11-29 10:55",
  "count": 27,
  "matches": [
   {
@@ -488,8 +488,7 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "over_under_2_5"
+    "both_teams_to_score"
    ]
   }
  ]

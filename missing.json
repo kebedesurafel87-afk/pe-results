@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 11:40",
- "count": 27,
+ "updated_utc": "2026-11-29 12:10",
+ "count": 26,
  "matches": [
   {
    "id": 902728184,
@@ -455,23 +455,6 @@
    ],
    "markets": [
     "dc"
-   ]
-  },
-  {
-   "id": 902748210,
-   "home": "Al Ansar U20",
-   "away": "Safa Beirut U20",
-   "league": "Lebanon U20 League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 11:00",
-   "kickoff_utc": "2026-11-29 08:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
    ]
   },
   {

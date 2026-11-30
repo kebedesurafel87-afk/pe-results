@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-30 12:42",
- "count": 17,
+ "updated_utc": "2026-11-30 13:12",
+ "count": 18,
  "matches": [
   {
    "id": 902728184,
@@ -300,7 +300,6 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "both_teams_to_score",
     "dc",
     "double_chance",
     "over_under_2_5"
@@ -328,6 +327,32 @@
     "handicap_hcp_1_0",
     "over_under_2_5",
     "pbx_hsh"
+   ]
+  },
+  {
+   "id": 902754738,
+   "home": "Debre Birhan Ketema",
+   "away": "Arba Minch",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 13:30",
+   "kickoff_utc": "2026-11-30 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "halftime_fulltime",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5"
    ]
   }
  ]

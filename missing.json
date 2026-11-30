@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-30 14:42",
- "count": 18,
+ "updated_utc": "2026-11-30 15:13",
+ "count": 20,
  "matches": [
   {
    "id": 902728184,
@@ -299,7 +299,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
     "handicap_hcp_1_0",
     "over_under_2_5",
     "pbx_hsh"
@@ -350,6 +349,49 @@
     "dc",
     "double_chance",
     "pbx_ou_h2_2_5"
+   ]
+  },
+  {
+   "id": 902718641,
+   "home": "CSKA Sofia II",
+   "away": "Vihren Sandanski",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 15:30",
+   "kickoff_utc": "2026-11-30 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "ou15",
+    "over_under_2_5",
+    "over_under_both_teams_to_score_2_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902751459,
+   "home": "Chernomorets Burgas",
+   "away": "Lokomotiv G. Oryahovitsa",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 15:30",
+   "kickoff_utc": "2026-11-30 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_1_5",
+    "over_under_4_5"
    ]
   }
  ]

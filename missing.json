@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-29 23:42",
- "count": 51,
+ "updated_utc": "2026-11-30 00:12",
+ "count": 43,
  "matches": [
   {
    "id": 902728184,
@@ -490,24 +490,6 @@
    ]
   },
   {
-   "id": 902712006,
-   "home": "Volendam",
-   "away": "Eindhoven",
-   "league": "Eerste Divisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 14:15",
-   "kickoff_utc": "2026-11-29 11:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902717152,
    "home": "Vlasim",
    "away": "Karvina",
@@ -521,24 +503,6 @@
     "ft"
    ],
    "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902718639,
-   "home": "Etar 1924 Veliko Tarnovo",
-   "away": "Nesebar",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 15:30",
-   "kickoff_utc": "2026-11-29 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
     "over_under_1_5"
    ]
   },
@@ -561,41 +525,6 @@
    ]
   },
   {
-   "id": 902744224,
-   "home": "Bremer",
-   "away": "Lubeck",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 15:30",
-   "kickoff_utc": "2026-11-29 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902718638,
-   "home": "Ludogorets II",
-   "away": "Rilski Sportist",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 15:30",
-   "kickoff_utc": "2026-11-29 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902744225,
    "home": "Drochtersen-Assel",
    "away": "Hamburger SV II",
@@ -614,23 +543,6 @@
    ]
   },
   {
-   "id": 902744227,
-   "home": "Phonix Lubeck",
-   "away": "Kickers Emden",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:00",
-   "kickoff_utc": "2026-11-29 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902749206,
    "home": "Imigresen FC",
    "away": "Kuala Lumpur City",
@@ -645,46 +557,6 @@
    ],
    "markets": [
     "ou35"
-   ]
-  },
-  {
-   "id": 902744226,
-   "home": "St Pauli II",
-   "away": "Hannover 96 2",
-   "league": "Regionalliga Nord",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:00",
-   "kickoff_utc": "2026-11-29 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902751943,
-   "home": "Botev Vratsa",
-   "away": "Ludogorets",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:15",
-   "kickoff_utc": "2026-11-29 13:15",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance",
-    "halftime_fulltime",
-    "handicap_hcp_0_1",
-    "over_under_1_5"
    ]
   },
   {
@@ -719,23 +591,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902717151,
-   "home": "Banik Ostrava B",
-   "away": "SK Kladno",
-   "league": "2nd League",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts"
    ]
   },
   {
@@ -774,23 +629,6 @@
    "markets": [
     "1x2",
     "dc"
-   ]
-  },
-  {
-   "id": 902724995,
-   "home": "FC Atert Bissen",
-   "away": "Differdange 03",
-   "league": "Premier league",
-   "country": "Luxembourg",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:00",
-   "kickoff_utc": "2026-11-29 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -930,6 +768,27 @@
     "pbx_fls_ou_t1_12_5"
    ],
    "stored_ft": "2-0"
+  },
+  {
+   "id": 902714269,
+   "home": "Mirassol",
+   "away": "Atletico PR",
+   "league": "Serie A",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 00:30",
+   "kickoff_utc": "2026-11-29 21:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_0_5",
+    "over_under_2_5"
+   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-30 00:12",
- "count": 43,
+ "updated_utc": "2026-11-30 00:27",
+ "count": 42,
  "matches": [
   {
    "id": 902728184,
@@ -700,23 +700,6 @@
    ],
    "markets": [
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902748301,
-   "home": "X-Roads Warriors",
-   "away": "Devonshire Cougars",
-   "league": "Premier League",
-   "country": "Bermuda",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 22:00",
-   "kickoff_utc": "2026-11-29 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   },
   {

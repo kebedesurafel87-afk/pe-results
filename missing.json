@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-30 21:13",
- "count": 28,
+ "updated_utc": "2026-11-30 21:43",
+ "count": 34,
  "matches": [
   {
    "id": 902710506,
@@ -432,26 +432,6 @@
    ]
   },
   {
-   "id": 902718642,
-   "home": "PFC Hebar",
-   "away": "Beroe Stara Zagora",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 18:00",
-   "kickoff_utc": "2026-11-30 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "double_chance"
-   ]
-  },
-  {
    "id": 902752621,
    "home": "Eko United",
    "away": "Remo Stars",
@@ -475,6 +455,26 @@
    "stored_ft": "1-2"
   },
   {
+   "id": 902718642,
+   "home": "PFC Hebar",
+   "away": "Beroe Stara Zagora",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 18:00",
+   "kickoff_utc": "2026-11-30 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
    "id": 902723207,
    "home": "Opava",
    "away": "FK Pribram",
@@ -494,7 +494,6 @@
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
-    "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
     "pbx_dc_h2"
@@ -538,9 +537,7 @@
     "corners"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
-    "btts",
     "dc",
     "over_under_2_5",
     "pb_cor_ou_8_5"
@@ -571,6 +568,187 @@
     "over_under_1_5",
     "over_under_2_5"
    ]
+  },
+  {
+   "id": 902757303,
+   "home": "Newcastle United U21",
+   "away": "Brentford U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 22:00",
+   "kickoff_utc": "2026-11-30 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_0_1",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_h1_1_5"
+   ],
+   "stored_ft": "3-1"
+  },
+  {
+   "id": 902757304,
+   "home": "Blackburn Rovers U21",
+   "away": "Arsenal U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 22:00",
+   "kickoff_utc": "2026-11-30 19:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_0_1",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_t1_4"
+   ]
+  },
+  {
+   "id": 902757305,
+   "home": "Wolverhampton U21",
+   "away": "Middlesbrough U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 22:00",
+   "kickoff_utc": "2026-11-30 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_1_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_t2_4"
+   ],
+   "stored_ft": "2-1"
+  },
+  {
+   "id": 902757306,
+   "home": "Leicester U21",
+   "away": "Aston Villa U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 22:00",
+   "kickoff_utc": "2026-11-30 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_ou_3w_8"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902757302,
+   "home": "Everton U21",
+   "away": "Leeds U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 22:00",
+   "kickoff_utc": "2026-11-30 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_3w_8",
+    "pb_cor_ou_t1_6_5",
+    "pb_cor_ou_t2_4",
+    "pb_cor_ou_t2_h1_1_5"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902757307,
+   "home": "Bournemouth U21",
+   "away": "Reading U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 22:00",
+   "kickoff_utc": "2026-11-30 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_t2_h1_1_5"
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

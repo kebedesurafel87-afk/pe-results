@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-11-30 19:28",
- "count": 30,
+ "updated_utc": "2026-11-30 19:58",
+ "count": 31,
  "matches": [
   {
    "id": 902710506,
@@ -613,6 +613,31 @@
     "ou25",
     "over_under_2_5"
    ]
+  },
+  {
+   "id": 902757624,
+   "home": "Germany U23 (W)",
+   "away": "USA U23 (W)",
+   "league": "Friendly Internationals U23 Women",
+   "country": "World",
+   "sport": "football",
+   "kickoff_eat": "2026-11-30 20:15",
+   "kickoff_utc": "2026-11-30 17:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou35",
+    "over_under_2_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "4-3"
   }
  ]
 }

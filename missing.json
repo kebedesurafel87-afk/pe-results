@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 12:00",
- "count": 12,
+ "updated_utc": "2026-12-01 12:15",
+ "count": 11,
  "matches": [
   {
    "id": 902744225,
@@ -140,12 +140,9 @@
    "kickoff_utc": "2026-12-01 08:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
-    "1x2",
     "both_teams_to_score",
     "dc",
     "double_chance",
@@ -164,11 +161,9 @@
    "kickoff_utc": "2026-12-01 08:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
     "dc",
@@ -198,37 +193,7 @@
     "double_chance",
     "ou25",
     "over_under_2_5",
-    "over_under_3_5",
-    "pbx_hsh"
-   ]
-  },
-  {
-   "id": 902741548,
-   "home": "Lecce U20",
-   "away": "Cagliari U20",
-   "league": "Primavera Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 12:30",
-   "kickoff_utc": "2026-12-01 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_2_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "ou35",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_hsh"
+    "over_under_3_5"
    ]
   },
   {

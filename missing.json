@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 15:31",
- "count": 25,
+ "updated_utc": "2026-12-01 15:46",
+ "count": 11,
  "matches": [
   {
    "id": 902712014,
@@ -35,25 +35,6 @@
    "markets": [
     "1x2",
     "pbx_iou_t1_h1_2_5"
-   ]
-  },
-  {
-   "id": 902755280,
-   "home": "Yeka",
-   "away": "Melka Nono",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 16:00",
-   "kickoff_utc": "2026-11-30 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance"
    ]
   },
   {
@@ -94,25 +75,6 @@
    "stored_ft": "4-3"
   },
   {
-   "id": 902763184,
-   "home": "Wolaita Dicha (W)",
-   "away": "Lemi Kura (W)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 10:00",
-   "kickoff_utc": "2026-12-01 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902764208,
    "home": "Khonkaen United U21",
    "away": "Suphanburi U21",
@@ -142,13 +104,10 @@
    "kickoff_utc": "2026-12-01 10:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
-    "over_under_2_5",
     "pbx_ou_h2_0_5"
    ]
   },
@@ -168,7 +127,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
     "both_teams_to_score",
@@ -194,8 +152,7 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "handicap_hcp_0_2",
-    "over_under_5_5"
+    "handicap_hcp_0_2"
    ]
   },
   {
@@ -215,199 +172,6 @@
     "btts",
     "dc",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902762759,
-   "home": "Buriram United",
-   "away": "Kyoto Purple Sanga",
-   "league": "AFC Champions League",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:15",
-   "kickoff_utc": "2026-12-01 12:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_3_5",
-    "competitor2_total_0_5",
-    "competitor2_total_2_5",
-    "dc",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902744236,
-   "home": "Pars Jonoubi Jam",
-   "away": "Kara Gostar",
-   "league": "Azadegan League",
-   "country": "Iran",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902764572,
-   "home": "BUL FC",
-   "away": "Kigezi Homeboys FC",
-   "league": "Premier League",
-   "country": "Uganda",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1x2"
-   ]
-  },
-  {
-   "id": 902741546,
-   "home": "Monza U20",
-   "away": "Virtus Entella U19",
-   "league": "Primavera Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "over_under_1_5",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902763590,
-   "home": "Coventry U21",
-   "away": "Bristol City U21",
-   "league": "Prof. Development League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_ou_10"
-   ]
-  },
-  {
-   "id": 902763592,
-   "home": "Charlton U21",
-   "away": "Queens Park Rangers U21",
-   "league": "Prof. Development League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_ou_t2_4_5"
-   ]
-  },
-  {
-   "id": 902744237,
-   "home": "Naft Gachsaran",
-   "away": "Naft Masjed Soleyman",
-   "league": "Azadegan League",
-   "country": "Iran",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902763978,
-   "home": "Netherlands U19 (W)",
-   "away": "Slovenia U19 (W)",
-   "league": "UEFA Championship U19 Women Qualification",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "ou25",
-    "over_under_2_5",
-    "pbx_iou_t1_h2_1_5"
    ]
   },
   {
@@ -453,103 +217,6 @@
     "over_under_2_5"
    ],
    "stored_ft": "3-0"
-  },
-  {
-   "id": 902763594,
-   "home": "Hull City U21",
-   "away": "Sheffield United U21",
-   "league": "Prof. Development League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "over_under_3_5",
-    "pb_cor_ou_10",
-    "pb_cor_ou_t2_5"
-   ]
-  },
-  {
-   "id": 902763505,
-   "home": "Olympique Akbou",
-   "away": "Temouchent",
-   "league": "1st Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_0_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902768594,
-   "home": "Jong De Graafschap U21",
-   "away": "Feyenoord U21",
-   "league": "League U21",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "pbx_iou_t2_h2_0_5"
-   ]
-  },
-  {
-   "id": 902763593,
-   "home": "Huddersfield Town U21",
-   "away": "Fleetwood Town U21",
-   "league": "Prof. Development League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 16:00",
-   "kickoff_utc": "2026-12-01 13:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_3_5",
-    "pb_cor_ou_10",
-    "pbx_iou_t1_h1_0_5"
-   ]
   }
  ]
 }

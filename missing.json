@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 18:31",
- "count": 16,
+ "updated_utc": "2026-12-01 18:46",
+ "count": 12,
  "matches": [
   {
    "id": 902712014,
@@ -243,108 +243,6 @@
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "2-1"
-  },
-  {
-   "id": 902763501,
-   "home": "Slovenia (W)",
-   "away": "Netherlands (W)",
-   "league": "World Cup Qualification Women",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 19:00",
-   "kickoff_utc": "2026-12-01 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "3_way_over_under_1_5",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "double_chance_over_under_1_5",
-    "handicap_hcp_3_0",
-    "ou25",
-    "over_under_2_5",
-    "pbx_ah_h1_0_5"
-   ]
-  },
-  {
-   "id": 902754753,
-   "home": "JS Saoura",
-   "away": "JS Kabylie",
-   "league": "1st Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 19:00",
-   "kickoff_utc": "2026-12-01 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "correct_score",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902763506,
-   "home": "Ben Aknoun",
-   "away": "MC Oran",
-   "league": "1st Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 19:00",
-   "kickoff_utc": "2026-12-01 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "over_under_2_5",
-    "pbx_tgbts_2_5"
-   ]
-  },
-  {
-   "id": 902764467,
-   "home": "Estonia (W)",
-   "away": "Lithuania (W)",
-   "league": "Friendly Internationals Women",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 19:00",
-   "kickoff_utc": "2026-12-01 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 15:01",
- "count": 13,
+ "updated_utc": "2026-12-01 15:16",
+ "count": 12,
  "matches": [
   {
    "id": 902712014,
@@ -240,35 +240,6 @@
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "1-0"
-  },
-  {
-   "id": 902763988,
-   "home": "Gaziantep",
-   "away": "Aliaga FK",
-   "league": "Turkish Cup",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:30",
-   "kickoff_utc": "2026-12-01 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_4_5",
-    "competitor2_total_0_5",
-    "dc",
-    "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
-    "over_under_1_5",
-    "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
-    "pbx_iou_t1_h1_0_5"
-   ]
   }
  ]
 }

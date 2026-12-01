@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 14:46",
- "count": 15,
+ "updated_utc": "2026-12-01 15:01",
+ "count": 13,
  "matches": [
   {
    "id": 902712014,
@@ -128,8 +128,7 @@
    "markets": [
     "1x2",
     "dc",
-    "double_chance",
-    "over_under_2_5"
+    "double_chance"
    ]
   },
   {
@@ -173,7 +172,6 @@
     "1st_half_over_under_0_5",
     "1x2",
     "both_teams_to_score",
-    "competitor1_over_under_0_5",
     "dc",
     "double_chance_over_under_4_5",
     "ou25",
@@ -201,31 +199,6 @@
    ]
   },
   {
-   "id": 902763950,
-   "home": "Sabah Baku",
-   "away": "Imisli FK",
-   "league": "Azerbaijan Cup",
-   "country": "Azerbaijan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "ou25",
-    "ou35",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_bts_h2"
-   ]
-  },
-  {
    "id": 902758139,
    "home": "Metalac",
    "away": "Vozdovac",
@@ -245,34 +218,6 @@
    ]
   },
   {
-   "id": 902762758,
-   "home": "Beijing Guoan",
-   "away": "Ratchaburi FC",
-   "league": "AFC Champions League",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:15",
-   "kickoff_utc": "2026-12-01 12:15",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902762759,
    "home": "Buriram United",
    "away": "Kyoto Purple Sanga",
@@ -281,33 +226,30 @@
    "sport": "football",
    "kickoff_eat": "2026-12-01 15:15",
    "kickoff_utc": "2026-12-01 12:15",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_3_5",
     "competitor2_total_0_5",
     "competitor2_total_2_5",
     "dc",
-    "ou25",
-    "over_under_1_5",
     "pb_cor_ou_8_5"
-   ]
+   ],
+   "stored_ft": "1-0"
   },
   {
-   "id": 902762760,
-   "home": "Johor",
-   "away": "Daejeon",
-   "league": "AFC Champions League",
-   "country": "ASIA",
+   "id": 902763988,
+   "home": "Gaziantep",
+   "away": "Aliaga FK",
+   "league": "Turkish Cup",
+   "country": "Turkey",
    "sport": "football",
-   "kickoff_eat": "2026-12-01 15:15",
-   "kickoff_utc": "2026-12-01 12:15",
+   "kickoff_eat": "2026-12-01 15:30",
+   "kickoff_utc": "2026-12-01 12:30",
    "status": "no_result",
    "needs": [
     "ft",
@@ -315,14 +257,17 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_handicap_hcp_0_2",
     "1x2",
-    "3_way",
     "both_teams_to_score",
-    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
     "dc",
     "handicap_hcp_0_3",
-    "over_under_2_5"
+    "handicap_hcp_0_4",
+    "over_under_1_5",
+    "over_under_4_5",
+    "over_under_both_teams_to_score_2_5",
+    "pbx_iou_t1_h1_0_5"
    ]
   }
  ]

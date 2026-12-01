@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 13:00",
- "count": 13,
+ "updated_utc": "2026-12-01 13:15",
+ "count": 10,
  "matches": [
   {
    "id": 902744225,
@@ -148,30 +148,7 @@
     "dc",
     "double_chance",
     "ou25",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902764210,
-   "home": "Bangkok United U21",
-   "away": "Prachuap U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 12:00",
-   "kickoff_utc": "2026-12-01 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_3_5"
+    "over_under_2_5"
    ]
   },
   {
@@ -216,54 +193,7 @@
     "both_teams_to_score",
     "ou25",
     "over_under_2_5",
-    "over_under_3_5",
     "pbx_ou_h2_0_5"
-   ]
-  },
-  {
-   "id": 902764203,
-   "home": "Austria U19 (W)",
-   "away": "Northern Ireland U19 (W)",
-   "league": "UEFA Championship U19 Women Qualification",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 13:30",
-   "kickoff_utc": "2026-12-01 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902766862,
-   "home": "Myanmar (W)",
-   "away": "FC Hong Kong (w)",
-   "league": "Friendly Internationals Women",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 13:30",
-   "kickoff_utc": "2026-12-01 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "handicap_hcp_0_2",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_ah_h1_m0_5"
    ]
   }
  ]

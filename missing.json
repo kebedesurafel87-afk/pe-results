@@ -1,59 +1,7 @@
 {
- "updated_utc": "2026-12-01 09:30",
- "count": 20,
+ "updated_utc": "2026-12-01 09:45",
+ "count": 7,
  "matches": [
-  {
-   "id": 902710506,
-   "home": "Botev Vratsa",
-   "away": "Ludogorets",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-28 16:15",
-   "kickoff_utc": "2026-11-28 13:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902717152,
-   "home": "Vlasim",
-   "away": "Karvina",
-   "league": "2nd League",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 15:30",
-   "kickoff_utc": "2026-11-29 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902718640,
-   "home": "Spartak Pleven",
-   "away": "Yantra Gabrovo",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 15:30",
-   "kickoff_utc": "2026-11-29 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
   {
    "id": 902744225,
    "home": "Drochtersen-Assel",
@@ -63,58 +11,6 @@
    "sport": "football",
    "kickoff_eat": "2026-11-29 16:00",
    "kickoff_utc": "2026-11-29 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902749206,
-   "home": "Imigresen FC",
-   "away": "Kuala Lumpur City",
-   "league": "Super League",
-   "country": "Malaysia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:00",
-   "kickoff_utc": "2026-11-29 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "ou35"
-   ]
-  },
-  {
-   "id": 902748510,
-   "home": "Amiens U19",
-   "away": "Orleans U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902748512,
-   "home": "Lens U19",
-   "away": "USL Dunkerque U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 16:30",
-   "kickoff_utc": "2026-11-29 13:30",
    "status": "no_result",
    "needs": [
     "ft"
@@ -134,124 +30,10 @@
    "kickoff_utc": "2026-11-29 15:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_to_win_either_half",
-    "competitor2_total_2_5"
-   ]
-  },
-  {
-   "id": 902748224,
-   "home": "Heart of Lions",
-   "away": "Vision FC (GHA)",
-   "league": "Premier League",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:00",
-   "kickoff_utc": "2026-11-29 15:00",
-   "status": "no_result",
-   "needs": [
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902750200,
-   "home": "Hashtag United (W)",
-   "away": "Swindon Town (W)",
-   "league": "FA League Cup Women",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:00",
-   "kickoff_utc": "2026-11-29 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts"
-   ]
-  },
-  {
-   "id": 902749598,
-   "home": "PAOK Salonika B U19",
-   "away": "Panthrakikos U19",
-   "league": "Super League 2 U19",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:30",
-   "kickoff_utc": "2026-11-29 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902752620,
-   "home": "Pumas UNAM U19",
-   "away": "Monterrey U19",
-   "league": "Liga MX U19",
-   "country": "Mexico",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 20:30",
-   "kickoff_utc": "2026-11-29 17:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902757252,
-   "home": "Margibi",
-   "away": "Mighty Barrolle",
-   "league": "Second Division",
-   "country": "Liberia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 13:00",
-   "kickoff_utc": "2026-11-30 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "handicap_hcp_1_0",
-    "pbx_hsh"
-   ]
-  },
-  {
-   "id": 902754738,
-   "home": "Debre Birhan Ketema",
-   "away": "Arba Minch",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 13:30",
-   "kickoff_utc": "2026-11-30 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "halftime_fulltime",
-    "over_under_2_5"
+    "1x2"
    ]
   },
   {
@@ -324,8 +106,6 @@
     "corners"
    ],
    "markets": [
-    "both_teams_to_score",
-    "dc",
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "4-3"
@@ -347,24 +127,6 @@
     "1x2",
     "dc",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902763504,
-   "home": "Thailand (W)",
-   "away": "Malawi (W)",
-   "league": "Friendly Internationals Women",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 10:00",
-   "kickoff_utc": "2026-12-01 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_4_5"
    ]
   }
  ]

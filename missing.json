@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 13:30",
- "count": 14,
+ "updated_utc": "2026-12-01 13:46",
+ "count": 9,
  "matches": [
   {
    "id": 902712014,
@@ -129,30 +129,7 @@
     "1x2",
     "dc",
     "double_chance",
-    "ou25",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902764014,
-   "home": "Hindustan FC",
-   "away": "Noida City",
-   "league": "Delhi Senior Division",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 12:30",
-   "kickoff_utc": "2026-12-01 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5"
    ]
   },
   {
@@ -172,85 +149,8 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "both_teams_to_score",
-    "ou25",
     "over_under_2_5",
     "pbx_ou_h2_0_5"
-   ]
-  },
-  {
-   "id": 902737367,
-   "home": "Gil Vicente U23",
-   "away": "Torreense U23",
-   "league": "League U23",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 14:00",
-   "kickoff_utc": "2026-12-01 11:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_9",
-    "pb_cor_ou_h1_4"
-   ]
-  },
-  {
-   "id": 902737368,
-   "home": "Maritimo Funchal U23",
-   "away": "SC Farense U23",
-   "league": "League U23",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 14:00",
-   "kickoff_utc": "2026-12-01 11:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_9"
-   ]
-  },
-  {
-   "id": 902737371,
-   "home": "Academico Viseu U23",
-   "away": "Santa Clara U23",
-   "league": "League U23",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 14:00",
-   "kickoff_utc": "2026-12-01 11:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "ou35",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_9",
-    "pb_cor_ou_9_5"
    ]
   },
   {
@@ -274,37 +174,10 @@
     "1x2",
     "both_teams_to_score",
     "competitor1_over_under_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance_over_under_4_5",
     "ou25",
-    "over_under_2_5",
     "pb_cor_ou_3w_9"
-   ]
-  },
-  {
-   "id": 902763977,
-   "home": "France U19 (W)",
-   "away": "Croatia U19 (W)",
-   "league": "UEFA Championship U19 Women Qualification",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 14:00",
-   "kickoff_utc": "2026-12-01 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "both_teams_to_score",
-    "handicap_hcp_0_3",
-    "ou25",
-    "ou35",
-    "over_under_2_5"
    ]
   }
  ]

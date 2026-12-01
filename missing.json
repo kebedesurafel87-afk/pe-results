@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 17:16",
- "count": 11,
+ "updated_utc": "2026-12-01 17:31",
+ "count": 17,
  "matches": [
   {
    "id": 902712014,
@@ -217,6 +217,164 @@
     "over_under_2_5"
    ],
    "stored_ft": "3-0"
+  },
+  {
+   "id": 902763987,
+   "home": "Isparta 32 Spor",
+   "away": "Alanyaspor",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 18:00",
+   "kickoff_utc": "2026-12-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor2_total_3_5",
+    "dc",
+    "handicap_hcp_3_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902729377,
+   "home": "National Bank (EGP)",
+   "away": "Smouha SC",
+   "league": "League Cup",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 18:00",
+   "kickoff_utc": "2026-12-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "handicap_hcp_0_2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902763498,
+   "home": "Vizela U23",
+   "away": "Sporting Braga U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 18:00",
+   "kickoff_utc": "2026-12-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9",
+    "pb_cor_ou_t2_h2_2_5",
+    "pbx_dc_h2"
+   ]
+  },
+  {
+   "id": 902763836,
+   "home": "Leixoes U23",
+   "away": "Moreirense U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 18:00",
+   "kickoff_utc": "2026-12-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9"
+   ]
+  },
+  {
+   "id": 902744039,
+   "home": "Petrolul Ploiesti",
+   "away": "Sepsi OSK",
+   "league": "Romanian Cup",
+   "country": "Romania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 18:00",
+   "kickoff_utc": "2026-12-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "2nd_half_double_chance",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_8_5"
+   ]
+  },
+  {
+   "id": 902741069,
+   "home": "Iberia 1999",
+   "away": "Dinamo Batumi",
+   "league": "Erovnuli Liga",
+   "country": "Georgia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 18:00",
+   "kickoff_utc": "2026-12-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 21:02",
- "count": 15,
+ "updated_utc": "2026-12-01 21:17",
+ "count": 14,
  "matches": [
   {
    "id": 902712014,
@@ -285,57 +285,6 @@
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "2-2"
-  },
-  {
-   "id": 902757618,
-   "home": "SD Huesca",
-   "away": "Girona CF",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 21:30",
-   "kickoff_utc": "2026-12-01 18:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_over_under_1",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_highest_scoring_half",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "competitor2_total_3_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "ou25",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_6_5",
-    "pb_y_ou_4_5",
-    "pbx_1x2_15m",
-    "pbx_dc_h2",
-    "pbx_ou_0_15_0_5"
-   ],
-   "stored_ft": "2-3"
   }
  ]
 }

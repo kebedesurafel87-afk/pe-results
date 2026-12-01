@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 14:31",
- "count": 17,
+ "updated_utc": "2026-12-01 14:46",
+ "count": 15,
  "matches": [
   {
    "id": 902712014,
@@ -201,54 +201,6 @@
    ]
   },
   {
-   "id": 902763591,
-   "home": "Sheffield Wednesday U21",
-   "away": "Barnsley U21",
-   "league": "Prof. Development League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_over_under_2_5",
-    "ou35",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_ou_10",
-    "pb_cor_ou_10_5"
-   ]
-  },
-  {
-   "id": 902760475,
-   "home": "Homs Al Fidaa",
-   "away": "Damascus Al-Ahli",
-   "league": "Premier League",
-   "country": "Syria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902763950,
    "home": "Sabah Baku",
    "away": "Imisli FK",
@@ -274,47 +226,6 @@
    ]
   },
   {
-   "id": 902763838,
-   "home": "Isenmulang Kalteng FC",
-   "away": "RANS Nusantara",
-   "league": "Presidents Cup",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "pbx_iou_t1_h1_1_5"
-   ]
-  },
-  {
-   "id": 902763837,
-   "home": "Persijap",
-   "away": "Madura United",
-   "league": "Presidents Cup",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc",
-    "handicap_hcp_3_0",
-    "pbx_iou_t2_h1_0_5"
-   ]
-  },
-  {
    "id": 902758139,
    "home": "Metalac",
    "away": "Vozdovac",
@@ -330,30 +241,88 @@
    "markets": [
     "btts",
     "dc",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ]
   },
   {
-   "id": 902763502,
-   "home": "Serbia (W)",
-   "away": "Hungary (W)",
-   "league": "Friendly Internationals Women",
-   "country": "World",
+   "id": 902762758,
+   "home": "Beijing Guoan",
+   "away": "Ratchaburi FC",
+   "league": "AFC Champions League",
+   "country": "ASIA",
    "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
+   "kickoff_eat": "2026-12-01 15:15",
+   "kickoff_utc": "2026-12-01 12:15",
    "status": "no_result",
    "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902762759,
+   "home": "Buriram United",
+   "away": "Kyoto Purple Sanga",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 15:15",
+   "kickoff_utc": "2026-12-01 12:15",
+   "status": "no_result",
+   "needs": [
+    "corners",
     "ft"
    ],
    "markets": [
     "1x2",
     "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
     "dc",
-    "double_chance_over_under_2_5",
-    "handicap_hcp_0_2",
-    "pbx_ah_h1_m0_5"
+    "ou25",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
+   ]
+  },
+  {
+   "id": 902762760,
+   "home": "Johor",
+   "away": "Daejeon",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-01 15:15",
+   "kickoff_utc": "2026-12-01 12:15",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_3_5",
+    "dc",
+    "handicap_hcp_0_3",
+    "over_under_2_5"
    ]
   }
  ]

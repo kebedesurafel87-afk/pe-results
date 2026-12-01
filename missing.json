@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 05:15",
- "count": 22,
+ "updated_utc": "2026-12-01 08:45",
+ "count": 21,
  "matches": [
   {
    "id": 902710506,
@@ -256,7 +256,6 @@
    "markets": [
     "1x2",
     "handicap_hcp_1_0",
-    "over_under_2_5",
     "pbx_hsh"
    ]
   },
@@ -280,7 +279,6 @@
     "dc",
     "double_chance",
     "halftime_fulltime",
-    "over_under_1_5",
     "over_under_2_5"
    ]
   },
@@ -343,8 +341,7 @@
    "markets": [
     "1x2",
     "dc",
-    "double_chance",
-    "over_under_2_5"
+    "double_chance"
    ]
   },
   {
@@ -390,26 +387,6 @@
    ]
   },
   {
-   "id": 902757853,
-   "home": "Al-Ahli Doha U20",
-   "away": "Al-Rayyan SC U20",
-   "league": "League U20",
-   "country": "Qatar",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 19:10",
-   "kickoff_utc": "2026-11-30 16:10",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902757624,
    "home": "Germany U23 (W)",
    "away": "USA U23 (W)",
@@ -425,7 +402,6 @@
    "markets": [
     "both_teams_to_score",
     "dc",
-    "over_under_2_5",
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "4-3"

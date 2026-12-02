@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 18:34",
- "count": 26,
+ "updated_utc": "2026-12-02 18:49",
+ "count": 25,
  "matches": [
   {
    "id": 902712014,
@@ -622,42 +622,6 @@
     "double_chance",
     "over_under_2_5"
    ]
-  },
-  {
-   "id": 902762780,
-   "home": "FC Zlin",
-   "away": "Viktoria Plzen",
-   "league": "Czech Republic Cup",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 19:00",
-   "kickoff_utc": "2026-12-02 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "2nd_half_double_chance",
-    "3_way_over_under_1_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "ou35",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_1x2",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "3-0"
   }
  ]
 }

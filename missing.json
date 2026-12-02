@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-01 23:47",
- "count": 29,
+ "updated_utc": "2026-12-02 00:02",
+ "count": 28,
  "matches": [
   {
    "id": 902712014,
@@ -694,24 +694,6 @@
     "pbx_dc_60m"
    ],
    "stored_ft": "3-3"
-  },
-  {
-   "id": 902763517,
-   "home": "Real Tomayapo",
-   "away": "Guabira",
-   "league": "Primera Division",
-   "country": "Bolivia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 00:15",
-   "kickoff_utc": "2026-12-01 21:15",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance"
-   ]
   }
  ]
 }

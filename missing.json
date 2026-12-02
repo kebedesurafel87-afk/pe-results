@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 00:02",
- "count": 28,
+ "updated_utc": "2026-12-02 00:17",
+ "count": 22,
  "matches": [
   {
    "id": 902712014,
@@ -109,28 +109,6 @@
    ]
   },
   {
-   "id": 902671008,
-   "home": "Avia Swidnik",
-   "away": "Gornik Zabrze",
-   "league": "Poland Cup",
-   "country": "Poland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 14:00",
-   "kickoff_utc": "2026-12-01 11:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "double_chance_over_under_4_5",
-    "ou25",
-    "pb_cor_ou_3w_9"
-   ]
-  },
-  {
    "id": 902763945,
    "home": "NEC U19",
    "away": "Sparta Rotterdam U19",
@@ -146,23 +124,6 @@
    "markets": [
     "1x2",
     "handicap_hcp_0_2"
-   ]
-  },
-  {
-   "id": 902758139,
-   "home": "Metalac",
-   "away": "Vozdovac",
-   "league": "First League",
-   "country": "Serbia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
    ]
   },
   {
@@ -223,29 +184,6 @@
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "2-1"
-  },
-  {
-   "id": 902722067,
-   "home": "Dunav Ruse",
-   "away": "CSKA Sofia",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 19:30",
-   "kickoff_utc": "2026-12-01 16:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "btts",
-    "dc",
-    "handicap_hcp_4_0",
-    "over_under_1_5",
-    "over_under_4_5"
-   ]
   },
   {
    "id": 902764277,
@@ -344,72 +282,6 @@
     "pbx_dc_15m"
    ],
    "stored_ft": "1-2"
-  },
-  {
-   "id": 902752890,
-   "home": "Ballymena United",
-   "away": "Larne",
-   "league": "Premiership",
-   "country": "Northern Ireland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 22:45",
-   "kickoff_utc": "2026-12-01 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_over_under_4_5",
-    "handicap_hcp_3_0",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902729384,
-   "home": "Southport",
-   "away": "Macclesfield Town",
-   "league": "National League North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 22:45",
-   "kickoff_utc": "2026-12-01 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_0_5",
-    "dc"
-   ]
-  },
-  {
-   "id": 902757311,
-   "home": "Leatherhead",
-   "away": "Eastbourne Borough",
-   "league": "Isthmian League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 22:45",
-   "kickoff_utc": "2026-12-01 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "both_teams_to_score",
-    "dc"
-   ]
   },
   {
    "id": 902706980,

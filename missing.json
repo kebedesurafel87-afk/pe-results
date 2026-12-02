@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 11:33",
- "count": 23,
+ "updated_utc": "2026-12-02 12:33",
+ "count": 31,
  "matches": [
   {
    "id": 902712014,
@@ -577,6 +577,223 @@
    ],
    "markets": [
     "dc"
+   ]
+  },
+  {
+   "id": 902764471,
+   "home": "Jeonbuk Motors",
+   "away": "Gamba Osaka",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902768592,
+   "home": "Seoul",
+   "away": "Melbourne Victory",
+   "league": "AFC Champions League 2",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor2_to_win_either_half",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902770927,
+   "home": "Binh Minh Saigon",
+   "away": "Can Tho",
+   "league": "V-League 2",
+   "country": "Vietnam",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902771574,
+   "home": "Kahramanmaras Istiklal Spor",
+   "away": "BB Erzurumspor",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_2_0",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902768591,
+   "home": "Viettel",
+   "away": "Persib",
+   "league": "AFC Champions League 2",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_highest_scoring_half",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902770926,
+   "home": "Khanh Hoa",
+   "away": "Ho Chi Minh City",
+   "league": "V-League 2",
+   "country": "Vietnam",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902757797,
+   "home": "Seoul E-Land",
+   "away": "Busan I Park",
+   "league": "K League 2",
+   "country": "Korea Republic",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pbx_1x2_10m"
+   ]
+  },
+  {
+   "id": 902757796,
+   "home": "Daegu",
+   "away": "Hwaseong",
+   "league": "K League 2",
+   "country": "Korea Republic",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:00",
+   "kickoff_utc": "2026-12-02 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pbx_1x2_10m"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 20:04",
- "count": 27,
+ "updated_utc": "2026-12-02 20:19",
+ "count": 28,
  "matches": [
   {
    "id": 902712014,
@@ -687,12 +687,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-02 20:30",
    "kickoff_utc": "2026-12-02 17:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_double_chance",
@@ -718,7 +715,8 @@
     "pb_cor_ou_t2_h2_1_5",
     "pbx_1x2_15m",
     "pbx_ou_0_15_0_5"
-   ]
+   ],
+   "stored_ft": "1-1"
   },
   {
    "id": 902744046,
@@ -737,6 +735,44 @@
     "1x2",
     "dc",
     "double_chance"
+   ]
+  },
+  {
+   "id": 902769602,
+   "home": "SC Heerenveen",
+   "away": "De Treffers",
+   "league": "KNVB Beker",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 20:45",
+   "kickoff_utc": "2026-12-02 17:45",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_ou_t2_1_5",
+    "pbx_1x2_10m"
    ]
   }
  ]

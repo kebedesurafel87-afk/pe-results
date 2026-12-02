@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 13:48",
- "count": 25,
+ "updated_utc": "2026-12-02 14:33",
+ "count": 26,
  "matches": [
   {
    "id": 902712014,
@@ -622,6 +622,26 @@
    "markets": [
     "1x2",
     "dc"
+   ]
+  },
+  {
+   "id": 902769652,
+   "home": "FK Zemun",
+   "away": "Radnicki Nis",
+   "league": "Serbian Cup",
+   "country": "Serbia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 15:00",
+   "kickoff_utc": "2026-12-02 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
    ]
   }
  ]

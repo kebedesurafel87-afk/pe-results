@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 17:34",
- "count": 26,
+ "updated_utc": "2026-12-02 17:49",
+ "count": 25,
  "matches": [
   {
    "id": 902712014,
@@ -621,26 +621,6 @@
     "dc",
     "double_chance",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902729376,
-   "home": "Ceramika Cleopatra",
-   "away": "Ghazl Al-Mehalla",
-   "league": "League Cup",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 18:00",
-   "kickoff_utc": "2026-12-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_1_5"
    ]
   }
  ]

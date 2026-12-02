@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 13:33",
- "count": 26,
+ "updated_utc": "2026-12-02 13:48",
+ "count": 25,
  "matches": [
   {
    "id": 902712014,
@@ -560,33 +560,6 @@
    ],
    "markets": [
     "dc"
-   ]
-  },
-  {
-   "id": 902771574,
-   "home": "Kahramanmaras Istiklal Spor",
-   "away": "BB Erzurumspor",
-   "league": "Turkish Cup",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 13:00",
-   "kickoff_utc": "2026-12-02 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_2_0",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_highest_scoring_half",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "handicap_hcp_1_0",
-    "over_under_1_5",
-    "over_under_4_5"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 16:19",
- "count": 26,
+ "updated_utc": "2026-12-02 16:34",
+ "count": 25,
  "matches": [
   {
    "id": 902712014,
@@ -621,24 +621,6 @@
     "dc",
     "double_chance",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902769650,
-   "home": "Magesi",
-   "away": "Hope",
-   "league": "South Africa Cup",
-   "country": "South Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 16:30",
-   "kickoff_utc": "2026-12-02 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
    ]
   }
  ]

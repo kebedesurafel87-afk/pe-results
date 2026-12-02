@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 16:03",
- "count": 30,
+ "updated_utc": "2026-12-02 16:19",
+ "count": 26,
  "matches": [
   {
    "id": 902712014,
@@ -621,89 +621,6 @@
     "dc",
     "double_chance",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902741549,
-   "home": "Sampdoria U19",
-   "away": "Renate U19",
-   "league": "Primavera Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 16:30",
-   "kickoff_utc": "2026-12-02 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902741544,
-   "home": "Albinoleffe U20",
-   "away": "Pro Vercelli U19",
-   "league": "Primavera Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 16:30",
-   "kickoff_utc": "2026-12-02 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902741543,
-   "home": "AC Milan U20",
-   "away": "Como U20",
-   "league": "Primavera Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 16:30",
-   "kickoff_utc": "2026-12-02 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902741017,
-   "home": "Palazzolo 1913",
-   "away": "Club Milano",
-   "league": "Serie D",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 16:30",
-   "kickoff_utc": "2026-12-02 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
    ]
   },
   {

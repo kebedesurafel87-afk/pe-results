@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 13:18",
- "count": 23,
+ "updated_utc": "2026-12-02 13:33",
+ "count": 26,
  "matches": [
   {
    "id": 902712014,
@@ -587,6 +587,68 @@
     "handicap_hcp_1_0",
     "over_under_1_5",
     "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902734853,
+   "home": "Dynamo Kiev",
+   "away": "Levyy Bereg Kyiv",
+   "league": "Premier League",
+   "country": "Ukraine",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 14:00",
+   "kickoff_utc": "2026-12-02 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_4_5",
+    "pbx_iou_t1_h2_0_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902770928,
+   "home": "SQC Binh Dinh",
+   "away": "B.Binh Duong",
+   "league": "V-League 2",
+   "country": "Vietnam",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 14:00",
+   "kickoff_utc": "2026-12-02 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
+   "id": 902671013,
+   "home": "Siarka Tarnobrzeg",
+   "away": "Stal Rzeszow",
+   "league": "Poland Cup",
+   "country": "Poland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 14:00",
+   "kickoff_utc": "2026-12-02 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
    ]
   }
  ]

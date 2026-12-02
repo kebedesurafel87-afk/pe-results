@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-02 12:48",
- "count": 23,
+ "updated_utc": "2026-12-02 13:03",
+ "count": 27,
  "matches": [
   {
    "id": 902712014,
@@ -587,6 +587,100 @@
     "handicap_hcp_1_0",
     "over_under_1_5",
     "over_under_3_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902771225,
+   "home": "Batman Petrolspor",
+   "away": "Malatya Yesilyurt Belediyespor",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:30",
+   "kickoff_utc": "2026-12-02 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902771570,
+   "home": "Adana 1954 FK",
+   "away": "Erokspor",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:30",
+   "kickoff_utc": "2026-12-02 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902771573,
+   "home": "1461 Trabzon",
+   "away": "Sariyer GK",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:30",
+   "kickoff_utc": "2026-12-02 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902771716,
+   "home": "Keciorengucu Ankara",
+   "away": "Mardinspor",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-02 13:30",
+   "kickoff_utc": "2026-12-02 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "competitor1_highest_scoring_half",
+    "dc",
+    "over_under_1_5",
+    "over_under_2_5",
     "over_under_4_5"
    ]
   }

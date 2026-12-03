@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 09:06",
- "count": 13,
+ "updated_utc": "2026-12-03 09:36",
+ "count": 14,
  "matches": [
   {
    "id": 902712014,
@@ -271,6 +271,24 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902779837,
+   "home": "Ethiopian Sports Academy (W)",
+   "away": "Nifas Silk Lafto Sub City (W)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 10:00",
+   "kickoff_utc": "2026-12-03 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_2_5"
    ]
   }
  ]

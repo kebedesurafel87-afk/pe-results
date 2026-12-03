@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03 19:52",
+ "updated_utc": "2026-12-03 20:07",
  "count": 20,
  "matches": [
   {
@@ -275,30 +275,6 @@
    ]
   },
   {
-   "id": 902772274,
-   "home": "Machida Zelvia",
-   "away": "Tampines Rovers",
-   "league": "AFC Champions League 2",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 13:00",
-   "kickoff_utc": "2026-12-03 10:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "over_under_4_5",
-    "pb_y_iou_t2_1_5"
-   ],
-   "stored_ft": "2-1"
-  },
-  {
    "id": 902775856,
    "home": "Newroz SC U21",
    "away": "Amanat Baghdad U21",
@@ -373,8 +349,7 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "both_teams_to_score",
-    "over_under_5_5"
+    "both_teams_to_score"
    ]
   },
   {
@@ -433,6 +408,49 @@
     "pb_cor_ou_9_5"
    ],
    "stored_ft": "0-3"
+  },
+  {
+   "id": 902652268,
+   "home": "Al Hilal Riyadh",
+   "away": "Al Diriyah",
+   "league": "Professional League",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 20:30",
+   "kickoff_utc": "2026-12-03 17:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_1_5",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_1_5",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "btts",
+    "double_chance",
+    "handicap_hcp_0_4",
+    "odd_even",
+    "ou25",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_rcard",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_rtgwo_t1_1_5"
+   ],
+   "stored_ft": "3-0"
   }
  ]
 }

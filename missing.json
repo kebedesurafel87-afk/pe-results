@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 15:06",
- "count": 21,
+ "updated_utc": "2026-12-03 15:21",
+ "count": 20,
  "matches": [
   {
    "id": 902718642,
@@ -293,33 +293,12 @@
     "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
-    "both_teams_to_score",
     "ou35",
     "over_under_3_5",
     "over_under_4_5",
     "pb_y_iou_t2_1_5"
    ],
    "stored_ft": "2-1"
-  },
-  {
-   "id": 902775857,
-   "home": "Al Karma U21",
-   "away": "Al Quwa Al Jawiya U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 14:00",
-   "kickoff_utc": "2026-12-03 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
   },
   {
    "id": 902775856,
@@ -339,28 +318,7 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902776772,
-   "home": "Al Karkh U21",
-   "away": "Al Shorta U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 14:00",
-   "kickoff_utc": "2026-12-03 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ]
   },
   {
@@ -379,25 +337,6 @@
    "markets": [
     "1x2",
     "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902776001,
-   "home": "Duhok U21",
-   "away": "Al-Masafi U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 14:00",
-   "kickoff_utc": "2026-12-03 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
     "over_under_2_5"
    ]
   },
@@ -443,6 +382,47 @@
     "both_teams_to_score",
     "over_under_5_5",
     "pbx_ou_h2_1_5"
+   ]
+  },
+  {
+   "id": 902773915,
+   "home": "Al-Shahama FC U21",
+   "away": "Al Sharjah U21",
+   "league": "League U21",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 15:40",
+   "kickoff_utc": "2026-12-03 12:40",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_4_5",
+    "pbx_iou_t2_h1_1_5"
+   ]
+  },
+  {
+   "id": 902773916,
+   "home": "Shabab Al Ahli Dubai U21",
+   "away": "Al Fujairah U21",
+   "league": "League U21",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 15:45",
+   "kickoff_utc": "2026-12-03 12:45",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2"
    ]
   }
  ]

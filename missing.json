@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03 22:53",
+ "updated_utc": "2026-12-03 23:38",
  "count": 29,
  "matches": [
   {
@@ -406,7 +406,6 @@
     "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_over_under_0_5",
-    "both_teams_to_score",
     "dc",
     "double_chance",
     "over_under_2_5",
@@ -652,7 +651,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "competitor1_over_under_0_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
@@ -688,7 +686,6 @@
    "markets": [
     "1st_half_over_under_0_5",
     "1x2",
-    "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 21:37",
- "count": 24,
+ "updated_utc": "2026-12-03 21:52",
+ "count": 23,
  "matches": [
   {
    "id": 902718642,
@@ -387,7 +387,6 @@
    "markets": [
     "1st_half_over_under_1_5",
     "1x2",
-    "btts",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
@@ -433,7 +432,6 @@
     "pb_cor_1x2",
     "pb_cor_ou_9_5",
     "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_1_5",
     "pb_cor_ou_t2_2_5",
     "pb_cor_ou_t2_3_5",
     "pbx_1x2_10m",
@@ -458,9 +456,7 @@
     "1x2",
     "3_way",
     "both_teams_to_score",
-    "btts",
     "dc",
-    "over_under_2_5",
     "over_under_4_5"
    ]
   },
@@ -473,11 +469,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-03 22:00",
    "kickoff_utc": "2026-12-03 19:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
     "1st_half_3_way",
@@ -495,7 +489,6 @@
     "ou25",
     "ou35",
     "over_under_2_5",
-    "over_under_3_5",
     "pb_cor_1x2",
     "pb_cor_dc",
     "pb_cor_ou_10_5",
@@ -504,7 +497,8 @@
     "pbx_dc_h2",
     "pbx_ou_0_10_0_5",
     "pbx_weh"
-   ]
+   ],
+   "stored_ft": "2-2"
   },
   {
    "id": 902766865,
@@ -523,35 +517,8 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "over_under_4_5",
     "over_under_5_5",
     "pbx_1x2_10m"
-   ]
-  },
-  {
-   "id": 902775842,
-   "home": "Middlesbrough U21",
-   "away": "Monaco U21",
-   "league": "Premier League International Cup",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 22:00",
-   "kickoff_utc": "2026-12-03 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "over_under_3_5"
    ]
   }
  ]

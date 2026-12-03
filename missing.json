@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 15:51",
- "count": 20,
+ "updated_utc": "2026-12-03 16:06",
+ "count": 19,
  "matches": [
   {
    "id": 902718642,
@@ -381,27 +381,6 @@
     "both_teams_to_score",
     "over_under_5_5",
     "pbx_ou_h2_1_5"
-   ]
-  },
-  {
-   "id": 902774202,
-   "home": "KCCA",
-   "away": "Blacks Power FC",
-   "league": "Premier League",
-   "country": "Uganda",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 16:00",
-   "kickoff_utc": "2026-12-03 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5",
-    "pbx_rtgwu_t1_3_5"
    ]
   },
   {

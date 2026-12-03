@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 11:36",
- "count": 16,
+ "updated_utc": "2026-12-03 12:36",
+ "count": 18,
  "matches": [
   {
    "id": 902712014,
@@ -331,6 +331,65 @@
     "ou35",
     "over_under_4_5"
    ]
+  },
+  {
+   "id": 902772272,
+   "home": "Shanghai Shenhua",
+   "away": "Svay Rieng FC",
+   "league": "AFC Champions League 2",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 13:00",
+   "kickoff_utc": "2026-12-03 10:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "competitor2_total_1_5",
+    "dc",
+    "dnb",
+    "double_chance",
+    "draw_no_bet",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_t2_3_5"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
+   "id": 902772274,
+   "home": "Machida Zelvia",
+   "away": "Tampines Rovers",
+   "league": "AFC Champions League 2",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 13:00",
+   "kickoff_utc": "2026-12-03 10:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_both_teams_to_score",
+    "both_teams_to_score",
+    "ou35",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_y_iou_t2_1_5"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

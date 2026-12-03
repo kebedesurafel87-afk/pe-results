@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03 17:52",
+ "updated_utc": "2026-12-03 18:07",
  "count": 20,
  "matches": [
   {
@@ -293,8 +293,6 @@
     "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
-    "ou35",
-    "over_under_3_5",
     "over_under_4_5",
     "pb_y_iou_t2_1_5"
    ],
@@ -357,7 +355,6 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "ou35",
     "over_under_4_5"
    ]
   },
@@ -405,18 +402,17 @@
    ]
   },
   {
-   "id": 902773893,
-   "home": "Fanja",
-   "away": "Seeb",
-   "league": "Professional League",
-   "country": "Oman",
+   "id": 902738734,
+   "home": "Al Jazira Abu Dhabi",
+   "away": "Al Ain",
+   "league": "Premier League",
+   "country": "United Arab Emirates",
    "sport": "football",
-   "kickoff_eat": "2026-12-03 18:20",
-   "kickoff_utc": "2026-12-03 15:20",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-03 18:25",
+   "kickoff_utc": "2026-12-03 15:25",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "1x2",
@@ -424,10 +420,14 @@
     "btts",
     "dc",
     "double_chance",
-    "ou15",
-    "over_under_1_5",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
     "pb_cor_ou_8_5"
-   ]
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

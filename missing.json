@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03 16:06",
+ "updated_utc": "2026-12-03 17:07",
  "count": 19,
  "matches": [
   {
@@ -384,14 +384,14 @@
    ]
   },
   {
-   "id": 902779838,
-   "home": "Kirkos FC (W)",
-   "away": "Arba Minch (W)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
+   "id": 902772291,
+   "home": "PWD de Bamenda",
+   "away": "Stade Renard",
+   "league": "Elite One",
+   "country": "Cameroon",
    "sport": "football",
-   "kickoff_eat": "2026-12-03 16:00",
-   "kickoff_utc": "2026-12-03 13:00",
+   "kickoff_eat": "2026-12-03 17:30",
+   "kickoff_utc": "2026-12-03 14:30",
    "status": "no_result",
    "needs": [
     "ft"

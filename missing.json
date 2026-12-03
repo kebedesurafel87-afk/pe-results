@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 07:20",
- "count": 17,
+ "updated_utc": "2026-12-03 07:50",
+ "count": 16,
  "matches": [
   {
    "id": 902712014,
@@ -284,12 +284,9 @@
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
     "pb_cor_1x2",
-    "pb_cor_ou_3w_10",
     "pb_cor_ou_t1_5",
     "pb_cor_ou_t2_4",
-    "pb_cor_ou_t2_4_5",
     "pb_cor_ou_t2_h1_1_5",
-    "pb_y_iou_t1_1_5",
     "pbx_1x2_10m",
     "pbx_1x2_15m",
     "pbx_ou_0_15_0_5"
@@ -316,7 +313,6 @@
     "competitor2_total_3_5",
     "dc",
     "pb_cor_1x2",
-    "pb_cor_ou_10_5",
     "pbx_1x2_10m"
    ],
    "stored_ft": "1-0"
@@ -339,9 +335,7 @@
     "competitor2_total_1_5",
     "competitor2_total_4_5",
     "dc",
-    "pb_cor_ou_t2_5_5",
-    "pb_cor_ou_t2_7_5",
-    "pbx_1x2_15m"
+    "pb_cor_ou_t2_7_5"
    ],
    "stored_ft": "1-0"
   },
@@ -368,58 +362,6 @@
     "pb_cor_ou_t2_7_5"
    ],
    "stored_ft": "1-2"
-  },
-  {
-   "id": 902713846,
-   "home": "Barcelona",
-   "away": "Atletico Madrid",
-   "league": "La Liga",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 23:30",
-   "kickoff_utc": "2026-12-02 20:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_4",
-    "handicap_hcp_1_0",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h2",
-    "pb_cor_ou_10",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_3",
-    "pb_cor_ou_t2_h1_0_5",
-    "pb_y_iou_t2_2",
-    "pb_y_iou_t2_2_5",
-    "pb_y_ou_4",
-    "pbx_1x2_10m",
-    "pbx_dc_15m",
-    "pbx_fls_1x2",
-    "pbx_fls_1x2_h1",
-    "pbx_weh"
-   ],
-   "stored_ft": "2-1"
   }
  ]
 }

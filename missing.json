@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-03 14:36",
+ "updated_utc": "2026-12-03 15:06",
  "count": 21,
  "matches": [
-  {
-   "id": 902712014,
-   "home": "Septemvri Sofia",
-   "away": "Levski Sofia",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-29 18:00",
-   "kickoff_utc": "2026-11-29 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
   {
    "id": 902718642,
    "home": "PFC Hebar",
@@ -438,6 +421,28 @@
     "double_chance",
     "ou35",
     "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902773914,
+   "home": "Al Arabi Umm Al Quwain U21",
+   "away": "Al Dhaid U21",
+   "league": "League U21",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 15:35",
+   "kickoff_utc": "2026-12-03 12:35",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "over_under_5_5",
+    "pbx_ou_h2_1_5"
    ]
   }
  ]

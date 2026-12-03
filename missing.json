@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 17:37",
- "count": 19,
+ "updated_utc": "2026-12-03 17:52",
+ "count": 20,
  "matches": [
   {
    "id": 902718642,
@@ -402,6 +402,31 @@
     "dc",
     "double_chance",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902773893,
+   "home": "Fanja",
+   "away": "Seeb",
+   "league": "Professional League",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 18:20",
+   "kickoff_utc": "2026-12-03 15:20",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou15",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
    ]
   }
  ]

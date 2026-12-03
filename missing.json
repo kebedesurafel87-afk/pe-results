@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 18:52",
- "count": 20,
+ "updated_utc": "2026-12-03 19:07",
+ "count": 21,
  "matches": [
   {
    "id": 902718642,
@@ -422,7 +422,6 @@
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
     "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
@@ -436,6 +435,52 @@
     "pbx_tgbts_2_5"
    ],
    "stored_ft": "0-3"
+  },
+  {
+   "id": 902756434,
+   "home": "Celje",
+   "away": "Radomlje",
+   "league": "Prva Liga",
+   "country": "Slovenia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 19:30",
+   "kickoff_utc": "2026-12-03 16:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_competitor1_over_under_2_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "dc",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "ou35",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_3_5",
+    "pbx_rtg_3_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "5-1"
   }
  ]
 }

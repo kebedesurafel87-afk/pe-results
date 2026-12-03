@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 07:50",
- "count": 16,
+ "updated_utc": "2026-12-03 08:06",
+ "count": 13,
  "matches": [
   {
    "id": 902712014,
@@ -292,76 +292,6 @@
     "pbx_ou_0_15_0_5"
    ],
    "stored_ft": "3-3"
-  },
-  {
-   "id": 902770231,
-   "home": "Fortuna Sittard",
-   "away": "Twente",
-   "league": "KNVB Beker",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 23:00",
-   "kickoff_utc": "2026-12-02 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "competitor2_total_3_5",
-    "dc",
-    "pb_cor_1x2",
-    "pbx_1x2_10m"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902761036,
-   "home": "Arosa",
-   "away": "Celta Vigo",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 23:00",
-   "kickoff_utc": "2026-12-02 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_1_5",
-    "competitor2_total_4_5",
-    "dc",
-    "pb_cor_ou_t2_7_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902761038,
-   "home": "Sestao River",
-   "away": "Villarreal CF",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-02 23:00",
-   "kickoff_utc": "2026-12-02 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_over_under_2_5",
-    "1x2",
-    "competitor1_over_under_1_5",
-    "competitor2_total_1_5",
-    "competitor2_total_3_5",
-    "dc",
-    "pb_cor_ou_t2_7_5"
-   ],
-   "stored_ft": "1-2"
   }
  ]
 }

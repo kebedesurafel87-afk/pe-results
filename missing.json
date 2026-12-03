@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 18:37",
- "count": 21,
+ "updated_utc": "2026-12-03 18:52",
+ "count": 20,
  "matches": [
   {
    "id": 902718642,
@@ -436,42 +436,6 @@
     "pbx_tgbts_2_5"
    ],
    "stored_ft": "0-3"
-  },
-  {
-   "id": 902763515,
-   "home": "Aris Limassol",
-   "away": "Omonia 29th May",
-   "league": "1st Division",
-   "country": "Cyprus",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 19:00",
-   "kickoff_utc": "2026-12-03 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "dc",
-    "handicap_hcp_0_4",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pb_cor_ou_9",
-    "pbx_dc_h2",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_iou_t1_h1_1_5",
-    "pbx_rbts",
-    "pbx_rtg_3_5",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "1-0"
   }
  ]
 }

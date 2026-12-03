@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 17:07",
- "count": 19,
+ "updated_utc": "2026-12-03 17:22",
+ "count": 21,
  "matches": [
   {
    "id": 902718642,
@@ -403,6 +403,76 @@
     "double_chance",
     "over_under_2_5"
    ]
+  },
+  {
+   "id": 902665470,
+   "home": "Al Shabab Riyadh",
+   "away": "Al Ettifaq",
+   "league": "Professional League",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 17:40",
+   "kickoff_utc": "2026-12-03 14:40",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards"
+   ],
+   "markets": [
+    "1st_half_correct_score",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way_over_under_5_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_6_5",
+    "pb_rcard",
+    "pbx_1x2_15m",
+    "pbx_weh"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
+   "id": 902665471,
+   "home": "Al-Taawoun Buraidah",
+   "away": "Abha",
+   "league": "Professional League",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-03 17:45",
+   "kickoff_utc": "2026-12-03 14:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "ou15",
+    "ou25",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_rcard",
+    "pbx_1x2_15m"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

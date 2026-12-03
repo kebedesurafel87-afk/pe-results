@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-03 06:05",
- "count": 32,
+ "updated_utc": "2026-12-03 06:20",
+ "count": 30,
  "matches": [
   {
    "id": 902712014,
@@ -74,23 +74,6 @@
    ]
   },
   {
-   "id": 902741547,
-   "home": "Lazio U20",
-   "away": "Cremonese U20",
-   "league": "Primavera Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 13:00",
-   "kickoff_utc": "2026-12-01 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902763945,
    "home": "NEC U19",
    "away": "Sparta Rotterdam U19",
@@ -126,25 +109,6 @@
     "1x2"
    ],
    "stored_ft": "3-0"
-  },
-  {
-   "id": 902744039,
-   "home": "Petrolul Ploiesti",
-   "away": "Sepsi OSK",
-   "league": "Romanian Cup",
-   "country": "Romania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 18:00",
-   "kickoff_utc": "2026-12-01 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "2-1"
   },
   {
    "id": 902764277,

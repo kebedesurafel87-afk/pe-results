@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 02:38",
- "count": 28,
+ "updated_utc": "2026-12-04 04:38",
+ "count": 29,
  "matches": [
   {
    "id": 902718642,
@@ -715,6 +715,23 @@
     "pbx_1x2_15m"
    ],
    "stored_ft": "5-0"
+  },
+  {
+   "id": 902779852,
+   "home": "Toyo University",
+   "away": "Tsukuba University",
+   "league": "University Championship",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 05:00",
+   "kickoff_utc": "2026-12-04 02:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
   }
  ]
 }

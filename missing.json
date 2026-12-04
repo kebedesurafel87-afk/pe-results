@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04 21:43",
+ "updated_utc": "2026-12-04 22:13",
  "count": 34,
  "matches": [
   {
@@ -594,24 +594,6 @@
    ]
   },
   {
-   "id": 902784374,
-   "home": "Miguelturreno (W)",
-   "away": "CD Toledo (W)",
-   "league": "Tercera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902770757,
    "home": "Bonner SC",
    "away": "Rodinghausen",
@@ -628,6 +610,23 @@
     "1x2",
     "both_teams_to_score",
     "dc"
+   ]
+  },
+  {
+   "id": 902784374,
+   "home": "Miguelturreno (W)",
+   "away": "CD Toledo (W)",
+   "league": "Tercera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 21:00",
+   "kickoff_utc": "2026-12-04 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   },
   {
@@ -678,48 +677,19 @@
    "status": "no_result",
    "needs": [
     "corners",
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "handicap_hcp_0_3",
     "over_under_3_5",
     "pb_cor_1x2",
     "pb_cor_ou_t2_3_5",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_iou_t1_h1_1_5",
-    "pbx_tgbts_2_5"
+    "pbx_iou_t1_h1_0_5"
    ]
-  },
-  {
-   "id": 902758069,
-   "home": "Liege",
-   "away": "KSC Lokeren-Temse",
-   "league": "First Division B",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 22:00",
-   "kickoff_utc": "2026-12-04 19:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "handicap_hcp_2_0",
-    "over_under_2_5",
-    "pb_cor_ou_3w_h1_5"
-   ],
-   "stored_ft": "2-1"
   },
   {
    "id": 902781100,
@@ -751,7 +721,6 @@
    "kickoff_utc": "2026-12-04 19:00",
    "status": "no_result",
    "needs": [
-    "corners",
     "ft"
    ],
    "markets": [
@@ -759,26 +728,52 @@
     "both_teams_to_score",
     "btts",
     "dc",
-    "pb_cor_ou_9_5",
     "pbx_iou_t2_h1_0_5"
    ]
   },
   {
-   "id": 902779863,
-   "home": "Marisca Mersch",
-   "away": "Jeunesse Canach",
-   "league": "Division of Honour",
-   "country": "Luxembourg",
+   "id": 902758069,
+   "home": "Liege",
+   "away": "KSC Lokeren-Temse",
+   "league": "First Division B",
+   "country": "Belgium",
    "sport": "football",
    "kickoff_eat": "2026-12-04 22:00",
    "kickoff_utc": "2026-12-04 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "handicap_hcp_2_0",
+    "over_under_2_5",
+    "pb_cor_ou_3w_h1_5"
+   ],
+   "stored_ft": "2-1"
+  },
+  {
+   "id": 902752093,
+   "home": "Kapfenberg",
+   "away": "First Vienna FC",
+   "league": "2 Liga",
+   "country": "Austria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 22:30",
+   "kickoff_utc": "2026-12-04 19:30",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
     "1x2",
-    "dc"
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
+    "over_under_1_5"
    ]
   }
  ]

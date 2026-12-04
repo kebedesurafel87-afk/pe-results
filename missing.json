@@ -1,25 +1,7 @@
 {
- "updated_utc": "2026-12-04 17:12",
- "count": 29,
+ "updated_utc": "2026-12-04 17:28",
+ "count": 27,
  "matches": [
-  {
-   "id": 902757624,
-   "home": "Germany U23 (W)",
-   "away": "USA U23 (W)",
-   "league": "Friendly Internationals U23 Women",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 20:15",
-   "kickoff_utc": "2026-11-30 17:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "4-3"
-  },
   {
    "id": 902764208,
    "home": "Khonkaen United U21",
@@ -649,29 +631,6 @@
     "pb_cor_ou_7_5",
     "pb_cor_ou_h1_3_5",
     "pbx_sbh_t2"
-   ]
-  },
-  {
-   "id": 902779368,
-   "home": "Yirga Chefe Bunna",
-   "away": "Nib FC",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 16:00",
-   "kickoff_utc": "2026-12-04 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_2_5"
    ]
   },
   {

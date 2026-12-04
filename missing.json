@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 21:13",
- "count": 29,
+ "updated_utc": "2026-12-04 21:43",
+ "count": 34,
  "matches": [
   {
    "id": 902764208,
@@ -227,8 +227,7 @@
     "pb_cor_1x2",
     "pb_cor_ou_9_5",
     "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_3_5",
-    "pbx_1x2_10m"
+    "pb_cor_ou_t2_3_5"
    ],
    "stored_ft": "0-0"
   },
@@ -295,7 +294,6 @@
     "pb_y_iou_t1_1_5",
     "pb_y_ou_2_5",
     "pb_y_ou_3_5",
-    "pbx_1x2_10m",
     "pbx_fls_ou_h1_12_5",
     "pbx_fls_ou_t1_10_5",
     "pbx_gm_15_30",
@@ -399,7 +397,6 @@
     "dc",
     "double_chance",
     "double_chance_over_under_1_5",
-    "pb_cor_dc",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t1_3_5",
     "pb_cor_ou_t2_4_5",
@@ -432,7 +429,6 @@
     "dc",
     "double_chance",
     "pb_cor_1x2",
-    "pb_cor_dc",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t2_4_5",
     "pb_y_1x2",
@@ -466,7 +462,6 @@
     "dc",
     "double_chance",
     "over_under_1_5",
-    "pb_cor_dc",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t1_5_5",
@@ -595,8 +590,7 @@
    "markets": [
     "1st_half_over_under_0_5",
     "competitor1_highest_scoring_half",
-    "dc",
-    "over_under_1_5"
+    "dc"
    ]
   },
   {
@@ -670,6 +664,121 @@
    "markets": [
     "1x2",
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902747495,
+   "home": "RKC Waalwijk",
+   "away": "AZ II",
+   "league": "Eerste Divisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 22:00",
+   "kickoff_utc": "2026-12-04 19:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "over_under_3_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_t2_3_5",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_iou_t1_h1_1_5",
+    "pbx_tgbts_2_5"
+   ]
+  },
+  {
+   "id": 902758069,
+   "home": "Liege",
+   "away": "KSC Lokeren-Temse",
+   "league": "First Division B",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 22:00",
+   "kickoff_utc": "2026-12-04 19:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "handicap_hcp_2_0",
+    "over_under_2_5",
+    "pb_cor_ou_3w_h1_5"
+   ],
+   "stored_ft": "2-1"
+  },
+  {
+   "id": 902781100,
+   "home": "Racing Portuense",
+   "away": "Recreativo Huelva II",
+   "league": "Tercera Div. RFEF Group 10",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 22:00",
+   "kickoff_utc": "2026-12-04 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "pbx_iou_t1_h1_0_5"
+   ]
+  },
+  {
+   "id": 902782306,
+   "home": "Charlton U21",
+   "away": "Stoke City U21",
+   "league": "Premier League U21 Cup",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 22:00",
+   "kickoff_utc": "2026-12-04 19:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "pb_cor_ou_9_5",
+    "pbx_iou_t2_h1_0_5"
+   ]
+  },
+  {
+   "id": 902779863,
+   "home": "Marisca Mersch",
+   "away": "Jeunesse Canach",
+   "league": "Division of Honour",
+   "country": "Luxembourg",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 22:00",
+   "kickoff_utc": "2026-12-04 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
    ]
   }
  ]

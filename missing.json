@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 15:27",
- "count": 32,
+ "updated_utc": "2026-12-04 15:42",
+ "count": 31,
  "matches": [
   {
    "id": 902757624,
@@ -681,43 +681,6 @@
    ]
   },
   {
-   "id": 902776640,
-   "home": "Maleyet Kafr El Zayiat",
-   "away": "Telecom Egypt",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 15:30",
-   "kickoff_utc": "2026-12-04 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902770229,
-   "home": "Kustosija",
-   "away": "Sesvete",
-   "league": "1 NL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 15:30",
-   "kickoff_utc": "2026-12-04 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902780435,
    "home": "Suwaiq",
    "away": "Al Oruba",
@@ -737,39 +700,49 @@
    ]
   },
   {
-   "id": 902665469,
-   "home": "Al Khaleej Saihat",
-   "away": "Al Ittihad Jeddah",
-   "league": "Professional League",
-   "country": "Saudi Arabia",
+   "id": 902779368,
+   "home": "Yirga Chefe Bunna",
+   "away": "Nib FC",
+   "league": "Higher League",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-04 15:55",
-   "kickoff_utc": "2026-12-04 12:55",
+   "kickoff_eat": "2026-12-04 16:00",
+   "kickoff_utc": "2026-12-04 13:00",
    "status": "no_result",
    "needs": [
     "ft",
     "ht"
    ],
    "markets": [
-    "1st_half_handicap_hcp_2_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
+    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "competitor2_total_3_5",
     "dc",
     "double_chance",
-    "draw_no_bet",
-    "ou25",
-    "over_under_2_5",
-    "over_under_4_5",
-    "pbx_rtgnlo_t2_1_5",
-    "pbx_weh"
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902781038,
+   "home": "Maccabi Herzliya",
+   "away": "Hapoel Rishon Lezion",
+   "league": "Liga Leumit",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 16:00",
+   "kickoff_utc": "2026-12-04 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "competitor1_highest_scoring_half",
+    "dc",
+    "over_under_1_5",
+    "over_under_4_5"
    ]
   }
  ]

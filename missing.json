@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04 22:13",
+ "updated_utc": "2026-12-04 22:28",
  "count": 34,
  "matches": [
   {
@@ -201,7 +201,6 @@
    "markets": [
     "1x2",
     "dc",
-    "over_under_2_5",
     "pb_cor_ou_9_5"
    ],
    "stored_ft": "0-3"
@@ -276,7 +275,6 @@
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "double_chance_over_under_1_5",
     "double_chance_over_under_4_5",
     "handicap_hcp_0_2",
     "ou25",
@@ -296,7 +294,6 @@
     "pb_y_ou_3_5",
     "pbx_fls_ou_h1_12_5",
     "pbx_fls_ou_t1_10_5",
-    "pbx_gm_15_30",
     "pbx_y_dc_h2"
    ],
    "stored_ft": "1-1"
@@ -320,7 +317,6 @@
     "1st_half_competitor1_over_under_0_5",
     "1x2",
     "3_way",
-    "3_way_over_under_1_5",
     "both_teams_to_score",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
@@ -523,8 +519,7 @@
     "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "dc",
-    "over_under_2_5"
+    "dc"
    ]
   },
   {
@@ -594,25 +589,6 @@
    ]
   },
   {
-   "id": 902770757,
-   "home": "Bonner SC",
-   "away": "Rodinghausen",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
    "id": 902784374,
    "home": "Miguelturreno (W)",
    "away": "CD Toledo (W)",
@@ -648,6 +624,23 @@
    ]
   },
   {
+   "id": 902770757,
+   "home": "Bonner SC",
+   "away": "Rodinghausen",
+   "league": "Regionalliga West",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 21:00",
+   "kickoff_utc": "2026-12-04 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
    "id": 902770760,
    "home": "Westfalia Rhynern",
    "away": "SG Wattenscheid 09",
@@ -661,8 +654,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "both_teams_to_score"
+    "1x2"
    ]
   },
   {
@@ -687,7 +679,6 @@
     "handicap_hcp_0_3",
     "over_under_3_5",
     "pb_cor_1x2",
-    "pb_cor_ou_t2_3_5",
     "pbx_iou_t1_h1_0_5"
    ]
   },
@@ -769,11 +760,9 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "double_chance",
     "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "over_under_1_5"
+    "handicap_hcp_3_0"
    ]
   }
  ]

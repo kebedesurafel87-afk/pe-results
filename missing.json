@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 14:27",
- "count": 27,
+ "updated_utc": "2026-12-04 14:42",
+ "count": 28,
  "matches": [
   {
    "id": 902718642,
@@ -651,6 +651,25 @@
     "both_teams_to_score",
     "dc",
     "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902776375,
+   "home": "Jarun Zagreb",
+   "away": "Uljanik",
+   "league": "2 NL",
+   "country": "Croatia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 15:00",
+   "kickoff_utc": "2026-12-04 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "correct_score",
     "over_under_2_5"
    ]
   }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 09:11",
- "count": 29,
+ "updated_utc": "2026-12-04 09:56",
+ "count": 27,
  "matches": [
   {
    "id": 902718642,
@@ -54,24 +54,6 @@
    ],
    "markets": [
     "double_chance"
-   ]
-  },
-  {
-   "id": 902763945,
-   "home": "NEC U19",
-   "away": "Sparta Rotterdam U19",
-   "league": "Eredivisie U19",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 15:00",
-   "kickoff_utc": "2026-12-01 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "handicap_hcp_0_2"
    ]
   },
   {
@@ -402,7 +384,6 @@
     "corners"
    ],
    "markets": [
-    "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_over_under_0_5",
     "dc",
@@ -471,7 +452,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "pb_cor_1x2",
     "pb_cor_1x2_h1",
     "pb_cor_ou_10_5",
     "pb_cor_ou_11",
@@ -510,7 +490,6 @@
     "1st_half_3_way",
     "1st_half_competitor1_over_under_0_5",
     "1x2",
-    "2nd_half_3_way",
     "3_way",
     "3_way_over_under_1_5",
     "both_teams_to_score",
@@ -529,7 +508,6 @@
     "pb_cor_ou_t2_3_5",
     "pb_y_iou_t2_1_5",
     "pb_y_iou_t2_2_5",
-    "pbx_1x2_10m",
     "pbx_dc_60m",
     "pbx_fls_ou_t1_11_5",
     "pbx_fls_ou_t1_12_5",
@@ -538,37 +516,6 @@
     "pbx_weh"
    ],
    "stored_ft": "2-1"
-  },
-  {
-   "id": 902776347,
-   "home": "Ajax",
-   "away": "Den Bosch",
-   "league": "KNVB Beker",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 23:00",
-   "kickoff_utc": "2026-12-03 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "2nd_half_double_chance",
-    "dc",
-    "over_under_3_5",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_7_5",
-    "pb_cor_ou_t2_1_5",
-    "pb_cor_ou_t2_2",
-    "pb_cor_ou_t2_2_5",
-    "pbx_1x2_10m",
-    "pbx_iou_t1_h1_0_5"
-   ],
-   "stored_ft": "5-2"
   },
   {
    "id": 902759847,
@@ -594,7 +541,6 @@
     "dc",
     "over_under_2_5",
     "pb_cor_1x2",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_t1_2_5",
     "pb_cor_ou_t2_5_5",
     "pb_cor_ou_t2_6_5",
@@ -603,7 +549,6 @@
     "pb_y_iou_t2_2_5",
     "pb_y_oe",
     "pb_y_ou_3_5",
-    "pbx_1x2_15m",
     "pbx_dc_60m",
     "pbx_dc_h2"
    ],
@@ -631,7 +576,6 @@
     "double_chance",
     "double_chance_over_under_1_5",
     "pb_cor_dc",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t1_3_5",
     "pb_cor_ou_t2_4_5",
@@ -666,7 +610,6 @@
     "double_chance",
     "pb_cor_1x2",
     "pb_cor_dc",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t2_4_5",
     "pb_y_1x2",
@@ -702,14 +645,12 @@
     "double_chance",
     "over_under_1_5",
     "pb_cor_dc",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t1_5_5",
     "pb_y_iou_t1_1_5",
     "pb_y_iou_t1_2_5",
-    "pb_y_oe",
-    "pbx_1x2_15m"
+    "pb_y_oe"
    ],
    "stored_ft": "5-0"
   },

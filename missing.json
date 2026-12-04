@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 18:43",
- "count": 29,
+ "updated_utc": "2026-12-04 19:13",
+ "count": 27,
  "matches": [
   {
    "id": 902764208,
@@ -249,7 +249,6 @@
    "markets": [
     "1x2",
     "dc",
-    "double_chance",
     "over_under_2_5",
     "pb_cor_ou_9_5"
    ],
@@ -345,7 +344,6 @@
     "pb_y_ou_2_5",
     "pb_y_ou_3_5",
     "pbx_1x2_10m",
-    "pbx_dc_60m",
     "pbx_fls_ou_h1_12_5",
     "pbx_fls_ou_t1_10_5",
     "pbx_gm_15_30",
@@ -387,7 +385,6 @@
     "pb_cor_ou_t2_3_5",
     "pb_y_iou_t2_1_5",
     "pb_y_iou_t2_2_5",
-    "pbx_dc_60m",
     "pbx_fls_ou_t1_11_5",
     "pbx_fls_ou_t1_12_5",
     "pbx_fls_ou_t2_10_5",
@@ -427,7 +424,6 @@
     "pb_y_iou_t2_2_5",
     "pb_y_oe",
     "pb_y_ou_3_5",
-    "pbx_dc_60m",
     "pbx_dc_h2"
    ],
    "stored_ft": "0-3"
@@ -494,7 +490,6 @@
     "pb_y_iou_t2_2_5",
     "pb_y_oe",
     "pb_y_ou_3_5",
-    "pbx_dc_60m",
     "pbx_dc_h2",
     "pbx_weh"
    ],
@@ -654,45 +649,6 @@
     "dc",
     "over_under_1_5",
     "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902784224,
-   "home": "Sululta Ketema",
-   "away": "Dessie Ketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 18:00",
-   "kickoff_utc": "2026-12-04 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "handicap_hcp_2_0",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902780541,
-   "home": "Nsuopun Fidelity FC",
-   "away": "Pro-Sports Academy",
-   "league": "1st Division",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 18:00",
-   "kickoff_utc": "2026-12-04 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04 19:13",
+ "updated_utc": "2026-12-04 20:13",
  "count": 27,
  "matches": [
   {
@@ -377,7 +377,6 @@
     "competitor1_over_under_3_5",
     "competitor2_total_0_5",
     "dc",
-    "over_under_2_5",
     "pb_cor_1x2",
     "pb_cor_ou_9_5",
     "pb_cor_ou_t1_6",
@@ -644,7 +643,6 @@
    ],
    "markets": [
     "1st_half_over_under_0_5",
-    "1x2",
     "competitor1_highest_scoring_half",
     "dc",
     "over_under_1_5",

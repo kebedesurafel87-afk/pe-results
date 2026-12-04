@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 13:27",
- "count": 29,
+ "updated_utc": "2026-12-04 13:42",
+ "count": 27,
  "matches": [
   {
    "id": 902718642,
@@ -96,56 +96,6 @@
     "over_under_1_5",
     "over_under_2_5"
    ]
-  },
-  {
-   "id": 902757240,
-   "home": "Gimnastica Torrelavega",
-   "away": "CD Alaves",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 23:00",
-   "kickoff_utc": "2026-12-01 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "pb_cor_ou_t2_4_5"
-   ],
-   "stored_ft": "0-2"
-  },
-  {
-   "id": 902758366,
-   "home": "CD Numancia",
-   "away": "Athletic Bilbao",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 23:00",
-   "kickoff_utc": "2026-12-01 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "3_way",
-    "competitor2_total_1_5",
-    "dc",
-    "handicap_hcp_3_0",
-    "pb_cor_1x2",
-    "pb_cor_ou_t1_2_5",
-    "pb_y_ou_4_5"
-   ],
-   "stored_ft": "0-2"
   },
   {
    "id": 902757239,

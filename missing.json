@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04 22:58",
+ "updated_utc": "2026-12-04 23:28",
  "count": 37,
  "matches": [
   {
@@ -720,7 +720,6 @@
    ],
    "markets": [
     "1x2",
-    "handicap_hcp_2_0",
     "pb_cor_ou_3w_h1_5"
    ],
    "stored_ft": "2-1"
@@ -759,28 +758,22 @@
     "corners"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_competitor1_over_under_0_5",
     "1st_half_double_chance",
     "1st_half_over_under_2_5",
     "1x2",
     "3_way",
-    "both_teams_to_score",
     "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
     "competitor1_over_under_5_5",
     "competitor2_total_0_5",
     "dc",
-    "double_chance_over_under_4_5",
     "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
-    "highest_scoring_half",
     "pb_cor_ou_10",
     "pb_cor_ou_t1_7_5",
     "pb_y_1x2",
     "pb_y_iou_t1_1_5",
-    "pbx_1x2_10m",
-    "pbx_weh"
+    "pbx_1x2_10m"
    ],
    "stored_ft": "3-2"
   },
@@ -800,27 +793,22 @@
     "corners_h1"
    ],
    "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
     "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_over_under_0_5",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
-    "double_chance_over_under_4_5",
     "handicap_hcp_0_2",
     "handicap_hcp_2_0",
     "over_under_0_5",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "over_under_both_teams_to_score_2_5",
     "pb_cor_1x2_h2",
     "pb_cor_dc",
     "pb_cor_ou_10",
@@ -856,7 +844,6 @@
     "corners_h1"
    ],
    "markets": [
-    "1st_half_handicap_hcp_0_1",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
@@ -870,7 +857,6 @@
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
     "over_under_1_5",
     "over_under_3_5",
     "over_under_4_5",
@@ -900,35 +886,27 @@
    "sport": "football",
    "kickoff_eat": "2026-12-04 23:15",
    "kickoff_utc": "2026-12-04 20:15",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_3_way",
     "1st_half_competitor1_over_under_0_5",
     "1st_half_double_chance",
     "1st_half_double_chance_both_teams_to_score",
-    "1st_half_handicap_hcp_0_1",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "3_way_over_under_1_5",
-    "3_way_over_under_4_5",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
     "competitor1_over_under_4_5",
     "competitor2_total_0_5",
-    "handicap_hcp_0_1",
     "handicap_hcp_0_4",
-    "handicap_hcp_0_5",
     "over_under_2_5",
     "over_under_3_5",
     "over_under_4_5",
@@ -943,9 +921,9 @@
     "pb_cor_ou_t2_h2_0_5",
     "pb_y_1x2",
     "pbx_fls_ou_t1_11_5",
-    "pbx_fls_ou_t1_13_5",
-    "pbx_weh"
-   ]
+    "pbx_fls_ou_t1_13_5"
+   ],
+   "stored_ft": "3-2"
   }
  ]
 }

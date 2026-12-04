@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 10:42",
- "count": 27,
+ "updated_utc": "2026-12-04 10:57",
+ "count": 26,
  "matches": [
   {
    "id": 902718642,
@@ -651,23 +651,6 @@
     "pb_y_oe"
    ],
    "stored_ft": "5-0"
-  },
-  {
-   "id": 902780450,
-   "home": "Friends United",
-   "away": "Noida City",
-   "league": "Delhi Senior Division",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 09:30",
-   "kickoff_utc": "2026-12-04 06:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
   }
  ]
 }

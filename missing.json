@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 20:43",
- "count": 34,
+ "updated_utc": "2026-12-04 21:13",
+ "count": 29,
  "matches": [
   {
    "id": 902764208,
@@ -59,54 +59,6 @@
     "over_under_1_5",
     "over_under_2_5"
    ]
-  },
-  {
-   "id": 902757239,
-   "home": "FC Cartagena",
-   "away": "CF Elche",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 23:00",
-   "kickoff_utc": "2026-12-01 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "competitor2_total_0_5",
-    "pb_cor_ou_t2_3_5",
-    "pb_y_ou_4_5",
-    "pbx_1x2_15m",
-    "pbx_dc_60m"
-   ],
-   "stored_ft": "3-3"
-  },
-  {
-   "id": 902757238,
-   "home": "CE Europa",
-   "away": "Rayo Vallecano",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 23:00",
-   "kickoff_utc": "2026-12-01 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_over_under_1_5",
-    "1x2",
-    "dc",
-    "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_5_5",
-    "pb_y_ou_4_5",
-    "pbx_1x2_15m"
-   ],
-   "stored_ft": "4-4"
   },
   {
    "id": 902671013,
@@ -644,84 +596,7 @@
     "1st_half_over_under_0_5",
     "competitor1_highest_scoring_half",
     "dc",
-    "over_under_1_5",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902760007,
-   "home": "Molde",
-   "away": "Viking",
-   "league": "Eliteserien",
-   "country": "Norway",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
-   "status": "no_result",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor1_over_under_0_5",
-    "1st_half_competitor2_over_under_0_5",
-    "1st_half_double_chance",
-    "1st_half_double_chance_both_teams_to_score",
-    "1st_half_handicap_hcp_2_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2",
-    "1st_half_over_under_3",
-    "1x2",
-    "2nd_half_over_under_3_5",
-    "3_way",
-    "3_way_both_teams_to_score",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "competitor2_total_3_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "double_chance_over_under_4_5",
-    "draw_no_bet",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_11",
-    "pb_cor_ou_11_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t1_h2_2_5",
-    "pb_cor_ou_t2_5_5",
-    "pb_cor_ou_t2_h1_1_5",
-    "pb_y_dc",
-    "pb_y_iou_t2_1_5",
-    "pb_y_ou_3_5",
-    "pbx_1x2_10m",
-    "pbx_dc_15m",
-    "pbx_dc_30m",
-    "pbx_dc_60m",
-    "pbx_iou_t2_h2_0_5",
-    "pbx_rbts",
-    "pbx_rtg_5_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh",
-    "pbx_y_iou_t1_h2_1_5",
-    "pbx_y_iou_t2_h1_0_5"
+    "over_under_1_5"
    ]
   },
   {
@@ -743,58 +618,6 @@
    ]
   },
   {
-   "id": 902752139,
-   "home": "Duisburg",
-   "away": "Waldhof Mannheim",
-   "league": "3. Liga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor1_clean_sheet",
-    "1st_half_competitor1_over_under_0_5",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "draw_no_bet",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_1x2_10m"
-   ]
-  },
-  {
-   "id": 902781090,
-   "home": "Bollullos CF",
-   "away": "Cordoba II",
-   "league": "Tercera Div. RFEF Group 10",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "btts",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902770757,
    "home": "Bonner SC",
    "away": "Rodinghausen",
@@ -810,8 +633,7 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "dc",
-    "over_under_2_5"
+    "dc"
    ]
   },
   {
@@ -829,26 +651,25 @@
    ],
    "markets": [
     "1x2",
-    "btts",
     "over_under_2_5"
    ]
   },
   {
-   "id": 902779824,
-   "home": "Locmine S CO",
-   "away": "Bayonne",
-   "league": "National 1",
-   "country": "France",
+   "id": 902770760,
+   "home": "Westfalia Rhynern",
+   "away": "SG Wattenscheid 09",
+   "league": "Regionalliga West",
+   "country": "Germany",
    "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
+   "kickoff_eat": "2026-12-04 21:30",
+   "kickoff_utc": "2026-12-04 18:30",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "dc",
-    "over_under_1_5"
+    "1x2",
+    "both_teams_to_score"
    ]
   }
  ]

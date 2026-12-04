@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04 22:43",
+ "updated_utc": "2026-12-04 22:58",
  "count": 37,
  "matches": [
   {
@@ -623,23 +623,6 @@
    ]
   },
   {
-   "id": 902770789,
-   "home": "Hertha Berlin II",
-   "away": "VSG Altglienicke",
-   "league": "Regionalliga Nordost",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 21:00",
-   "kickoff_utc": "2026-12-04 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902770760,
    "home": "Westfalia Rhynern",
    "away": "SG Wattenscheid 09",
@@ -779,7 +762,6 @@
     "1st_half_3_way",
     "1st_half_competitor1_over_under_0_5",
     "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_2",
     "1st_half_over_under_2_5",
     "1x2",
     "3_way",
@@ -828,7 +810,6 @@
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor2_total_0_5",
-    "competitor2_total_2_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
@@ -867,18 +848,15 @@
    "sport": "football",
    "kickoff_eat": "2026-12-04 23:00",
    "kickoff_utc": "2026-12-04 20:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "cards_h1",
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
@@ -887,7 +865,6 @@
     "competitor1_over_under_0_5",
     "competitor1_over_under_2_5",
     "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
@@ -895,7 +872,6 @@
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
     "over_under_1_5",
-    "over_under_2_5",
     "over_under_3_5",
     "over_under_4_5",
     "pb_cor_1x2",
@@ -911,8 +887,64 @@
     "pbx_1x2_10m",
     "pbx_fls_1x2_h1",
     "pbx_fls_ou_29_5",
-    "pbx_fls_ou_t1_h1_5_5",
-    "pbx_gm_0_15"
+    "pbx_fls_ou_t1_h1_5_5"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902760500,
+   "home": "Sporting Lisbon",
+   "away": "CS Maritimo",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 23:15",
+   "kickoff_utc": "2026-12-04 20:15",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_double_chance_both_teams_to_score",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way_over_under_1_5",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_4",
+    "handicap_hcp_0_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_3w_8",
+    "pb_cor_ou_9",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_h1_4_5",
+    "pb_cor_ou_t1_7_5",
+    "pb_cor_ou_t2_1_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_h2_0_5",
+    "pb_y_1x2",
+    "pbx_fls_ou_t1_11_5",
+    "pbx_fls_ou_t1_13_5",
+    "pbx_weh"
    ]
   }
  ]

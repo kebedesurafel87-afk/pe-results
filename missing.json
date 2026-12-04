@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-04 10:57",
- "count": 26,
+ "updated_utc": "2026-12-04 11:12",
+ "count": 27,
  "matches": [
   {
    "id": 902718642,
@@ -651,6 +651,23 @@
     "pb_y_oe"
    ],
    "stored_ft": "5-0"
+  },
+  {
+   "id": 902783554,
+   "home": "Lopburi City",
+   "away": "Royal Thai Air Force FC",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 11:30",
+   "kickoff_utc": "2026-12-04 08:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
   }
  ]
 }

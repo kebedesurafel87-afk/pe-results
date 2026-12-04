@@ -1,26 +1,7 @@
 {
- "updated_utc": "2026-12-04 14:57",
- "count": 29,
+ "updated_utc": "2026-12-04 15:12",
+ "count": 31,
  "matches": [
-  {
-   "id": 902718642,
-   "home": "PFC Hebar",
-   "away": "Beroe Stara Zagora",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-11-30 18:00",
-   "kickoff_utc": "2026-11-30 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance"
-   ]
-  },
   {
    "id": 902757624,
    "home": "Germany U23 (W)",
@@ -406,7 +387,6 @@
     "pb_y_ou_2_5",
     "pb_y_ou_3_5",
     "pbx_1x2_10m",
-    "pbx_btst1t2",
     "pbx_dc_60m",
     "pbx_fls_ou_h1_12_5",
     "pbx_fls_ou_t1_10_5",
@@ -650,7 +630,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "over_under_1_5",
     "over_under_2_5"
    ]
   },
@@ -673,20 +652,88 @@
    ]
   },
   {
-   "id": 902773883,
-   "home": "Al Mabarra",
-   "away": "Al Tadamon Tyre",
-   "league": "Lebanon Premier League",
-   "country": "Lebanon",
+   "id": 902776577,
+   "home": "EEPCO FC",
+   "away": "Wolaita Dicha",
+   "league": "Premier League",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-04 15:15",
-   "kickoff_utc": "2026-12-04 12:15",
+   "kickoff_eat": "2026-12-04 15:30",
+   "kickoff_utc": "2026-12-04 12:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "pb_cor_ou_7_5",
+    "pb_cor_ou_h1_3_5",
+    "pbx_sbh_t2"
+   ]
+  },
+  {
+   "id": 902776640,
+   "home": "Maleyet Kafr El Zayiat",
+   "away": "Telecom Egypt",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 15:30",
+   "kickoff_utc": "2026-12-04 12:30",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902770229,
+   "home": "Kustosija",
+   "away": "Sesvete",
+   "league": "1 NL",
+   "country": "Croatia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 15:30",
+   "kickoff_utc": "2026-12-04 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902780435,
+   "home": "Suwaiq",
+   "away": "Al Oruba",
+   "league": "1st Division",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-04 15:40",
+   "kickoff_utc": "2026-12-04 12:40",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance"
    ]
   }
  ]

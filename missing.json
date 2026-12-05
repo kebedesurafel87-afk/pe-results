@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 18:01",
- "count": 34,
+ "updated_utc": "2026-12-05 18:16",
+ "count": 24,
  "matches": [
   {
    "id": 902706991,
@@ -89,7 +89,6 @@
    ],
    "markets": [
     "1st_half_competitor1_over_under_0_5",
-    "1st_half_double_chance",
     "1st_half_over_under_2_5",
     "1x2",
     "competitor1_over_under_1_5",
@@ -240,11 +239,11 @@
    ]
   },
   {
-   "id": 902786118,
-   "home": "Fleet FC",
-   "away": "Burapha United",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
+   "id": 902784373,
+   "home": "Kandal",
+   "away": "Chheu Tom FC",
+   "league": "League 2",
+   "country": "Cambodia",
    "sport": "football",
    "kickoff_eat": "2026-12-05 11:30",
    "kickoff_utc": "2026-12-05 08:30",
@@ -253,16 +252,15 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "double_chance"
+    "1x2"
    ]
   },
   {
-   "id": 902784373,
-   "home": "Kandal",
-   "away": "Chheu Tom FC",
-   "league": "League 2",
-   "country": "Cambodia",
+   "id": 902786118,
+   "home": "Fleet FC",
+   "away": "Burapha United",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
    "sport": "football",
    "kickoff_eat": "2026-12-05 11:30",
    "kickoff_utc": "2026-12-05 08:30",
@@ -398,28 +396,6 @@
    ]
   },
   {
-   "id": 902789377,
-   "home": "Bahir Dar Kenema",
-   "away": "Ethiopia Nigd Bank",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:00",
-   "kickoff_utc": "2026-12-05 13:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_1_5"
-   ],
-   "stored_ft": "2-0"
-  },
-  {
    "id": 902784572,
    "home": "Monaco U19",
    "away": "Cavigal Nice SF U19",
@@ -530,249 +506,6 @@
    "markets": [
     "1x2",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902775820,
-   "home": "Havant & Waterlooville",
-   "away": "Chippenham Town",
-   "league": "Southern Premier League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:00",
-   "kickoff_utc": "2026-12-05 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902714244,
-   "home": "Willem II",
-   "away": "Feyenoord",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "correct_score",
-    "halftime_fulltime",
-    "handicap_hcp_1_0",
-    "handicap_hcp_3_0",
-    "handicap_hcp_4_0",
-    "ou35",
-    "over_under_3_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h2",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_10",
-    "pb_cor_ou_3w_9",
-    "pb_cor_ou_t1_2_5",
-    "pb_cor_ou_t1_h1_0_5",
-    "pb_cor_ou_t2_6_5",
-    "pb_cor_ou_t2_h1_4_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pbx_1x2_10m",
-    "pbx_1x2_60m",
-    "pbx_iou_t2_h1_0_5",
-    "pbx_iou_t2_h1_2_5",
-    "pbx_iou_t2_h2_0_5",
-    "pbx_ou_0_15_0_5",
-    "pbx_rtgwo_t2_1_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902763595,
-   "home": "Nacional Madeira",
-   "away": "Benfica",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_3_way",
-    "2nd_half_competitor2_over_under_0_5",
-    "2nd_half_double_chance",
-    "2nd_half_handicap_hcp_2_0",
-    "3_way",
-    "3_way_over_under_1_5",
-    "3_way_over_under_4_5",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_3_5",
-    "competitor2_total_4_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_3_0",
-    "handicap_hcp_4_0",
-    "handicap_hcp_5_0",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pb_cor_ou_10",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_9",
-    "pb_cor_ou_t1_2_5",
-    "pb_cor_ou_t1_h1_0_5",
-    "pb_cor_ou_t2_h2_2_5",
-    "pbx_1x2_10m",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902758797,
-   "home": "Lusail",
-   "away": "Al Rayyan",
-   "league": "Stars League",
-   "country": "Qatar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902760499,
-   "home": "CSKA Sofia",
-   "away": "Septemvri Sofia",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_1x2_10m",
-    "pbx_rtgwo_t1_2_5",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902774277,
-   "home": "Hapoel Petach Tikva",
-   "away": "Hapoel Ironi Kiryat Shmona",
-   "league": "Premier League",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "btts",
-    "dc",
-    "ou25",
-    "over_under_2_5",
-    "pbx_tgbts_2_5"
-   ]
-  },
-  {
-   "id": 902789388,
-   "home": "CD Belchite 97",
-   "away": "Real Zaragoza II",
-   "league": "Tercera Div. RFEF Group 17",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902789387,
-   "home": "CD Tarancon",
-   "away": "Almansa",
-   "league": "Tercera Div. RFEF Group 18",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902758757,
-   "home": "Fortuna Dusseldorf",
-   "away": "Wehen Wiesbaden",
-   "league": "3. Liga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 18:30",
-   "kickoff_utc": "2026-12-05 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
    ]
   }
  ]

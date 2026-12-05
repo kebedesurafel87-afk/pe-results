@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 13:45",
- "count": 32,
+ "updated_utc": "2026-12-05 14:00",
+ "count": 27,
  "matches": [
   {
    "id": 902706991,
@@ -20,135 +20,6 @@
    ]
   },
   {
-   "id": 902759847,
-   "home": "Amorebieta",
-   "away": "Osasuna",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 23:00",
-   "kickoff_utc": "2026-12-03 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_0_5",
-    "competitor2_total_3_5",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_t1_2_5",
-    "pb_cor_ou_t2_6_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_oe"
-   ],
-   "stored_ft": "0-3"
-  },
-  {
-   "id": 902783554,
-   "home": "Lopburi City",
-   "away": "Royal Thai Air Force FC",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 11:30",
-   "kickoff_utc": "2026-12-04 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902780434,
-   "home": "Asia Lion",
-   "away": "Enjoy Brother",
-   "league": "League 2",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 12:00",
-   "kickoff_utc": "2026-12-04 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902779370,
-   "home": "Bench Maji Buna FC",
-   "away": "Menge Belashangul",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 13:30",
-   "kickoff_utc": "2026-12-04 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902776375,
-   "home": "Jarun Zagreb",
-   "away": "Uljanik",
-   "league": "2 NL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 15:00",
-   "kickoff_utc": "2026-12-04 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "correct_score"
-   ]
-  },
-  {
-   "id": 902776577,
-   "home": "EEPCO FC",
-   "away": "Wolaita Dicha",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 15:30",
-   "kickoff_utc": "2026-12-04 12:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "pb_cor_ou_7_5",
-    "pb_cor_ou_h1_3_5",
-    "pbx_sbh_t2"
-   ]
-  },
-  {
    "id": 902784374,
    "home": "Miguelturreno (W)",
    "away": "CD Toledo (W)",
@@ -163,31 +34,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902747495,
-   "home": "RKC Waalwijk",
-   "away": "AZ II",
-   "league": "Eerste Divisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 22:00",
-   "kickoff_utc": "2026-12-04 19:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "over_under_3_5",
-    "pb_cor_1x2",
-    "pbx_iou_t1_h1_0_5"
    ]
   },
   {
@@ -270,7 +116,6 @@
     "3_way",
     "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
-    "competitor1_over_under_5_5",
     "dc",
     "handicap_hcp_0_3",
     "pb_cor_ou_10",
@@ -322,7 +167,6 @@
     "pb_cor_ou_t1_h1_2_5",
     "pb_cor_ou_t1_h2_2_5",
     "pb_cor_ou_t2_5",
-    "pb_cor_ou_t2_h2_2",
     "pb_y_iou_t2_1_5",
     "pb_y_ou_3_5",
     "pbx_1x2_10m"
@@ -367,7 +211,6 @@
     "pb_cor_ou_9_5",
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_h1_1_5",
-    "pb_cor_ou_t2_h2_0_5",
     "pb_y_iou_t2_2",
     "pb_y_iou_t2_2_5",
     "pb_y_ou_5_5",
@@ -419,7 +262,6 @@
     "pb_cor_ou_t1_7_5",
     "pb_cor_ou_t2_1_5",
     "pb_cor_ou_t2_2_5",
-    "pb_cor_ou_t2_h2_0_5",
     "pb_y_1x2",
     "pbx_fls_ou_t1_11_5"
    ],
@@ -709,6 +551,41 @@
    "markets": [
     "1x2",
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902786112,
+   "home": "Young Lions II",
+   "away": "Lion City Sailors II",
+   "league": "Premier League 2",
+   "country": "Singapore",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 14:30",
+   "kickoff_utc": "2026-12-05 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902763165,
+   "home": "Slask Wroclaw II",
+   "away": "Resovia Rzeszow",
+   "league": "2nd League",
+   "country": "Poland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 14:30",
+   "kickoff_utc": "2026-12-05 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
    ]
   }
  ]

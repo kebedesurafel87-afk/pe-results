@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 15:15",
- "count": 28,
+ "updated_utc": "2026-12-05 15:30",
+ "count": 32,
  "matches": [
   {
    "id": 902706991,
@@ -206,7 +206,6 @@
     "over_under_4_5",
     "pb_cor_1x2",
     "pb_cor_ou_9",
-    "pb_cor_ou_9_5",
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_h1_1_5",
     "pb_y_iou_t2_2_5",
@@ -438,24 +437,6 @@
    ]
   },
   {
-   "id": 902773840,
-   "home": "Elche II",
-   "away": "Real Murcia B",
-   "league": "Segunda Division RFEF. Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 13:00",
-   "kickoff_utc": "2026-12-05 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou35"
-   ]
-  },
-  {
    "id": 902785307,
    "home": "Debre Birhan Ketema",
    "away": "Addis Ketema",
@@ -584,25 +565,122 @@
     "1x2",
     "both_teams_to_score",
     "handicap_hcp_3_0",
-    "ou35",
-    "over_under_2_5"
+    "ou35"
    ]
   },
   {
-   "id": 902752090,
-   "home": "Malavan",
-   "away": "Shams Azar Qazvin",
-   "league": "Pro League",
-   "country": "Iran",
+   "id": 902789377,
+   "home": "Bahir Dar Kenema",
+   "away": "Ethiopia Nigd Bank",
+   "league": "Premier League",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-05 15:45",
-   "kickoff_utc": "2026-12-05 12:45",
+   "kickoff_eat": "2026-12-05 16:00",
+   "kickoff_utc": "2026-12-05 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "over_under_1_5",
+    "over_under_2_5"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902785702,
+   "home": "Young Boys U19",
+   "away": "FC Thun U19",
+   "league": "U19 Championship",
+   "country": "Switzerland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 16:00",
+   "kickoff_utc": "2026-12-05 13:00",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
+    "1x2",
+    "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902786069,
+   "home": "NAPSA Stars",
+   "away": "Trident",
+   "league": "Super League",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 16:00",
+   "kickoff_utc": "2026-12-05 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902788400,
+   "home": "Burayo Ketema",
+   "away": "Arba Minch",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 16:00",
+   "kickoff_utc": "2026-12-05 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902774171,
+   "home": "CR Beni Thour",
+   "away": "Paradou",
+   "league": "2nd Division",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 16:00",
+   "kickoff_utc": "2026-12-05 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
     "dc"
+   ]
+  },
+  {
+   "id": 902785712,
+   "home": "Groningen U21",
+   "away": "Jong De Graafschap U21",
+   "league": "League U21",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 16:00",
+   "kickoff_utc": "2026-12-05 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score"
    ]
   }
  ]

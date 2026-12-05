@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-05 07:44",
- "count": 33,
+ "updated_utc": "2026-12-05 08:44",
+ "count": 32,
  "matches": [
-  {
-   "id": 902764208,
-   "home": "Khonkaen United U21",
-   "away": "Suphanburi U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-01 11:30",
-   "kickoff_utc": "2026-12-01 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "double_chance"
-   ]
-  },
   {
    "id": 902706991,
    "home": "Greenock Morton",

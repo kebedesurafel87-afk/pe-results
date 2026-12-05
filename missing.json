@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 16:00",
- "count": 40,
+ "updated_utc": "2026-12-05 16:15",
+ "count": 28,
  "matches": [
   {
    "id": 902706991,
@@ -382,23 +382,6 @@
    ]
   },
   {
-   "id": 902783903,
-   "home": "FC Bejaia (W)",
-   "away": "Afak Relizane (W)",
-   "league": "League Women",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 12:30",
-   "kickoff_utc": "2026-12-05 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902782137,
    "home": "Frosinone U20",
    "away": "Spezia U19",
@@ -412,7 +395,6 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
     "dc"
    ]
   },
@@ -594,25 +576,6 @@
    ]
   },
   {
-   "id": 902782138,
-   "home": "Napoli U19",
-   "away": "Pescara U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902786050,
    "home": "USL Dunkerque U19",
    "away": "PSG U19",
@@ -633,174 +596,6 @@
    ]
   },
   {
-   "id": 902774850,
-   "home": "Milford",
-   "away": "Kaizer Chiefs",
-   "league": "Premier League",
-   "country": "South Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902770241,
-   "home": "Sambenedettese",
-   "away": "Ravenna",
-   "league": "Serie C Group B",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "competitor2_to_win_either_half",
-    "dc"
-   ]
-  },
-  {
-   "id": 902782132,
-   "home": "Brescia U19",
-   "away": "Sudtirol U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902782134,
-   "home": "Modena U19",
-   "away": "Virtus Entella U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902782130,
-   "home": "Renate U19",
-   "away": "Cremonese U20",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902784160,
-   "home": "Udinese U19",
-   "away": "Reggiana 1919 U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5",
-    "pbx_iou_t1_h1_0_5"
-   ]
-  },
-  {
-   "id": 902784159,
-   "home": "Salernitana 1919 U19",
-   "away": "Monopoli U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902782136,
-   "home": "Bari U19",
-   "away": "Avellino U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902782135,
-   "home": "Catanzaro U19",
-   "away": "Benevento U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902789340,
    "home": "Midlands Wanderers FC",
    "away": "FC Cape Town",
@@ -815,23 +610,6 @@
    ],
    "markets": [
     "double_chance"
-   ]
-  },
-  {
-   "id": 902780691,
-   "home": "Cjarlins Muzane",
-   "away": "Calvi Noale",
-   "league": "Serie D",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   }
  ]

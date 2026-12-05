@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 12:14",
- "count": 42,
+ "updated_utc": "2026-12-05 12:29",
+ "count": 32,
  "matches": [
   {
    "id": 902706991,
@@ -42,142 +42,6 @@
    ]
   },
   {
-   "id": 902773874,
-   "home": "Port U21",
-   "away": "Rasi Salai United U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 11:30",
-   "kickoff_utc": "2026-12-03 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902775856,
-   "home": "Newroz SC U21",
-   "away": "Amanat Baghdad U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 14:00",
-   "kickoff_utc": "2026-12-03 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902776773,
-   "home": "Al Sinaa SC U21",
-   "away": "Erbil SC U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 14:00",
-   "kickoff_utc": "2026-12-03 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902773933,
-   "home": "Akademija Pandev U19",
-   "away": "Vardar Skopje U19",
-   "league": "League U19",
-   "country": "North Macedonia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 15:00",
-   "kickoff_utc": "2026-12-03 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "double_chance",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902773914,
-   "home": "Al Arabi Umm Al Quwain U21",
-   "away": "Al Dhaid U21",
-   "league": "League U21",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 15:35",
-   "kickoff_utc": "2026-12-03 12:35",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902671009,
-   "home": "Termalica Bruk-Bet Nieciecza",
-   "away": "Jagiellonia Bialystok",
-   "league": "Poland Cup",
-   "country": "Poland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 19:00",
-   "kickoff_utc": "2026-12-03 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "pb_cor_ou_9_5"
-   ],
-   "stored_ft": "0-3"
-  },
-  {
-   "id": 902766036,
-   "home": "Hapoel Beer Sheva",
-   "away": "Hapoel Bnei Sakhnin",
-   "league": "Premier League",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 20:45",
-   "kickoff_utc": "2026-12-03 17:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_3_5"
-   ],
-   "stored_ft": "0-0"
-  },
-  {
    "id": 902774843,
    "home": "Mutilvera (W)",
    "away": "Osasuna C (W)",
@@ -194,96 +58,6 @@
     "1x2",
     "dc"
    ]
-  },
-  {
-   "id": 902706985,
-   "home": "Tottenham",
-   "away": "Fulham",
-   "league": "Premier League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 23:00",
-   "kickoff_utc": "2026-12-03 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_over_under_2_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_over_under_4_5",
-    "handicap_hcp_0_2",
-    "ou25",
-    "ou35",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_11",
-    "pb_cor_ou_t1_6_5",
-    "pb_cor_ou_t2_3_5",
-    "pb_cor_ou_t2_4_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_ou_2_5",
-    "pb_y_ou_3_5",
-    "pbx_fls_ou_h1_12_5",
-    "pbx_fls_ou_t1_10_5",
-    "pbx_y_dc_h2"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902641148,
-   "home": "Juventus",
-   "away": "Sassuolo",
-   "league": "Italy Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 23:00",
-   "kickoff_utc": "2026-12-03 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_competitor1_over_under_0_5",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor2_total_0_5",
-    "dc",
-    "pb_cor_1x2",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_6",
-    "pb_cor_ou_t1_7",
-    "pb_cor_ou_t2_3_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_iou_t2_2_5",
-    "pbx_fls_ou_t1_11_5",
-    "pbx_fls_ou_t1_12_5",
-    "pbx_fls_ou_t2_10_5",
-    "pbx_fls_ou_t2_12_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "2-1"
   },
   {
    "id": 902759847,
@@ -303,20 +77,15 @@
     "1x2",
     "3_way",
     "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "competitor2_total_3_5",
     "dc",
     "over_under_2_5",
     "pb_cor_1x2",
     "pb_cor_ou_t1_2_5",
-    "pb_cor_ou_t2_5_5",
     "pb_cor_ou_t2_6_5",
-    "pb_y_1x2",
     "pb_y_iou_t2_1_5",
     "pb_y_iou_t2_2_5",
-    "pb_y_oe",
-    "pb_y_ou_3_5",
-    "pbx_dc_h2"
+    "pb_y_oe"
    ],
    "stored_ft": "0-3"
   },
@@ -339,49 +108,11 @@
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "double_chance_over_under_1_5",
-    "pb_cor_ou_8_5",
     "pb_cor_ou_t1_3_5",
     "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_6_5",
-    "pb_y_1x2",
     "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
-    "pb_y_iou_t2_2_5",
-    "pb_y_ou_3_5"
-   ],
-   "stored_ft": "0-2"
-  },
-  {
-   "id": 902759842,
-   "home": "Real Jaen",
-   "away": "Valencia CF",
-   "league": "Copa del Rey",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 23:00",
-   "kickoff_utc": "2026-12-03 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "pb_cor_1x2",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t2_4_5",
-    "pb_y_1x2",
-    "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_iou_t2_2_5",
-    "pb_y_oe",
-    "pb_y_ou_3_5",
-    "pbx_dc_h2",
-    "pbx_weh"
+    "pb_y_iou_t2_2_5"
    ],
    "stored_ft": "0-2"
   },
@@ -405,8 +136,6 @@
     "dc",
     "double_chance",
     "over_under_1_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t1_5_5",
     "pb_y_iou_t1_1_5",
     "pb_y_iou_t1_2_5",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 21:01",
- "count": 25,
+ "updated_utc": "2026-12-05 21:16",
+ "count": 20,
  "matches": [
   {
    "id": 902783927,
@@ -241,7 +241,6 @@
     "2nd_half_3_way",
     "2nd_half_double_chance",
     "2nd_half_over_under_3_5",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "competitor1_highest_scoring_half",
@@ -322,7 +321,6 @@
    "markets": [
     "1x2",
     "competitor2_total_1_5",
-    "dc",
     "double_chance",
     "pbx_1x2_10m"
    ]
@@ -366,24 +364,6 @@
    "stored_ft": "0-1"
   },
   {
-   "id": 902781512,
-   "home": "Union Remich/Bous",
-   "away": "US Feulen",
-   "league": "Division of Honour",
-   "country": "Luxembourg",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 20:00",
-   "kickoff_utc": "2026-12-05 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902760002,
    "home": "Valerenga",
    "away": "Rosenborg",
@@ -405,7 +385,6 @@
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
-    "double_chance",
     "over_under_3_5",
     "pb_cor_ou_11",
     "pb_cor_ou_t1_3_5"
@@ -498,103 +477,6 @@
    ],
    "markets": [
     "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902756300,
-   "home": "Juve Stabia",
-   "away": "Benevento",
-   "league": "Serie B",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 21:30",
-   "kickoff_utc": "2026-12-05 18:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_dc",
-    "pb_cor_ou_t2_4_5",
-    "pbx_1x2_10m"
-   ]
-  },
-  {
-   "id": 902782366,
-   "home": "Velarde",
-   "away": "Castro",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 21:30",
-   "kickoff_utc": "2026-12-05 18:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902758053,
-   "home": "Rapid Vienna",
-   "away": "LASK Linz",
-   "league": "Bundesliga",
-   "country": "Austria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 21:30",
-   "kickoff_utc": "2026-12-05 18:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "ou25",
-    "over_under_2_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_4_5"
-   ]
-  },
-  {
-   "id": 902784149,
-   "home": "Dessel Sport",
-   "away": "KVV Thes Sport",
-   "league": "First Amateur Division",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 21:30",
-   "kickoff_utc": "2026-12-05 18:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "btts",
     "dc"
    ]
   }

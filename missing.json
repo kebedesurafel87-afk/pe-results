@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 11:44",
- "count": 39,
+ "updated_utc": "2026-12-05 12:14",
+ "count": 42,
  "matches": [
   {
    "id": 902706991,
@@ -33,23 +33,6 @@
    "sport": "football",
    "kickoff_eat": "2026-12-02 14:00",
    "kickoff_utc": "2026-12-02 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902770224,
-   "home": "Royal Rangers",
-   "away": "Shastri",
-   "league": "Delhi Senior Division",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-03 09:30",
-   "kickoff_utc": "2026-12-03 06:30",
    "status": "no_result",
    "needs": [
     "ft"
@@ -827,23 +810,6 @@
    ]
   },
   {
-   "id": 902786103,
-   "home": "Ayutthaya PK",
-   "away": "Kasem Bundit University",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 11:00",
-   "kickoff_utc": "2026-12-05 08:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902786118,
    "home": "Fleet FC",
    "away": "Burapha United",
@@ -945,6 +911,94 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902783931,
+   "home": "CR Belouizdad (W)",
+   "away": "ASEAC (W)",
+   "league": "League Women",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 12:30",
+   "kickoff_utc": "2026-12-05 09:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902783902,
+   "home": "Constantine (W)",
+   "away": "USM Alger (W)",
+   "league": "League Women",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 12:30",
+   "kickoff_utc": "2026-12-05 09:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902783904,
+   "home": "MC Alger (W)",
+   "away": "US Biskra (W)",
+   "league": "League Women",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 12:30",
+   "kickoff_utc": "2026-12-05 09:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902783932,
+   "home": "JF Khroub (W)",
+   "away": "JS Saoura (W)",
+   "league": "League Women",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 12:30",
+   "kickoff_utc": "2026-12-05 09:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902783903,
+   "home": "FC Bejaia (W)",
+   "away": "Afak Relizane (W)",
+   "league": "League Women",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 12:30",
+   "kickoff_utc": "2026-12-05 09:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_2_5"
    ]
   }
  ]

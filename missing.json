@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 12:45",
- "count": 34,
+ "updated_utc": "2026-12-05 13:00",
+ "count": 39,
  "matches": [
   {
    "id": 902706991,
@@ -557,23 +557,6 @@
    ]
   },
   {
-   "id": 902786119,
-   "home": "Udon Banchan United",
-   "away": "Khonkaen",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 11:30",
-   "kickoff_utc": "2026-12-05 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902784373,
    "home": "Kandal",
    "away": "Chheu Tom FC",
@@ -765,6 +748,132 @@
    "markets": [
     "both_teams_to_score",
     "dc"
+   ]
+  },
+  {
+   "id": 902750257,
+   "home": "Konyaspor",
+   "away": "Gaziantep",
+   "league": "Super Lig",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:30",
+   "kickoff_utc": "2026-12-05 10:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "over_under_2_5",
+    "pb_cor_dc",
+    "pb_cor_ou_t2_3_5"
+   ]
+  },
+  {
+   "id": 902764038,
+   "home": "Alashkert",
+   "away": "Urartu FC",
+   "league": "Premier League",
+   "country": "Armenia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:30",
+   "kickoff_utc": "2026-12-05 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_competitor1_over_under_0_5",
+    "1x2",
+    "dc",
+    "ou35"
+   ]
+  },
+  {
+   "id": 902786503,
+   "home": "Torpedo 2008 Kutaisi",
+   "away": "Dinamo Batumi",
+   "league": "Erovnuli Liga",
+   "country": "Georgia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:30",
+   "kickoff_utc": "2026-12-05 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou35",
+    "over_under_both_teams_to_score_2_5"
+   ]
+  },
+  {
+   "id": 902785307,
+   "home": "Debre Birhan Ketema",
+   "away": "Addis Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:30",
+   "kickoff_utc": "2026-12-05 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902786039,
+   "home": "Excelsior Maassluis U21",
+   "away": "Kloetinge U21",
+   "league": "League U21",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:30",
+   "kickoff_utc": "2026-12-05 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902764207,
+   "home": "Vihren Sandanski",
+   "away": "PFC Hebar",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:30",
+   "kickoff_utc": "2026-12-05 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

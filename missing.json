@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05 22:46",
+ "updated_utc": "2026-12-05 23:01",
  "count": 17,
  "matches": [
   {
@@ -170,7 +170,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_2_0",
@@ -336,24 +335,33 @@
    "stored_ft": "3-3"
   },
   {
-   "id": 902644479,
-   "home": "Barrow",
-   "away": "Kidderminster Harriers",
-   "league": "FA Cup",
-   "country": "England",
+   "id": 902756430,
+   "home": "Sporting Braga",
+   "away": "Arouca",
+   "league": "Primeira Liga",
+   "country": "Portugal",
    "sport": "football",
-   "kickoff_eat": "2026-12-05 23:00",
-   "kickoff_utc": "2026-12-05 20:00",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-05 23:30",
+   "kickoff_utc": "2026-12-05 20:30",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
-    "ht"
+    "corners",
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "handicap_hcp_0_2"
-   ]
+    "1st_half_3_way",
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "competitor1_over_under_3_5",
+    "dc",
+    "handicap_hcp_0_3",
+    "handicap_hcp_2_0",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_t2_h2_0_5"
+   ],
+   "stored_ft": "3-2"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 20:46",
- "count": 22,
+ "updated_utc": "2026-12-05 21:01",
+ "count": 25,
  "matches": [
   {
    "id": 902783927,
@@ -321,7 +321,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "competitor2_total_1_5",
     "dc",
     "double_chance",
@@ -503,27 +502,100 @@
    ]
   },
   {
-   "id": 902756308,
-   "home": "Nyiregyhaza Spartacus",
-   "away": "MTK",
-   "league": "NB I",
-   "country": "Hungary",
+   "id": 902756300,
+   "home": "Juve Stabia",
+   "away": "Benevento",
+   "league": "Serie B",
+   "country": "Italy",
    "sport": "football",
-   "kickoff_eat": "2026-12-05 21:15",
-   "kickoff_utc": "2026-12-05 18:15",
+   "kickoff_eat": "2026-12-05 21:30",
+   "kickoff_utc": "2026-12-05 18:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "over_under_2_5",
+    "pb_cor_dc",
+    "pb_cor_ou_t2_4_5",
+    "pbx_1x2_10m"
+   ]
+  },
+  {
+   "id": 902782366,
+   "home": "Velarde",
+   "away": "Castro",
+   "league": "Tercera Div. RFEF Group 3",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 21:30",
+   "kickoff_utc": "2026-12-05 18:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
+   "id": 902758053,
+   "home": "Rapid Vienna",
+   "away": "LASK Linz",
+   "league": "Bundesliga",
+   "country": "Austria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 21:30",
+   "kickoff_utc": "2026-12-05 18:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_4_5"
+   ]
+  },
+  {
+   "id": 902784149,
+   "home": "Dessel Sport",
+   "away": "KVV Thes Sport",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 21:30",
+   "kickoff_utc": "2026-12-05 18:30",
    "status": "no_result",
    "needs": [
     "ft",
     "ht"
    ],
    "markets": [
+    "1st_half_3_way",
     "1x2",
-    "2nd_half_both_teams_to_score",
-    "both_teams_to_score",
-    "dc",
-    "ou25",
-    "over_under_3_5",
-    "pbx_tgbts_2_5"
+    "btts",
+    "dc"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 15:30",
- "count": 32,
+ "updated_utc": "2026-12-05 15:45",
+ "count": 28,
  "matches": [
   {
    "id": 902706991,
@@ -75,25 +75,6 @@
    "stored_ft": "2-1"
   },
   {
-   "id": 902752093,
-   "home": "Kapfenberg",
-   "away": "First Vienna FC",
-   "league": "2 Liga",
-   "country": "Austria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-04 22:30",
-   "kickoff_utc": "2026-12-04 19:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance",
-    "handicap_hcp_3_0"
-   ]
-  },
-  {
    "id": 902774274,
    "home": "Union Saint-Gilloise",
    "away": "Westerlo",
@@ -115,7 +96,6 @@
     "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
     "dc",
-    "handicap_hcp_0_3",
     "pb_cor_ou_10",
     "pb_cor_ou_t1_7_5",
     "pb_y_1x2",
@@ -510,23 +490,6 @@
    ]
   },
   {
-   "id": 902763981,
-   "home": "Yantra Gabrovo",
-   "away": "Etar 1924 Veliko Tarnovo",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
    "id": 902785774,
    "home": "Melka Nono",
    "away": "Bishoftu Ketema",
@@ -612,23 +575,6 @@
    ]
   },
   {
-   "id": 902786069,
-   "home": "NAPSA Stars",
-   "away": "Trident",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:00",
-   "kickoff_utc": "2026-12-05 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902788400,
    "home": "Burayo Ketema",
    "away": "Arba Minch",
@@ -646,24 +592,6 @@
     "both_teams_to_score",
     "double_chance",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902774171,
-   "home": "CR Beni Thour",
-   "away": "Paradou",
-   "league": "2nd Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:00",
-   "kickoff_utc": "2026-12-05 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
    ]
   },
   {

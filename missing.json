@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05 21:46",
+ "updated_utc": "2026-12-05 22:01",
  "count": 21,
  "matches": [
   {
@@ -189,12 +189,10 @@
    "kickoff_utc": "2026-12-05 14:30",
    "status": "no_result",
    "needs": [
-    "corners",
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "pb_cor_ou_t1_4_5"
+    "both_teams_to_score"
    ]
   },
   {
@@ -372,24 +370,6 @@
    "stored_ft": "3-3"
   },
   {
-   "id": 902785422,
-   "home": "Nestos Chrisoupolis U19",
-   "away": "Niki Volou U19",
-   "league": "Super League 2 U19",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 20:00",
-   "kickoff_utc": "2026-12-05 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
    "id": 902714243,
    "home": "Sparta Rotterdam",
    "away": "NEC",
@@ -478,14 +458,14 @@
    ]
   },
   {
-   "id": 902756302,
-   "home": "GKS Katowice",
-   "away": "Legia Warszawa",
-   "league": "Ekstraklasa",
-   "country": "Poland",
+   "id": 902758072,
+   "home": "FC Zurich",
+   "away": "Lugano",
+   "league": "Super League",
+   "country": "Switzerland",
    "sport": "football",
-   "kickoff_eat": "2026-12-05 22:15",
-   "kickoff_utc": "2026-12-05 19:15",
+   "kickoff_eat": "2026-12-05 22:30",
+   "kickoff_utc": "2026-12-05 19:30",
    "status": "no_result",
    "needs": [
     "corners",
@@ -494,15 +474,55 @@
    ],
    "markets": [
     "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
     "1x2",
+    "2nd_half_handicap_hcp_1_0",
     "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
+    "competitor2_total_1_5",
     "dc",
     "double_chance",
-    "ou25",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_2",
+    "over_under_2_5",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t2_4_5",
+    "pbx_rbts",
+    "pbx_wbh"
+   ]
+  },
+  {
+   "id": 902717722,
+   "home": "Hannover 96",
+   "away": "Hertha BSC",
+   "league": "2 Bundesliga",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:30",
+   "kickoff_utc": "2026-12-05 19:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
     "over_under_2_5",
     "over_under_3_5",
-    "pb_cor_ou_t2_4_5"
+    "pb_cor_ou_10",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t1_4_5"
    ]
   }
  ]

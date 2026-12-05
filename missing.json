@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 23:16",
- "count": 16,
+ "updated_utc": "2026-12-05 23:32",
+ "count": 19,
  "matches": [
   {
    "id": 902783927,
@@ -329,6 +329,61 @@
     "pb_cor_ou_t1_4_5"
    ],
    "stored_ft": "3-3"
+  },
+  {
+   "id": 902760533,
+   "home": "Deportes Limache",
+   "away": "Deportes Conception",
+   "league": "Primera Division",
+   "country": "Chile",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 00:00",
+   "kickoff_utc": "2026-12-05 21:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "pb_cor_ou_10"
+   ]
+  },
+  {
+   "id": 902760535,
+   "home": "Huachipato",
+   "away": "Nublense",
+   "league": "Primera Division",
+   "country": "Chile",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 00:00",
+   "kickoff_utc": "2026-12-05 21:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "pb_cor_ou_9_5"
+   ]
+  },
+  {
+   "id": 902760563,
+   "home": "Deportes La Serena",
+   "away": "Audax Italiano",
+   "league": "Primera Division",
+   "country": "Chile",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 00:00",
+   "kickoff_utc": "2026-12-05 21:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "pb_cor_ou_10"
+   ]
   }
  ]
 }

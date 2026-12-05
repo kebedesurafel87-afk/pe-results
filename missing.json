@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 14:30",
- "count": 40,
+ "updated_utc": "2026-12-05 14:45",
+ "count": 27,
  "matches": [
   {
    "id": 902706991,
@@ -425,6 +425,24 @@
    ]
   },
   {
+   "id": 902782137,
+   "home": "Frosinone U20",
+   "away": "Spezia U19",
+   "league": "Primavera 2",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 13:00",
+   "kickoff_utc": "2026-12-05 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
    "id": 902773840,
    "home": "Elche II",
    "away": "Real Murcia B",
@@ -441,24 +459,6 @@
     "1x2",
     "dc",
     "ou35"
-   ]
-  },
-  {
-   "id": 902782137,
-   "home": "Frosinone U20",
-   "away": "Spezia U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 13:00",
-   "kickoff_utc": "2026-12-05 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc"
    ]
   },
   {
@@ -501,24 +501,6 @@
    ]
   },
   {
-   "id": 902763163,
-   "home": "Legia Warszawa II",
-   "away": "Znicz Pruszkow",
-   "league": "2nd League",
-   "country": "Poland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 14:00",
-   "kickoff_utc": "2026-12-05 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902786068,
    "home": "Bregalnica Stip U19",
    "away": "FK Ohrid Lihnidos U19",
@@ -549,168 +531,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902784432,
-   "home": "Adama City",
-   "away": "Gamo Chencha",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1x2",
-    "2nd_half_double_chance",
-    "both_teams_to_score",
-    "btts",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_1_0",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_iou_t2_h1_0_5",
-    "pbx_rtgwo_t1_1_5"
-   ]
-  },
-  {
-   "id": 902717721,
-   "home": "FC Nurnberg",
-   "away": "VfL Bochum",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "pb_cor_ou_10_5"
-   ]
-  },
-  {
-   "id": 902751196,
-   "home": "Hillerod",
-   "away": "HB Køge",
-   "league": "1st Division",
-   "country": "Denmark",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "over_under_1_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902717719,
-   "home": "FC Kaiserslautern",
-   "away": "SpVgg Greuther Fürth",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor1_over_under_0_5",
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_4_5"
-   ]
-  },
-  {
-   "id": 902779815,
-   "home": "Sutjeska",
-   "away": "Arsenal Tivat",
-   "league": "Prva Crnogorska Liga",
-   "country": "Montenegro",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902717720,
-   "home": "Karlsruher SC",
-   "away": "Holstein Kiel",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "halftime_fulltime",
-    "handicap_hcp_0_2",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_10",
-    "pb_cor_ou_t2_4_5"
+    "1x2"
    ]
   },
   {
@@ -731,136 +552,6 @@
    ]
   },
   {
-   "id": 902783925,
-   "home": "Montenegro (W)",
-   "away": "Moldova (W)",
-   "league": "Friendly Internationals Women",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "over_under_4_5",
-    "pbx_iou_t1_h1_1_5"
-   ]
-  },
-  {
-   "id": 902784211,
-   "home": "NK Hrvatski Dragovoljac",
-   "away": "Solin",
-   "league": "2 NL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902757794,
-   "home": "Garuda Yaksa",
-   "away": "Borneo FC",
-   "league": "Liga 1",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902763509,
-   "home": "Proleter Zrenjanin",
-   "away": "Bor 1919",
-   "league": "First League",
-   "country": "Serbia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902786040,
-   "home": "Soke 1970",
-   "away": "Aksehirspor",
-   "league": "TFF 3 League",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902764206,
-   "home": "Lokomotiv G. Oryahovitsa",
-   "away": "Ludogorets II",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902781893,
-   "home": "Vukovar 91",
-   "away": "Dugopolje",
-   "league": "1 NL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:00",
-   "kickoff_utc": "2026-12-05 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902763981,
    "home": "Yantra Gabrovo",
    "away": "Etar 1924 Veliko Tarnovo",
@@ -875,6 +566,42 @@
    ],
    "markets": [
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902709195,
+   "home": "Rodina Moscow",
+   "away": "CSKA Moscow",
+   "league": "Premier League",
+   "country": "Russia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 15:15",
+   "kickoff_utc": "2026-12-05 12:15",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_2_0",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_to_win_either_half",
+    "competitor2_total_0_5",
+    "competitor2_total_4_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_2_0",
+    "over_under_2_5",
+    "pb_cor_1x2_h1",
+    "pbx_dc_75m"
    ]
   }
  ]

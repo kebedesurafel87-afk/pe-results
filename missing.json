@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 13:00",
- "count": 39,
+ "updated_utc": "2026-12-05 13:15",
+ "count": 35,
  "matches": [
   {
    "id": 902706991,
@@ -609,23 +609,6 @@
    ]
   },
   {
-   "id": 902783926,
-   "home": "Amuzi Maden FA U21",
-   "away": "United SC U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 12:00",
-   "kickoff_utc": "2026-12-05 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902783931,
    "home": "CR Belouizdad (W)",
    "away": "ASEAC (W)",
@@ -751,76 +734,6 @@
    ]
   },
   {
-   "id": 902750257,
-   "home": "Konyaspor",
-   "away": "Gaziantep",
-   "league": "Super Lig",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 13:30",
-   "kickoff_utc": "2026-12-05 10:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_dc",
-    "pb_cor_ou_t2_3_5"
-   ]
-  },
-  {
-   "id": 902764038,
-   "home": "Alashkert",
-   "away": "Urartu FC",
-   "league": "Premier League",
-   "country": "Armenia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 13:30",
-   "kickoff_utc": "2026-12-05 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor1_over_under_0_5",
-    "1x2",
-    "dc",
-    "ou35"
-   ]
-  },
-  {
-   "id": 902786503,
-   "home": "Torpedo 2008 Kutaisi",
-   "away": "Dinamo Batumi",
-   "league": "Erovnuli Liga",
-   "country": "Georgia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 13:30",
-   "kickoff_utc": "2026-12-05 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "ou35",
-    "over_under_both_teams_to_score_2_5"
-   ]
-  },
-  {
    "id": 902785307,
    "home": "Debre Birhan Ketema",
    "away": "Addis Ketema",
@@ -860,14 +773,14 @@
    ]
   },
   {
-   "id": 902764207,
-   "home": "Vihren Sandanski",
-   "away": "PFC Hebar",
-   "league": "Second Professional League",
-   "country": "Bulgaria",
+   "id": 902785423,
+   "home": "Marko U19",
+   "away": "Zakynthos U19",
+   "league": "Super League 2 U19",
+   "country": "Greece",
    "sport": "football",
-   "kickoff_eat": "2026-12-05 13:30",
-   "kickoff_utc": "2026-12-05 10:30",
+   "kickoff_eat": "2026-12-05 13:45",
+   "kickoff_utc": "2026-12-05 10:45",
    "status": "no_result",
    "needs": [
     "ft"

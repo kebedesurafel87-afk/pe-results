@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05 20:16",
+ "updated_utc": "2026-12-05 20:31",
  "count": 21,
  "matches": [
   {
@@ -242,8 +242,6 @@
     "2nd_half_double_chance",
     "2nd_half_over_under_3_5",
     "3_way",
-    "3_way_both_teams_to_score",
-    "3_way_over_under_4_5",
     "both_teams_to_score",
     "btts",
     "competitor1_highest_scoring_half",
@@ -252,7 +250,6 @@
     "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
-    "competitor2_total_2_5",
     "competitor2_total_3_5",
     "competitor2_total_4_5",
     "dc",
@@ -286,7 +283,6 @@
     "pbx_gm_0_15",
     "pbx_iou_t2_h1_0_5",
     "pbx_tgbts_2_5",
-    "pbx_weh",
     "pbx_y_iou_t1_h1_0_5"
    ],
    "stored_ft": "4-4"
@@ -306,7 +302,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1x2",
     "dc"
    ],
    "stored_ft": "1-1"
@@ -349,8 +344,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
     "1x2",
     "both_halves_over_total_1_5",
     "both_teams_to_score",
@@ -358,7 +351,6 @@
     "double_chance",
     "handicap_hcp_0_1",
     "handicap_hcp_3_0",
-    "over_under_3_5",
     "over_under_4_5",
     "pb_cor_1x2",
     "pb_cor_1x2_h1",
@@ -367,7 +359,6 @@
     "pb_cor_ou_t1_h2_1_5",
     "pb_cor_ou_t2_5_5",
     "pb_cor_ou_t2_h2_1_5",
-    "pbx_dc_30m",
     "pbx_iou_t2_h1_0_5",
     "pbx_iou_t2_h2_0_5",
     "pbx_ou_0_15_0_5",
@@ -424,27 +415,6 @@
    "stored_ft": "3-3"
   },
   {
-   "id": 902752657,
-   "home": "FC Aarau",
-   "away": "Yverdon-Sport",
-   "league": "Challenge League",
-   "country": "Switzerland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 20:00",
-   "kickoff_utc": "2026-12-05 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "both_teams_to_score",
-    "btts",
-    "over_under_5_5"
-   ],
-   "stored_ft": "0-1"
-  },
-  {
    "id": 902785422,
    "home": "Nestos Chrisoupolis U19",
    "away": "Niki Volou U19",
@@ -472,11 +442,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-05 20:45",
    "kickoff_utc": "2026-12-05 17:45",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "corners",
-    "ft",
     "ht"
    ],
    "markets": [
@@ -496,13 +465,11 @@
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor2_total_0_5",
-    "competitor2_total_2_5",
     "competitor2_total_3_5",
     "dc",
     "double_chance",
     "double_chance_over_under_4_5",
     "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
     "over_under_2_5",
     "over_under_3_5",
     "pb_cor_ou_10",
@@ -515,8 +482,26 @@
     "pb_y_1x2",
     "pbx_1x2_10m",
     "pbx_bts_h2",
-    "pbx_dc_30m",
     "pbx_weh_t1"
+   ],
+   "stored_ft": "0-3"
+  },
+  {
+   "id": 902691151,
+   "home": "Olympiakos Piraeus",
+   "away": "AEK Athens",
+   "league": "Superleague",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 21:00",
+   "kickoff_utc": "2026-12-05 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "dc"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 22:01",
- "count": 21,
+ "updated_utc": "2026-12-05 22:16",
+ "count": 25,
  "matches": [
   {
    "id": 902783927,
@@ -119,7 +119,6 @@
    ],
    "markets": [
     "1x2",
-    "over_under_1_5",
     "over_under_2_5"
    ]
   },
@@ -137,27 +136,7 @@
     "ft"
    ],
    "markets": [
-    "over_under_1_5",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902756413,
-   "home": "Rudes",
-   "away": "Istra 1961",
-   "league": "HNL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 17:00",
-   "kickoff_utc": "2026-12-05 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "over_under_2_5",
-    "pbx_1x2_10m"
    ]
   },
   {
@@ -176,6 +155,23 @@
    "markets": [
     "dc",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902756413,
+   "home": "Rudes",
+   "away": "Istra 1961",
+   "league": "HNL",
+   "country": "Croatia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 17:00",
+   "kickoff_utc": "2026-12-05 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "pbx_1x2_10m"
    ]
   },
   {
@@ -227,7 +223,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
@@ -236,30 +231,22 @@
     "1st_half_over_under_1_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_3_way",
     "2nd_half_double_chance",
     "2nd_half_over_under_3_5",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
-    "competitor2_highest_scoring_half",
-    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "competitor2_total_3_5",
     "competitor2_total_4_5",
     "dc",
-    "dnb",
     "double_chance",
-    "handicap_hcp_0_1",
     "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
     "handicap_hcp_2_0",
     "handicap_hcp_3_0",
     "handicap_hcp_4_0",
     "over_under_4_5",
     "over_under_5_5",
-    "over_under_6_5",
     "pb_cor_1x2",
     "pb_cor_1x2_h2",
     "pb_cor_ou_10",
@@ -269,12 +256,9 @@
     "pb_cor_ou_t2_5_5",
     "pb_cor_ou_t2_h2_2_5",
     "pb_y_iou_t1_1_5",
-    "pb_y_ou_2_5",
     "pbx_1x2_10m",
     "pbx_1x2_30m",
     "pbx_fls_ou_24_5",
-    "pbx_fls_ou_t1_11_5",
-    "pbx_fls_ou_t1_12_5",
     "pbx_fls_ou_t2_8_5",
     "pbx_gm_0_15",
     "pbx_iou_t2_h1_0_5",
@@ -282,64 +266,6 @@
     "pbx_y_iou_t1_h1_0_5"
    ],
    "stored_ft": "4-4"
-  },
-  {
-   "id": 902756414,
-   "home": "Slaven Belupo",
-   "away": "Hajduk Split",
-   "league": "HNL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 20:00",
-   "kickoff_utc": "2026-12-05 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_1_5",
-    "double_chance",
-    "pbx_1x2_10m"
-   ]
-  },
-  {
-   "id": 902758074,
-   "home": "Vaduz",
-   "away": "BSC Young Boys",
-   "league": "Super League",
-   "country": "Switzerland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 20:00",
-   "kickoff_utc": "2026-12-05 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_halves_over_total_1_5",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_3_0",
-    "over_under_4_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t1_h1_0_5",
-    "pb_cor_ou_t1_h2_1_5",
-    "pb_cor_ou_t2_5_5",
-    "pb_cor_ou_t2_h2_1_5",
-    "pbx_iou_t2_h1_0_5",
-    "pbx_iou_t2_h2_0_5",
-    "pbx_ou_0_15_0_5",
-    "pbx_wbh",
-    "pbx_weh"
-   ],
-   "stored_ft": "0-1"
   },
   {
    "id": 902760002,
@@ -360,7 +286,6 @@
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
     "over_under_3_5",
@@ -368,6 +293,26 @@
     "pb_cor_ou_t1_3_5"
    ],
    "stored_ft": "3-3"
+  },
+  {
+   "id": 902756414,
+   "home": "Slaven Belupo",
+   "away": "Hajduk Split",
+   "league": "HNL",
+   "country": "Croatia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 20:00",
+   "kickoff_utc": "2026-12-05 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "competitor2_total_1_5",
+    "double_chance",
+    "pbx_1x2_10m"
+   ]
   },
   {
    "id": 902714243,
@@ -392,28 +337,21 @@
     "1st_half_handicap_hcp_2_0",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
-    "1st_half_over_under_3",
     "1x2",
-    "3_way",
     "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
     "competitor2_total_3_5",
     "dc",
     "double_chance",
-    "double_chance_over_under_4_5",
     "handicap_hcp_1_0",
     "over_under_2_5",
     "over_under_3_5",
-    "pb_cor_ou_10",
     "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_10",
     "pb_cor_ou_3w_9",
     "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t2_4_5",
     "pb_y_1x2",
     "pbx_1x2_10m",
@@ -458,46 +396,6 @@
    ]
   },
   {
-   "id": 902758072,
-   "home": "FC Zurich",
-   "away": "Lugano",
-   "league": "Super League",
-   "country": "Switzerland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 22:30",
-   "kickoff_utc": "2026-12-05 19:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_handicap_hcp_1_0",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "handicap_hcp_0_2",
-    "over_under_2_5",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_4_5",
-    "pbx_rbts",
-    "pbx_wbh"
-   ]
-  },
-  {
    "id": 902717722,
    "home": "Hannover 96",
    "away": "Hertha BSC",
@@ -506,24 +404,269 @@
    "sport": "football",
    "kickoff_eat": "2026-12-05 22:30",
    "kickoff_utc": "2026-12-05 19:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
     "dc",
     "over_under_2_5",
-    "over_under_3_5",
     "pb_cor_ou_10",
-    "pb_cor_ou_t1_3_5",
     "pb_cor_ou_t1_4_5"
+   ],
+   "stored_ft": "3-3"
+  },
+  {
+   "id": 902711960,
+   "home": "Napoli",
+   "away": "Lecce",
+   "league": "Serie A",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:45",
+   "kickoff_utc": "2026-12-05 19:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_over_under_2_5",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_10",
+    "pb_cor_ou_t1_6",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_cor_ou_t2_h2_2_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pbx_1x2_15m",
+    "pbx_1x2_30m",
+    "pbx_fls_ou_t1_9_5"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902712293,
+   "home": "RC Lens",
+   "away": "Le Havre",
+   "league": "Ligue 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:45",
+   "kickoff_utc": "2026-12-05 19:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "handicap_hcp_2_0",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "over_under_6_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h2_2_5",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_y_iou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_dc_75m",
+    "pbx_fls_ou_h1_11_5",
+    "pbx_y_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902712299,
+   "home": "Paris",
+   "away": "Le Mans",
+   "league": "Ligue 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:45",
+   "kickoff_utc": "2026-12-05 19:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_both_teams_to_score",
+    "2nd_half_handicap_hcp_0_2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "handicap_hcp_2_0",
+    "over_under_2_5",
+    "over_under_4_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_iou_t2_2_5",
+    "pbx_dc_75m",
+    "pbx_fls_ou_26_5",
+    "pbx_y_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902712296,
+   "home": "Racing Strasbourg",
+   "away": "FC Lorient",
+   "league": "Ligue 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:45",
+   "kickoff_utc": "2026-12-05 19:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "2nd_half_handicap_hcp_0_2",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance_over_under_3_5",
+    "handicap_hcp_0_2",
+    "over_under_1_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5",
+    "pbx_1x2_10m",
+    "pbx_gm_0_15"
+   ],
+   "stored_ft": "0-2"
+  },
+  {
+   "id": 902780720,
+   "home": "RAAL La Louviere",
+   "away": "Standard Liege",
+   "league": "Belgium Cup",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:45",
+   "kickoff_utc": "2026-12-05 19:45",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_2_0",
+    "1x2",
+    "dc"
    ]
+  },
+  {
+   "id": 902712301,
+   "home": "AS Monaco",
+   "away": "Angers",
+   "league": "Ligue 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 22:45",
+   "kickoff_utc": "2026-12-05 19:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_4",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_t1_6",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_y_iou_t2_1_5",
+    "pbx_ch_1_cor_1",
+    "pbx_fls_ou_t2_9_5",
+    "pbx_y_iou_t1_h1_0_5"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

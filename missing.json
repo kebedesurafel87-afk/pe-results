@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 18:16",
- "count": 24,
+ "updated_utc": "2026-12-05 18:31",
+ "count": 39,
  "matches": [
   {
    "id": 902706991,
@@ -307,26 +307,6 @@
    ]
   },
   {
-   "id": 902785307,
-   "home": "Debre Birhan Ketema",
-   "away": "Addis Ketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 13:30",
-   "kickoff_utc": "2026-12-05 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902786039,
    "home": "Excelsior Maassluis U21",
    "away": "Kloetinge U21",
@@ -506,6 +486,372 @@
    "markets": [
     "1x2",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902745377,
+   "home": "AGF Aarhus",
+   "away": "Randers FC",
+   "league": "Superligaen",
+   "country": "Denmark",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_to_win_either_half",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h2_0_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902758052,
+   "home": "TSV Hartberg",
+   "away": "Grazer AK",
+   "league": "Bundesliga",
+   "country": "Austria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t2_4",
+    "pbx_1x2_15m",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902758799,
+   "home": "Ujpest",
+   "away": "Paksi SE",
+   "league": "NB I",
+   "country": "Hungary",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "over_under_5_5",
+    "pbx_1x2_10m"
+   ]
+  },
+  {
+   "id": 902747454,
+   "home": "Club Africain",
+   "away": "Young Africans",
+   "league": "CAF Champions League",
+   "country": "Africa",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "dc",
+    "over_under_1_5",
+    "pb_cor_1x2"
+   ]
+  },
+  {
+   "id": 902756307,
+   "home": "İstanbul Basaksehir F.K.",
+   "away": "Fenerbahce",
+   "league": "Super Lig",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_3_0",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pbx_1x2_10m",
+    "pbx_tgbts_2_5",
+    "pbx_weh",
+    "pbx_weh_t2"
+   ]
+  },
+  {
+   "id": 902763516,
+   "home": "Apoel Nicosia",
+   "away": "Olympiakos Nicosia",
+   "league": "1st Division",
+   "country": "Cyprus",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "3_way",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902785294,
+   "home": "Turkey U19 (W)",
+   "away": "Finland U19 (W)",
+   "league": "UEFA Championship U19 Women Qualification",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_2_5",
+    "both_teams_to_score",
+    "dc",
+    "ou25",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902785295,
+   "home": "Portugal U19 (W)",
+   "away": "Sweden U19 (W)",
+   "league": "UEFA Championship U19 Women Qualification",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "ou25"
+   ]
+  },
+  {
+   "id": 902774276,
+   "home": "Hapoel Ramat Gan",
+   "away": "Hapoel Jerusalem",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "dc",
+    "pb_cor_ou_9_5"
+   ]
+  },
+  {
+   "id": 902781489,
+   "home": "Santurtzi",
+   "away": "Real Sociedad III",
+   "league": "Tercera Div. RFEF Group 4",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
+   "id": 902773850,
+   "home": "Club Atletico Central",
+   "away": "Mijas Las Lagunas",
+   "league": "Tercera Div. RFEF Group 4",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 902790625,
+   "home": "CD Huetor Vega",
+   "away": "Atletico Malagueno",
+   "league": "Tercera Div. RFEF Group 9",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902781085,
+   "home": "Acero",
+   "away": "Atletico Saguntino",
+   "league": "Tercera Div. RFEF Group 6",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902781087,
+   "home": "CD San Vicente",
+   "away": "CD Bunol",
+   "league": "Tercera Div. RFEF Group 6",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902773849,
+   "home": "Don Benito",
+   "away": "Real Betis B",
+   "league": "Tercera Div. RFEF Group 4",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 902781076,
+   "home": "Celtiga",
+   "away": "Antela FC",
+   "league": "Tercera Div. RFEF Group 1",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 19:00",
+   "kickoff_utc": "2026-12-05 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

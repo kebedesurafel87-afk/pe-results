@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 20:31",
- "count": 21,
+ "updated_utc": "2026-12-05 20:46",
+ "count": 22,
  "matches": [
   {
    "id": 902783927,
@@ -325,7 +325,6 @@
     "competitor2_total_1_5",
     "dc",
     "double_chance",
-    "over_under_3_5",
     "pbx_1x2_10m"
    ]
   },
@@ -428,8 +427,7 @@
     "ht"
    ],
    "markets": [
-    "1st_half_3_way",
-    "double_chance"
+    "1st_half_3_way"
    ],
    "stored_ft": "1-1"
   },
@@ -502,6 +500,30 @@
    "markets": [
     "both_teams_to_score",
     "dc"
+   ]
+  },
+  {
+   "id": 902756308,
+   "home": "Nyiregyhaza Spartacus",
+   "away": "MTK",
+   "league": "NB I",
+   "country": "Hungary",
+   "sport": "football",
+   "kickoff_eat": "2026-12-05 21:15",
+   "kickoff_utc": "2026-12-05 18:15",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "2nd_half_both_teams_to_score",
+    "both_teams_to_score",
+    "dc",
+    "ou25",
+    "over_under_3_5",
+    "pbx_tgbts_2_5"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 03:47",
- "count": 14,
+ "updated_utc": "2026-12-06 04:32",
+ "count": 13,
  "matches": [
   {
    "id": 902783927,
@@ -274,24 +274,6 @@
     "pb_cor_ou_t1_4_5"
    ],
    "stored_ft": "3-3"
-  },
-  {
-   "id": 902789379,
-   "home": "Miramar Rangers",
-   "away": "Wellington Phoenix (R)",
-   "league": "Premier League",
-   "country": "New Zealand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 04:00",
-   "kickoff_utc": "2026-12-06 01:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "handicap_hcp_0_3"
-   ]
   }
  ]
 }

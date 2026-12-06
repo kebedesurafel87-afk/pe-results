@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 06:47",
- "count": 3,
+ "updated_utc": "2026-12-06 07:32",
+ "count": 5,
  "matches": [
   {
    "id": 902763165,
@@ -51,6 +51,41 @@
    ],
    "markets": [
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902770666,
+   "home": "Ehime",
+   "away": "Ryukyu",
+   "league": "J3 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 08:00",
+   "kickoff_utc": "2026-12-06 05:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902770669,
+   "home": "Kamatamare Sanuki",
+   "away": "Fukushima United FC",
+   "league": "J3 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 08:00",
+   "kickoff_utc": "2026-12-06 05:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_1_5"
    ]
   }
  ]

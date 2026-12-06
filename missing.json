@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 20:50",
- "count": 13,
+ "updated_utc": "2026-12-06 21:05",
+ "count": 14,
  "matches": [
   {
    "id": 902763165,
@@ -238,6 +238,26 @@
     "ou25",
     "over_under_2_5",
     "pbx_1x2_10m"
+   ]
+  },
+  {
+   "id": 902771104,
+   "home": "GKS Tychy 71",
+   "away": "Stal Stalowa Wola",
+   "league": "2nd League",
+   "country": "Poland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 21:30",
+   "kickoff_utc": "2026-12-06 18:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_2_5",
+    "over_under_4_5"
    ]
   }
  ]

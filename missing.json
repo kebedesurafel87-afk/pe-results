@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 12:03",
- "count": 10,
+ "updated_utc": "2026-12-06 12:18",
+ "count": 8,
  "matches": [
   {
    "id": 902763165,
@@ -72,24 +72,6 @@
    ]
   },
   {
-   "id": 902789133,
-   "home": "New Taipei Hangyuan FC",
-   "away": "Tatung",
-   "league": "Premier League",
-   "country": "Chinese Taipei",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 10:00",
-   "kickoff_utc": "2026-12-06 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance"
-   ]
-  },
-  {
    "id": 902792185,
    "home": "Singburi Warriors",
    "away": "Phram Bangkok FC",
@@ -106,8 +88,7 @@
     "1x2",
     "both_teams_to_score",
     "double_chance",
-    "over_under_3_5",
-    "pbx_iou_t2_h1_0_5"
+    "over_under_3_5"
    ]
   },
   {
@@ -124,9 +105,7 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "double_chance",
-    "pbx_tsg_t2"
+    "both_teams_to_score"
    ]
   },
   {
@@ -162,25 +141,6 @@
    "markets": [
     "over_under_2_5",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902757788,
-   "home": "Austria Wien II",
-   "away": "FC Flyeralarm Admira",
-   "league": "2 Liga",
-   "country": "Austria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 12:30",
-   "kickoff_utc": "2026-12-06 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance",
-    "ou25"
    ]
   }
  ]

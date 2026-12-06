@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 15:04",
- "count": 21,
+ "updated_utc": "2026-12-06 15:19",
+ "count": 15,
  "matches": [
   {
    "id": 902763165,
@@ -139,7 +139,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "over_under_1_5"
    ]
   },
@@ -179,24 +178,6 @@
    ]
   },
   {
-   "id": 902789768,
-   "home": "Troyes U19",
-   "away": "Dijon U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 14:00",
-   "kickoff_utc": "2026-12-06 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way"
-   ]
-  },
-  {
    "id": 902790856,
    "home": "FC Jurong U23",
    "away": "Balestier Khalsa Fc (R)",
@@ -227,8 +208,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "over_under_2_5"
+    "1x2"
    ]
   },
   {
@@ -275,201 +255,21 @@
    ]
   },
   {
-   "id": 902717723,
-   "home": "Wolfsburg",
-   "away": "1. FC Magdeburg",
-   "league": "2 Bundesliga",
-   "country": "Germany",
+   "id": 902791789,
+   "home": "Khor Fakkan U23",
+   "away": "Sharjah SCC U23",
+   "league": "League U23",
+   "country": "United Arab Emirates",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 15:30",
-   "kickoff_utc": "2026-12-06 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_double_chance_both_teams_to_score",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_10",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t1_6_5",
-    "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_h1_0_5",
-    "pb_cor_ou_t2_h2_2_5",
-    "pb_y_dc",
-    "pbx_1x2_10m",
-    "pbx_dc_30m",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "0-3"
-  },
-  {
-   "id": 902784174,
-   "home": "Union Rochefortoise",
-   "away": "KV Mechelen",
-   "league": "Belgium Cup",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 15:30",
-   "kickoff_utc": "2026-12-06 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_2_0",
-    "1x2",
-    "both_teams_to_score",
-    "competitor2_total_0_5",
-    "competitor2_total_3_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "pb_cor_ou_10",
-    "pbx_1x2_10m"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902791805,
-   "home": "Kedus Giorgis",
-   "away": "Halaba City",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 15:30",
-   "kickoff_utc": "2026-12-06 12:30",
+   "kickoff_eat": "2026-12-06 15:45",
+   "kickoff_utc": "2026-12-06 12:45",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "pbx_rtg_1_5",
-    "pbx_weh_t1"
-   ]
-  },
-  {
-   "id": 902718170,
-   "home": "St. Pauli",
-   "away": "FC Heidenheim 1846",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 15:30",
-   "kickoff_utc": "2026-12-06 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_6",
-    "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_h2_1_5",
-    "pb_cor_ou_t2_h2_2_5",
-    "pbx_1x2_10m",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "2-1"
-  },
-  {
-   "id": 902789108,
-   "home": "Iliria Fushe-Kruje",
-   "away": "Korabi Peshkopi",
-   "league": "First Division",
-   "country": "Albania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 15:30",
-   "kickoff_utc": "2026-12-06 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
     "dc"
    ]
-  },
-  {
-   "id": 902718171,
-   "home": "SV Darmstadt 98",
-   "away": "Eintracht Braunschweig",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 15:30",
-   "kickoff_utc": "2026-12-06 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_10",
-    "pb_cor_ou_3w_10",
-    "pb_cor_ou_3w_9",
-    "pbx_weh_t1"
-   ],
-   "stored_ft": "1-0"
   }
  ]
 }

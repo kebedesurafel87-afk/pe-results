@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 07:32",
- "count": 5,
+ "updated_utc": "2026-12-06 07:47",
+ "count": 4,
  "matches": [
   {
    "id": 902763165,
@@ -68,23 +68,6 @@
    ],
    "markets": [
     "1x2",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902770669,
-   "home": "Kamatamare Sanuki",
-   "away": "Fukushima United FC",
-   "league": "J3 League",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 08:00",
-   "kickoff_utc": "2026-12-06 05:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
     "over_under_1_5"
    ]
   }

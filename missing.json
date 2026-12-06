@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 07:47",
- "count": 4,
+ "updated_utc": "2026-12-06 08:32",
+ "count": 5,
  "matches": [
   {
    "id": 902763165,
@@ -70,6 +70,25 @@
     "1x2",
     "over_under_1_5"
    ]
+  },
+  {
+   "id": 902755700,
+   "home": "Gamba Osaka",
+   "away": "Yokohama F  Marinos",
+   "league": "J1 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 09:00",
+   "kickoff_utc": "2026-12-06 06:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "competitor2_total_2_5",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "0-0"
   }
  ]
 }

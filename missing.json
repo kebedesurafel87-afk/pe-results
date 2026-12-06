@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 12:48",
- "count": 10,
+ "updated_utc": "2026-12-06 13:03",
+ "count": 13,
  "matches": [
   {
    "id": 902763165,
@@ -177,6 +177,72 @@
     "1x2",
     "both_teams_to_score",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902758788,
+   "home": "BB Erzurumspor",
+   "away": "Kocaelispor",
+   "league": "Super Lig",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 13:30",
+   "kickoff_utc": "2026-12-06 10:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_8_5",
+    "pbx_1x2_10m"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902771097,
+   "home": "Getafe II",
+   "away": "Real Madrid C",
+   "league": "Segunda Division RFEF. Group 5",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 13:30",
+   "kickoff_utc": "2026-12-06 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "ou15"
+   ]
+  },
+  {
+   "id": 902790062,
+   "home": "Al Ahed U20",
+   "away": "Tadamon Sour U20",
+   "league": "Lebanon U20 League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 13:30",
+   "kickoff_utc": "2026-12-06 10:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 02:32",
- "count": 15,
+ "updated_utc": "2026-12-06 03:02",
+ "count": 14,
  "matches": [
   {
    "id": 902783927,
@@ -290,23 +290,6 @@
    ],
    "markets": [
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902786599,
-   "home": "Academia Quintana FC",
-   "away": "Ponce FC",
-   "league": "National League",
-   "country": "Puerto Rico",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 03:00",
-   "kickoff_utc": "2026-12-06 00:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "pbx_iou_t1_h1_0_5"
    ]
   }
  ]

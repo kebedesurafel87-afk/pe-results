@@ -1,41 +1,7 @@
 {
- "updated_utc": "2026-12-06 06:32",
- "count": 6,
+ "updated_utc": "2026-12-06 06:47",
+ "count": 3,
  "matches": [
-  {
-   "id": 902783927,
-   "home": "Adamas United SA U21",
-   "away": "SP One Foundation U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 08:00",
-   "kickoff_utc": "2026-12-05 05:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902784373,
-   "home": "Kandal",
-   "away": "Chheu Tom FC",
-   "league": "League 2",
-   "country": "Cambodia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 11:30",
-   "kickoff_utc": "2026-12-05 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
   {
    "id": 902763165,
    "home": "Slask Wroclaw II",
@@ -85,23 +51,6 @@
    ],
    "markets": [
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902786395,
-   "home": "NGU Nagoya FC (W)",
-   "away": "Urawa Red Diamonds (W)",
-   "league": "Japan Cup Women",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 07:00",
-   "kickoff_utc": "2026-12-06 04:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   }
  ]

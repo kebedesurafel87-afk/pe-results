@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06 20:35",
+ "updated_utc": "2026-12-06 20:50",
  "count": 13,
  "matches": [
   {
@@ -201,42 +201,6 @@
    ]
   },
   {
-   "id": 902760550,
-   "home": "Estoril Praia",
-   "away": "Vitoria Guimaraes",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 21:00",
-   "kickoff_utc": "2026-12-06 18:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor2_total_0_5",
-    "dc",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "ou35",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_4_5"
-   ],
-   "stored_ft": "0-0"
-  },
-  {
    "id": 902786502,
    "home": "Africa Sports",
    "away": "OSA FC",
@@ -252,6 +216,28 @@
    "markets": [
     "dc",
     "handicap_hcp_1_0"
+   ]
+  },
+  {
+   "id": 902760557,
+   "home": "Anderlecht II",
+   "away": "FCV Dender EH",
+   "league": "First Division A",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 21:15",
+   "kickoff_utc": "2026-12-06 18:15",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "ou25",
+    "over_under_2_5",
+    "pbx_1x2_10m"
    ]
   }
  ]

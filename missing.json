@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 13:48",
- "count": 15,
+ "updated_utc": "2026-12-06 14:03",
+ "count": 18,
  "matches": [
   {
    "id": 902763165,
@@ -249,14 +249,14 @@
    ]
   },
   {
-   "id": 902714240,
-   "home": "SC Heerenveen",
-   "away": "Cambuur Leeuwarden",
-   "league": "Eredivisie",
-   "country": "Netherlands",
+   "id": 902711961,
+   "home": "Genoa",
+   "away": "Torino",
+   "league": "Serie A",
+   "country": "Italy",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 14:15",
-   "kickoff_utc": "2026-12-06 11:15",
+   "kickoff_eat": "2026-12-06 14:30",
+   "kickoff_utc": "2026-12-06 11:30",
    "status": "result_saved_parts_missing",
    "needs": [
     "cards",
@@ -266,52 +266,124 @@
    "markets": [
     "1st_half_3_way",
     "1st_half_both_teams_to_score",
-    "1st_half_competitor1_over_under_0_5",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_0_2",
     "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_competitor1_over_under_0_5",
-    "2nd_half_handicap_hcp_0_2",
-    "2nd_half_over_under_3",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_2_5",
     "3_way",
-    "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor1_over_under_4_5",
-    "competitor1_to_win_either_half",
+    "competitor1_over_under_2_5",
     "competitor2_total_0_5",
+    "competitor2_total_1_5",
     "competitor2_total_2_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
-    "double_chance_over_under_1_5",
+    "double_chance_over_under_3_5",
+    "double_chance_over_under_4_5",
     "draw_no_bet",
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "ou15",
+    "ou25",
     "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
     "pb_cor_1x2",
     "pb_cor_1x2_h1",
-    "pb_cor_ou_10",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t1_7_5",
-    "pb_cor_ou_t1_h1_2_5",
-    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_t1_4",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t1_h1_1_5",
     "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
     "pbx_1x2_10m",
-    "pbx_dc_30m",
-    "pbx_tgbts_2_5",
-    "pbx_weh",
-    "pbx_weh_t1"
+    "pbx_dc_h2",
+    "pbx_fls_ou_20_5",
+    "pbx_fls_ou_24_5",
+    "pbx_fls_ou_t1_9_5",
+    "pbx_fls_ou_t2_10_5",
+    "pbx_gm_0_15",
+    "pbx_gm_30_45",
+    "pbx_gm_45_60",
+    "pbx_ou_0_15_0_5",
+    "pbx_y_iou_t2_h1_0_5"
    ],
-   "stored_ft": "2-1"
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902709200,
+   "home": "Fakel",
+   "away": "FC Rostov",
+   "league": "Premier League",
+   "country": "Russia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 14:30",
+   "kickoff_utc": "2026-12-06 11:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902792626,
+   "home": "Racing Portuense (W)",
+   "away": "Cadiz (W)",
+   "league": "Tercera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 14:30",
+   "kickoff_utc": "2026-12-06 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902790856,
+   "home": "FC Jurong U23",
+   "away": "Balestier Khalsa Fc (R)",
+   "league": "Premier League 2",
+   "country": "Singapore",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 14:30",
+   "kickoff_utc": "2026-12-06 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_2_5"
+   ]
   }
  ]
 }

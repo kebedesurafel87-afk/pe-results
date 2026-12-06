@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-05 23:47",
- "count": 15,
+ "updated_utc": "2026-12-06 00:17",
+ "count": 13,
  "matches": [
   {
    "id": 902783927,
@@ -218,25 +218,6 @@
    "stored_ft": "3-3"
   },
   {
-   "id": 902756414,
-   "home": "Slaven Belupo",
-   "away": "Hajduk Split",
-   "league": "HNL",
-   "country": "Croatia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 20:00",
-   "kickoff_utc": "2026-12-05 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_1_5",
-    "double_chance"
-   ]
-  },
-  {
    "id": 902714243,
    "home": "Sparta Rotterdam",
    "away": "NEC",
@@ -273,24 +254,6 @@
     "pbx_bts_h2"
    ],
    "stored_ft": "0-3"
-  },
-  {
-   "id": 902691151,
-   "home": "Olympiakos Piraeus",
-   "away": "AEK Athens",
-   "league": "Superleague",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 21:00",
-   "kickoff_utc": "2026-12-05 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc"
-   ]
   },
   {
    "id": 902717722,

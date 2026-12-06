@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 13:33",
- "count": 17,
+ "updated_utc": "2026-12-06 13:48",
+ "count": 15,
  "matches": [
   {
    "id": 902763165,
@@ -85,7 +85,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
     "double_chance",
     "over_under_3_5"
@@ -232,59 +231,6 @@
    ]
   },
   {
-   "id": 902770918,
-   "home": "Atletico Madrid III",
-   "away": "Real Valladolid II",
-   "league": "Segunda Division RFEF. Group 5",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 14:00",
-   "kickoff_utc": "2026-12-06 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902791911,
-   "home": "Racing Alcazar (W)",
-   "away": "La Solana (W)",
-   "league": "Tercera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 14:00",
-   "kickoff_utc": "2026-12-06 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902791284,
-   "home": "Burgos Promesas",
-   "away": "CD Guijuelo",
-   "league": "Tercera Div. RFEF Group 8",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 14:00",
-   "kickoff_utc": "2026-12-06 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902789768,
    "home": "Troyes U19",
    "away": "Dijon U19",
@@ -301,6 +247,71 @@
     "1x2",
     "3_way"
    ]
+  },
+  {
+   "id": 902714240,
+   "home": "SC Heerenveen",
+   "away": "Cambuur Leeuwarden",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 14:15",
+   "kickoff_utc": "2026-12-06 11:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "2nd_half_competitor1_over_under_0_5",
+    "2nd_half_handicap_hcp_0_2",
+    "2nd_half_over_under_3",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor1_to_win_either_half",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "double_chance_over_under_1_5",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "ou35",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_10",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_7_5",
+    "pb_cor_ou_t1_h1_2_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_dc_30m",
+    "pbx_tgbts_2_5",
+    "pbx_weh",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

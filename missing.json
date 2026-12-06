@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 08:47",
- "count": 4,
+ "updated_utc": "2026-12-06 09:33",
+ "count": 7,
  "matches": [
   {
    "id": 902763165,
@@ -70,6 +70,67 @@
     "1x2",
     "over_under_1_5"
    ]
+  },
+  {
+   "id": 902756372,
+   "home": "Kashiwa Reysol",
+   "away": "Avispa Fukuoka",
+   "league": "J1 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 10:00",
+   "kickoff_utc": "2026-12-06 07:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "competitor1_over_under_0_5",
+    "over_under_2_5",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
+   "id": 902789133,
+   "home": "New Taipei Hangyuan FC",
+   "away": "Tatung",
+   "league": "Premier League",
+   "country": "Chinese Taipei",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 10:00",
+   "kickoff_utc": "2026-12-06 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902756373,
+   "home": "Machida Zelvia",
+   "away": "Fagiano Okayama",
+   "league": "J1 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 10:00",
+   "kickoff_utc": "2026-12-06 07:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "competitor1_over_under_0_5",
+    "double_chance_over_under_4_5",
+    "over_under_2_5",
+    "pb_cor_1x2"
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

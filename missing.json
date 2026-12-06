@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 06:02",
- "count": 8,
+ "updated_utc": "2026-12-06 06:32",
+ "count": 6,
  "matches": [
   {
    "id": 902783927,
@@ -25,23 +25,6 @@
    "away": "Chheu Tom FC",
    "league": "League 2",
    "country": "Cambodia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 11:30",
-   "kickoff_utc": "2026-12-05 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902786118,
-   "home": "Fleet FC",
-   "away": "Burapha United",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
    "sport": "football",
    "kickoff_eat": "2026-12-05 11:30",
    "kickoff_utc": "2026-12-05 08:30",
@@ -88,40 +71,6 @@
    ]
   },
   {
-   "id": 902784572,
-   "home": "Monaco U19",
-   "away": "Cavigal Nice SF U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 16:30",
-   "kickoff_utc": "2026-12-05 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902785699,
-   "home": "NAC Breda U21",
-   "away": "ADO Den Haag U21",
-   "league": "League U21",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 17:00",
-   "kickoff_utc": "2026-12-05 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902757790,
    "home": "FAC Wien",
    "away": "ASK Voitsberg",
@@ -136,6 +85,23 @@
    ],
    "markets": [
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902786395,
+   "home": "NGU Nagoya FC (W)",
+   "away": "Urawa Red Diamonds (W)",
+   "league": "Japan Cup Women",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 07:00",
+   "kickoff_utc": "2026-12-06 04:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

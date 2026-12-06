@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 14:18",
- "count": 15,
+ "updated_utc": "2026-12-06 14:34",
+ "count": 23,
  "matches": [
   {
    "id": 902763165,
@@ -265,6 +265,191 @@
    "markets": [
     "1x2",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902752641,
+   "home": "Burnley",
+   "away": "Preston North End",
+   "league": "EFL Championship",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "double_chance_over_under_4_5",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ah_2_5",
+    "pb_cor_ou_10",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_3w_10",
+    "pb_cor_ou_t1_6_5",
+    "pb_cor_ou_t1_h1_3_5",
+    "pb_cor_ou_t1_h2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_1",
+    "pbx_1x2_10m",
+    "pbx_gm_0_15",
+    "pbx_y_iou_t1_h1_0_5"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902766074,
+   "home": "Tekstilshchik",
+   "away": "Neftekhimik Nizhnekamsk",
+   "league": "1st Division",
+   "country": "Russia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902790630,
+   "home": "KF Bashkimi 1947 Kumanovo",
+   "away": "Skendija 79",
+   "league": "Prva Liga",
+   "country": "North Macedonia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902764204,
+   "home": "Rilski Sportist",
+   "away": "FC Fratria",
+   "league": "Second Professional League",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902766007,
+   "home": "Radnicki Kragujevas",
+   "away": "Partizan Beograd",
+   "league": "Super Liga",
+   "country": "Serbia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "handicap_hcp_0_2",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902770787,
+   "home": "Preussen 1894",
+   "away": "Chemnitzer FC",
+   "league": "Regionalliga Nordost",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902795903,
+   "home": "Mensajero",
+   "away": "Union Sur Yaiza",
+   "league": "Tercera Div. RFEF Group 12",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902793074,
+   "home": "Kucukcekmece Sinopspor",
+   "away": "Silivrispor",
+   "league": "TFF 3 League",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 15:00",
+   "kickoff_utc": "2026-12-06 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_1_5"
    ]
   }
  ]

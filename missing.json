@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 09:48",
- "count": 5,
+ "updated_utc": "2026-12-06 10:33",
+ "count": 10,
  "matches": [
   {
    "id": 902763165,
@@ -87,6 +87,99 @@
    "markets": [
     "1x2",
     "double_chance"
+   ]
+  },
+  {
+   "id": 902789131,
+   "home": "Racing Beirut U20",
+   "away": "Loubnan Al Moutahed U20",
+   "league": "Lebanon U20 League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 11:00",
+   "kickoff_utc": "2026-12-06 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902792185,
+   "home": "Singburi Warriors",
+   "away": "Phram Bangkok FC",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 11:00",
+   "kickoff_utc": "2026-12-06 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "double_chance",
+    "over_under_3_5",
+    "pbx_iou_t2_h1_0_5"
+   ]
+  },
+  {
+   "id": 902792184,
+   "home": "Samut Songkhram",
+   "away": "Phetchaburi",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 11:00",
+   "kickoff_utc": "2026-12-06 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902792182,
+   "home": "VRN Muangnont FC",
+   "away": "Thap Luang United",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 11:00",
+   "kickoff_utc": "2026-12-06 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "double_chance",
+    "pbx_tsg_t2"
+   ]
+  },
+  {
+   "id": 902792187,
+   "home": "Banbueng",
+   "away": "Pluakdaeng Rayong United",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 11:00",
+   "kickoff_utc": "2026-12-06 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score"
    ]
   }
  ]

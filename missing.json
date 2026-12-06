@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 19:04",
- "count": 14,
+ "updated_utc": "2026-12-06 19:34",
+ "count": 12,
  "matches": [
   {
    "id": 902763165,
@@ -197,36 +197,11 @@
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
-    "handicap_hcp_0_2",
     "pb_y_ou_2_5"
    ]
-  },
-  {
-   "id": 902747456,
-   "home": "Colombe du Dja et Lobo",
-   "away": "Simba SC",
-   "league": "CAF Champions League",
-   "country": "Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 19:00",
-   "kickoff_utc": "2026-12-06 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "pb_cor_ou_h1_4_5"
-   ],
-   "stored_ft": "0-0"
   },
   {
    "id": 902792117,
@@ -243,23 +218,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902791303,
-   "home": "Ports Authority FC",
-   "away": "Western United Freetown",
-   "league": "Premier League",
-   "country": "Sierra Leone",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 19:15",
-   "kickoff_utc": "2026-12-06 16:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
    ]
   }
  ]

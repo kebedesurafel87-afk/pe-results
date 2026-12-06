@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 17:19",
- "count": 16,
+ "updated_utc": "2026-12-06 17:34",
+ "count": 17,
  "matches": [
   {
    "id": 902763165,
@@ -68,7 +68,6 @@
    ],
    "markets": [
     "both_teams_to_score",
-    "double_chance",
     "over_under_3_5"
    ]
   },
@@ -173,7 +172,6 @@
    ],
    "markets": [
     "1x2",
-    "double_chance",
     "pbx_rtgnlo_t2_1_5"
    ]
   },
@@ -198,41 +196,6 @@
    ]
   },
   {
-   "id": 902786152,
-   "home": "Lille U19",
-   "away": "Versailles U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 16:30",
-   "kickoff_utc": "2026-12-06 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902789770,
-   "home": "Auxerre U19",
-   "away": "Montfermeil FC U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 16:30",
-   "kickoff_utc": "2026-12-06 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902789772,
    "home": "Paris U19",
    "away": "Nancy U19",
@@ -250,14 +213,14 @@
    ]
   },
   {
-   "id": 902789774,
-   "home": "Orleans U19",
-   "away": "Valenciennes U19",
-   "league": "League U19",
-   "country": "France",
+   "id": 902781866,
+   "home": "Vinhais",
+   "away": "Sporting Braga B",
+   "league": "Campeonato de Portugal",
+   "country": "Portugal",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 16:30",
-   "kickoff_utc": "2026-12-06 13:30",
+   "kickoff_eat": "2026-12-06 18:00",
+   "kickoff_utc": "2026-12-06 15:00",
    "status": "no_result",
    "needs": [
     "ft"
@@ -267,20 +230,99 @@
    ]
   },
   {
-   "id": 902786154,
-   "home": "Quevilly U19",
-   "away": "Amiens U19",
-   "league": "League U19",
-   "country": "France",
+   "id": 902745603,
+   "home": "Brondby",
+   "away": "Odense",
+   "league": "Superligaen",
+   "country": "Denmark",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 16:30",
-   "kickoff_utc": "2026-12-06 13:30",
+   "kickoff_eat": "2026-12-06 18:00",
+   "kickoff_utc": "2026-12-06 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "handicap_hcp_0_2",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_t1_5_5",
+    "pbx_1x2_10m",
+    "pbx_tgbts_2_5"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902761054,
+   "home": "Univ. de Concepcion",
+   "away": "Universidad Catolica",
+   "league": "Primera Division",
+   "country": "Chile",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 18:00",
+   "kickoff_utc": "2026-12-06 15:00",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
     "dc"
+   ]
+  },
+  {
+   "id": 902758766,
+   "home": "AS Eupen",
+   "away": "RFC Seraing",
+   "league": "First Division B",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 18:00",
+   "kickoff_utc": "2026-12-06 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "2nd_half_3_way",
+    "competitor1_over_under_0_5",
+    "dc",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "3-2"
+  },
+  {
+   "id": 902792630,
+   "home": "Toluca U19",
+   "away": "Monterrey U19",
+   "league": "Liga MX U19",
+   "country": "Mexico",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 18:00",
+   "kickoff_utc": "2026-12-06 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score"
    ]
   }
  ]

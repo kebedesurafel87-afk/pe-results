@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 12:33",
- "count": 11,
+ "updated_utc": "2026-12-06 12:48",
+ "count": 10,
  "matches": [
   {
    "id": 902763165,
@@ -157,24 +157,6 @@
     "ft"
    ],
    "markets": [
-    "dc"
-   ]
-  },
-  {
-   "id": 902789130,
-   "home": "Sagesse SC U20",
-   "away": "Al Nejmeh U20",
-   "league": "Lebanon U20 League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 13:00",
-   "kickoff_utc": "2026-12-06 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
     "dc"
    ]
   },

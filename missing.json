@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06 18:19",
+ "updated_utc": "2026-12-06 18:34",
  "count": 19,
  "matches": [
   {
@@ -213,24 +213,6 @@
    ]
   },
   {
-   "id": 902786105,
-   "home": "Athletic Adjame",
-   "away": "AS Divo",
-   "league": "League 2",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:30",
-   "kickoff_utc": "2026-12-06 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902784166,
    "home": "ISCA",
    "away": "San Pedro",
@@ -245,118 +227,6 @@
    ],
    "markets": [
     "btts"
-   ]
-  },
-  {
-   "id": 902786587,
-   "home": "FC Sol",
-   "away": "Bouake FC",
-   "league": "League 1",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:30",
-   "kickoff_utc": "2026-12-06 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902758762,
-   "home": "NAC Breda",
-   "away": "Volendam",
-   "league": "Eerste Divisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:45",
-   "kickoff_utc": "2026-12-06 15:45",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "3_way",
-    "3_way_over_under_2_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor1_over_under_3_5",
-    "competitor1_over_under_4_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "dc",
-    "handicap_hcp_0_4",
-    "over_under_3_5",
-    "pb_cor_ou_11",
-    "pb_cor_ou_h1_5_5",
-    "pb_cor_ou_t2_2_5"
-   ]
-  },
-  {
-   "id": 902760523,
-   "home": "Spartak Varna",
-   "away": "Botev Plovdiv",
-   "league": "First Professional League",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:45",
-   "kickoff_utc": "2026-12-06 15:45",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1x2",
-    "competitor2_total_2_5",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902758761,
-   "home": "Den Bosch",
-   "away": "Jong Ajax",
-   "league": "Eerste Divisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:45",
-   "kickoff_utc": "2026-12-06 15:45",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t2_3_5",
-    "pbx_tgbts_2_5"
    ]
   },
   {
@@ -384,7 +254,6 @@
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
@@ -398,6 +267,107 @@
     "pb_cor_ou_t2_h1_0_5",
     "pb_cor_ou_t2_h2_1_5",
     "pb_y_ou_2_5"
+   ]
+  },
+  {
+   "id": 902747456,
+   "home": "Colombe du Dja et Lobo",
+   "away": "Simba SC",
+   "league": "CAF Champions League",
+   "country": "Africa",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 19:00",
+   "kickoff_utc": "2026-12-06 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_1",
+    "1x2",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "pb_cor_ou_h1_4_5"
+   ]
+  },
+  {
+   "id": 902747458,
+   "home": "Wiliete SC",
+   "away": "Petro Luanda",
+   "league": "CAF Champions League",
+   "country": "Africa",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 19:00",
+   "kickoff_utc": "2026-12-06 16:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
+   ]
+  },
+  {
+   "id": 902792117,
+   "home": "Malaga II (W)",
+   "away": "Real Jaen (W)",
+   "league": "Tercera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 19:00",
+   "kickoff_utc": "2026-12-06 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902791858,
+   "home": "Mar Menor CF",
+   "away": "Aguilas B",
+   "league": "Tercera Div. RFEF Group 13",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 19:00",
+   "kickoff_utc": "2026-12-06 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902789344,
+   "home": "Renaissance Ezzmamra",
+   "away": "WAC Casablanca",
+   "league": "GNF 1",
+   "country": "Morocco",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 19:00",
+   "kickoff_utc": "2026-12-06 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
    ]
   }
  ]

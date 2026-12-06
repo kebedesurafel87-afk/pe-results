@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 22:35",
- "count": 15,
+ "updated_utc": "2026-12-06 23:05",
+ "count": 14,
  "matches": [
   {
    "id": 902763165,
@@ -141,24 +141,6 @@
    ]
   },
   {
-   "id": 902766000,
-   "home": "PAOK Salonika II",
-   "away": "Panserraikos",
-   "league": "SuperLeague 2",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 16:00",
-   "kickoff_utc": "2026-12-06 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "pbx_rtgnlo_t2_1_5"
-   ]
-  },
-  {
    "id": 902714237,
    "home": "ADO Den Haag",
    "away": "Excelsior Rotterdam",
@@ -218,25 +200,6 @@
    ]
   },
   {
-   "id": 902760557,
-   "home": "Anderlecht II",
-   "away": "FCV Dender EH",
-   "league": "First Division A",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 21:15",
-   "kickoff_utc": "2026-12-06 18:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_2_5",
-    "pbx_1x2_10m"
-   ]
-  },
-  {
    "id": 902771104,
    "home": "GKS Tychy 71",
    "away": "Stal Stalowa Wola",
@@ -271,6 +234,27 @@
    "markets": [
     "1st_half_3_way",
     "1x2"
+   ]
+  },
+  {
+   "id": 902792635,
+   "home": "Alianza Lima (R)",
+   "away": "Sporting Cristal (R)",
+   "league": "Terceira Division",
+   "country": "Peru",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 23:30",
+   "kickoff_utc": "2026-12-06 20:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2"
    ]
   }
  ]

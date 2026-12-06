@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 17:34",
- "count": 17,
+ "updated_utc": "2026-12-06 17:49",
+ "count": 15,
  "matches": [
   {
    "id": 902763165,
@@ -158,24 +158,6 @@
    ]
   },
   {
-   "id": 902766000,
-   "home": "PAOK Salonika II",
-   "away": "Panserraikos",
-   "league": "SuperLeague 2",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 16:00",
-   "kickoff_utc": "2026-12-06 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "pbx_rtgnlo_t2_1_5"
-   ]
-  },
-  {
    "id": 902795918,
    "home": "Fasil Kenema",
    "away": "Mekelakeya",
@@ -196,6 +178,24 @@
    ]
   },
   {
+   "id": 902766000,
+   "home": "PAOK Salonika II",
+   "away": "Panserraikos",
+   "league": "SuperLeague 2",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 16:00",
+   "kickoff_utc": "2026-12-06 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "pbx_rtgnlo_t2_1_5"
+   ]
+  },
+  {
    "id": 902789772,
    "home": "Paris U19",
    "away": "Nancy U19",
@@ -213,116 +213,170 @@
    ]
   },
   {
-   "id": 902781866,
-   "home": "Vinhais",
-   "away": "Sporting Braga B",
-   "league": "Campeonato de Portugal",
-   "country": "Portugal",
+   "id": 902760524,
+   "home": "CD Castellon",
+   "away": "UD Almeria",
+   "league": "Segunda Division",
+   "country": "Spain",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 18:00",
-   "kickoff_utc": "2026-12-06 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902745603,
-   "home": "Brondby",
-   "away": "Odense",
-   "league": "Superligaen",
-   "country": "Denmark",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:00",
-   "kickoff_utc": "2026-12-06 15:00",
+   "kickoff_eat": "2026-12-06 18:15",
+   "kickoff_utc": "2026-12-06 15:15",
    "status": "result_saved_parts_missing",
    "needs": [
-    "corners"
+    "cards",
+    "corners",
+    "corners_h1"
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_double_chance",
     "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "over_under_2_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h2_2_5",
+    "pb_y_dc"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902713867,
+   "home": "Athletic Bilbao",
+   "away": "Real Madrid",
+   "league": "La Liga",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-06 18:15",
+   "kickoff_utc": "2026-12-06 15:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_1x2_both_teams_to_score",
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_handicap_hcp_2_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_competitor2_over_under_0_5",
+    "2nd_half_double_chance",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_2_5",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
+    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "competitor2_total_3_5",
+    "competitor2_total_4_5",
+    "correct_score",
     "dc",
+    "double_chance",
+    "double_chance_over_under_2_5",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_1",
     "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
+    "handicap_hcp_4_0",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
     "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_5_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_1x2_h2",
+    "pb_cor_dc",
+    "pb_cor_ou_10",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_cor_ou_t2_h1_2_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pb_cor_ou_t2_h2_2_5",
+    "pb_y_1x2",
+    "pb_y_dc",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t1_3_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_4",
     "pbx_1x2_10m",
-    "pbx_tgbts_2_5"
+    "pbx_1x2_15m",
+    "pbx_ch_2_y_1",
+    "pbx_dc_15m",
+    "pbx_fls_ou_25_5",
+    "pbx_fls_ou_t2_10_5",
+    "pbx_fls_ou_t2_9_5",
+    "pbx_gm_45_60",
+    "pbx_hsh",
+    "pbx_iou_t2_h2_0_5",
+    "pbx_ou_0_10_0_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh",
+    "pbx_weh_t2",
+    "pbx_y_iou_t2_h1_0_5"
    ],
-   "stored_ft": "2-2"
+   "stored_ft": "1-1"
   },
   {
-   "id": 902761054,
-   "home": "Univ. de Concepcion",
-   "away": "Universidad Catolica",
-   "league": "Primera Division",
-   "country": "Chile",
+   "id": 902644476,
+   "home": "Crewe Alexandra",
+   "away": "Plymouth Argyle",
+   "league": "FA Cup",
+   "country": "England",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 18:00",
-   "kickoff_utc": "2026-12-06 15:00",
+   "kickoff_eat": "2026-12-06 18:15",
+   "kickoff_utc": "2026-12-06 15:15",
    "status": "no_result",
    "needs": [
-    "ft"
+    "ft",
+    "ht"
    ],
    "markets": [
+    "1st_half_handicap_hcp_2_0",
     "1x2",
     "both_teams_to_score",
-    "competitor2_total_0_5",
-    "dc"
-   ]
-  },
-  {
-   "id": 902758766,
-   "home": "AS Eupen",
-   "away": "RFC Seraing",
-   "league": "First Division B",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:00",
-   "kickoff_utc": "2026-12-06 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "2nd_half_3_way",
+    "btts",
     "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
     "dc",
-    "pb_cor_ou_9_5"
-   ],
-   "stored_ft": "3-2"
-  },
-  {
-   "id": 902792630,
-   "home": "Toluca U19",
-   "away": "Monterrey U19",
-   "league": "Liga MX U19",
-   "country": "Mexico",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 18:00",
-   "kickoff_utc": "2026-12-06 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
+    "double_chance",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_tgbts_2_5"
    ]
   }
  ]

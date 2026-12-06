@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 18:34",
- "count": 19,
+ "updated_utc": "2026-12-06 18:49",
+ "count": 17,
  "matches": [
   {
    "id": 902763165,
@@ -196,23 +196,6 @@
    ]
   },
   {
-   "id": 902789772,
-   "home": "Paris U19",
-   "away": "Nancy U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 16:30",
-   "kickoff_utc": "2026-12-06 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902784166,
    "home": "ISCA",
    "away": "San Pedro",
@@ -257,14 +240,12 @@
     "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
-    "competitor2_total_2_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
     "over_under_2_5",
     "pb_cor_1x2",
     "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t2_h1_0_5",
     "pb_cor_ou_t2_h2_1_5",
     "pb_y_ou_2_5"
    ]
@@ -278,12 +259,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-06 19:00",
    "kickoff_utc": "2026-12-06 16:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_handicap_hcp_0_1",
@@ -291,9 +270,9 @@
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "over_under_1_5",
     "pb_cor_ou_h1_4_5"
-   ]
+   ],
+   "stored_ft": "0-0"
   },
   {
    "id": 902747458,
@@ -304,10 +283,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-06 19:00",
    "kickoff_utc": "2026-12-06 16:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "1x2",
@@ -315,7 +293,8 @@
     "dc",
     "over_under_1_5",
     "pb_cor_ou_8_5"
-   ]
+   ],
+   "stored_ft": "1-2"
   },
   {
    "id": 902792117,
@@ -335,39 +314,20 @@
    ]
   },
   {
-   "id": 902791858,
-   "home": "Mar Menor CF",
-   "away": "Aguilas B",
-   "league": "Tercera Div. RFEF Group 13",
-   "country": "Spain",
+   "id": 902791303,
+   "home": "Ports Authority FC",
+   "away": "Western United Freetown",
+   "league": "Premier League",
+   "country": "Sierra Leone",
    "sport": "football",
-   "kickoff_eat": "2026-12-06 19:00",
-   "kickoff_utc": "2026-12-06 16:00",
+   "kickoff_eat": "2026-12-06 19:15",
+   "kickoff_utc": "2026-12-06 16:15",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902789344,
-   "home": "Renaissance Ezzmamra",
-   "away": "WAC Casablanca",
-   "league": "GNF 1",
-   "country": "Morocco",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 19:00",
-   "kickoff_utc": "2026-12-06 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
+    "both_teams_to_score"
    ]
   }
  ]

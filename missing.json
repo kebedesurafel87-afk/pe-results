@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-06 18:49",
- "count": 17,
+ "updated_utc": "2026-12-06 19:04",
+ "count": 14,
  "matches": [
   {
    "id": 902763165,
@@ -54,9 +54,9 @@
    ]
   },
   {
-   "id": 902792185,
-   "home": "Singburi Warriors",
-   "away": "Phram Bangkok FC",
+   "id": 902792182,
+   "home": "VRN Muangnont FC",
+   "away": "Thap Luang United",
    "league": "League Cup 3rd",
    "country": "Thailand",
    "sport": "football",
@@ -67,14 +67,13 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "over_under_3_5"
+    "both_teams_to_score"
    ]
   },
   {
-   "id": 902792182,
-   "home": "VRN Muangnont FC",
-   "away": "Thap Luang United",
+   "id": 902792185,
+   "home": "Singburi Warriors",
+   "away": "Phram Bangkok FC",
    "league": "League Cup 3rd",
    "country": "Thailand",
    "sport": "football",
@@ -103,40 +102,6 @@
    ],
    "markets": [
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902792186,
-   "home": "Marines Eureka",
-   "away": "BFB Pattaya City",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 11:30",
-   "kickoff_utc": "2026-12-06 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902792193,
-   "home": "B.Binh Duong",
-   "away": "Khanh Hoa",
-   "league": "V-League 2",
-   "country": "Vietnam",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 14:00",
-   "kickoff_utc": "2026-12-06 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -172,9 +137,7 @@
    ],
    "markets": [
     "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "dc"
+    "3_way"
    ]
   },
   {
@@ -224,13 +187,10 @@
    "status": "no_result",
    "needs": [
     "cards",
-    "corners",
-    "corners_h1",
     "ft",
     "ht"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1x2",
@@ -241,12 +201,7 @@
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
-    "double_chance",
     "handicap_hcp_0_2",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t2_h2_1_5",
     "pb_y_ou_2_5"
    ]
   },
@@ -265,7 +220,6 @@
     "corners_h1"
    ],
    "markets": [
-    "1st_half_handicap_hcp_0_1",
     "1x2",
     "competitor2_total_0_5",
     "dc",
@@ -273,28 +227,6 @@
     "pb_cor_ou_h1_4_5"
    ],
    "stored_ft": "0-0"
-  },
-  {
-   "id": 902747458,
-   "home": "Wiliete SC",
-   "away": "Petro Luanda",
-   "league": "CAF Champions League",
-   "country": "Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 19:00",
-   "kickoff_utc": "2026-12-06 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "1-2"
   },
   {
    "id": 902792117,

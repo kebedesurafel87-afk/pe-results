@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07 15:21",
- "count": 11,
+ "updated_utc": "2026-12-07 15:36",
+ "count": 12,
  "matches": [
   {
    "id": 902792182,
@@ -166,18 +166,17 @@
    "sport": "football",
    "kickoff_eat": "2026-12-07 15:45",
    "kickoff_utc": "2026-12-07 12:45",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
     "1st_half_correct_score",
     "1x2",
     "both_teams_to_score",
-    "over_under_5_5",
     "over_under_6_5"
-   ]
+   ],
+   "stored_ft": "9-0"
   },
   {
    "id": 902797667,
@@ -224,6 +223,30 @@
     "over_under_3_5",
     "over_under_4_5",
     "pbx_iou_t1_h1_0_5"
+   ]
+  },
+  {
+   "id": 902797883,
+   "home": "Fasil Kenema (w)",
+   "away": "Addis Ketema (w)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-07 16:00",
+   "kickoff_utc": "2026-12-07 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "correct_score",
+    "dc",
+    "over_under_1_5",
+    "over_under_2_5"
    ]
   }
  ]

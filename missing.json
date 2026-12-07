@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07 17:51",
- "count": 15,
+ "updated_utc": "2026-12-07 18:37",
+ "count": 17,
  "matches": [
   {
    "id": 902792182,
@@ -170,7 +170,6 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "ou35",
     "over_under_3_5",
     "over_under_4_5"
    ]
@@ -237,7 +236,6 @@
    ],
    "markets": [
     "1st_half_double_chance",
-    "1st_half_over_under_1_5",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -275,7 +273,6 @@
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_handicap_hcp_0_2",
@@ -292,29 +289,6 @@
     "over_under_2_5",
     "over_under_4_5",
     "pbx_rtgwu_t2_h1_2_5"
-   ]
-  },
-  {
-   "id": 902795752,
-   "home": "Al Fateh U21",
-   "away": "Al-Qadsiah U21",
-   "league": "Reserve League",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 17:30",
-   "kickoff_utc": "2026-12-07 14:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou25",
-    "ou35",
-    "over_under_2_5"
    ]
   },
   {
@@ -340,6 +314,135 @@
     "over_under_3_5"
    ],
    "stored_ft": "1-1"
+  },
+  {
+   "id": 902744884,
+   "home": "Al Qadsiah",
+   "away": "Al Shamal",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-07 19:00",
+   "kickoff_utc": "2026-12-07 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_1_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "over_under_2_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_1x2_h2",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_y_1x2",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pbx_rbts",
+    "pbx_rtgwu_t1_3_5",
+    "pbx_tgbts_2_5"
+   ],
+   "stored_ft": "3-2"
+  },
+  {
+   "id": 902744887,
+   "home": "Al Wasl SC",
+   "away": "Al Ittihad Jeddah",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-07 19:00",
+   "kickoff_utc": "2026-12-07 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_competitor2_over_under_0_5",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_4_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "4-2"
+  },
+  {
+   "id": 902795876,
+   "home": "Stade Renard",
+   "away": "Canon de Yaounde",
+   "league": "Elite One",
+   "country": "Cameroon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-07 19:00",
+   "kickoff_utc": "2026-12-07 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
   }
  ]
 }

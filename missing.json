@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07 17:36",
- "count": 17,
+ "updated_utc": "2026-12-07 17:51",
+ "count": 15,
  "matches": [
   {
    "id": 902792182,
@@ -127,8 +127,7 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "over_under_2_5",
-    "pbx_hsh"
+    "over_under_2_5"
    ],
    "stored_ft": "3-3"
   },
@@ -218,7 +217,6 @@
     "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "correct_score",
     "dc",
     "over_under_2_5"
    ]
@@ -320,55 +318,6 @@
    ]
   },
   {
-   "id": 902795751,
-   "home": "Al Jabalain U21",
-   "away": "Damac U21",
-   "league": "Reserve League",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 17:55",
-   "kickoff_utc": "2026-12-07 14:55",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "dc",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_bts_h2",
-    "which_team_to_score"
-   ]
-  },
-  {
-   "id": 902780456,
-   "home": "7th Wave",
-   "away": "Golden Kick SC",
-   "league": "1st Division",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 18:00",
-   "kickoff_utc": "2026-12-07 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5",
-    "pbx_hsh"
-   ]
-  },
-  {
    "id": 902795781,
    "home": "Al Istiqlal (W)",
    "away": "Al Naser (W)",
@@ -377,9 +326,8 @@
    "sport": "football",
    "kickoff_eat": "2026-12-07 18:00",
    "kickoff_utc": "2026-12-07 15:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
@@ -390,7 +338,8 @@
     "ou25",
     "over_under_2_5",
     "over_under_3_5"
-   ]
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

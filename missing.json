@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07 21:52",
- "count": 14,
+ "updated_utc": "2026-12-07 22:07",
+ "count": 15,
  "matches": [
   {
    "id": 902792182,
@@ -208,7 +208,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_2_5",
     "1x2",
@@ -300,6 +299,44 @@
     "pbx_iou_t1_h1_0_5",
     "pbx_iou_t1_h2_0_5"
    ]
+  },
+  {
+   "id": 902644477,
+   "home": "Guiseley AFC",
+   "away": "Notts County",
+   "league": "FA Cup",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-07 22:30",
+   "kickoff_utc": "2026-12-07 19:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_t1_2_5",
+    "pb_cor_ou_t2_4_5",
+    "pbx_1x2_10m",
+    "pbx_dc_h2",
+    "pbx_tgbts_2_5"
+   ],
+   "stored_ft": "2-4"
   }
  ]
 }

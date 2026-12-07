@@ -1,41 +1,7 @@
 {
- "updated_utc": "2026-12-07 14:06",
- "count": 11,
+ "updated_utc": "2026-12-07 14:21",
+ "count": 7,
  "matches": [
-  {
-   "id": 902763165,
-   "home": "Slask Wroclaw II",
-   "away": "Resovia Rzeszow",
-   "league": "2nd League",
-   "country": "Poland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 14:30",
-   "kickoff_utc": "2026-12-05 11:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902752172,
-   "home": "Barrow",
-   "away": "Boreham Wood",
-   "league": "National League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-05 15:30",
-   "kickoff_utc": "2026-12-05 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "handicap_hcp_3_0"
-   ]
-  },
   {
    "id": 902792182,
    "home": "VRN Muangnont FC",
@@ -106,23 +72,6 @@
    ]
   },
   {
-   "id": 902792117,
-   "home": "Malaga II (W)",
-   "away": "Real Jaen (W)",
-   "league": "Tercera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 19:00",
-   "kickoff_utc": "2026-12-06 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902786502,
    "home": "Africa Sports",
    "away": "OSA FC",
@@ -138,27 +87,6 @@
    "markets": [
     "dc",
     "handicap_hcp_1_0"
-   ]
-  },
-  {
-   "id": 902792635,
-   "home": "Alianza Lima (R)",
-   "away": "Sporting Cristal (R)",
-   "league": "Terceira Division",
-   "country": "Peru",
-   "sport": "football",
-   "kickoff_eat": "2026-12-06 23:30",
-   "kickoff_utc": "2026-12-06 20:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2"
    ]
   },
   {

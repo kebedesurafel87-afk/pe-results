@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07 22:52",
- "count": 15,
+ "updated_utc": "2026-12-07 23:07",
+ "count": 14,
  "matches": [
   {
    "id": 902792182,
@@ -298,41 +298,6 @@
     "pbx_iou_t1_h1_0_5",
     "pbx_iou_t1_h2_0_5"
    ]
-  },
-  {
-   "id": 902762754,
-   "home": "FC Alverca",
-   "away": "Moreirense",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 23:15",
-   "kickoff_utc": "2026-12-07 20:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "handicap_hcp_0_2",
-    "over_under_0_5",
-    "over_under_1_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_3",
-    "pbx_1x2_10m",
-    "pbx_fls_ou_t2_12_5"
-   ],
-   "stored_ft": "4-2"
   }
  ]
 }

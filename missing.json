@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-07 20:52",
- "count": 17,
+ "updated_utc": "2026-12-07 21:07",
+ "count": 13,
  "matches": [
   {
    "id": 902792182,
@@ -194,34 +194,6 @@
    ]
   },
   {
-   "id": 902744885,
-   "home": "Pakhtakor",
-   "away": "Traktor Sazi",
-   "league": "AFC Champions League",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 16:45",
-   "kickoff_utc": "2026-12-07 13:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
-    "ou15",
-    "over_under_1_5",
-    "pb_cor_ou_8_5",
-    "pbx_tgbts_2_5",
-    "pbx_tsg_t2"
-   ],
-   "stored_ft": "3-2"
-  },
-  {
    "id": 902764199,
    "home": "Mardinspor",
    "away": "Sariyer GK",
@@ -293,124 +265,6 @@
     "dc",
     "over_under_1_5"
    ]
-  },
-  {
-   "id": 902744883,
-   "home": "Al Hilal Riyadh",
-   "away": "Al Ain",
-   "league": "AFC Champions League",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 21:15",
-   "kickoff_utc": "2026-12-07 18:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "3_way",
-    "3_way_both_teams_to_score",
-    "3_way_over_under_5_5",
-    "both_teams_to_score",
-    "btts",
-    "correct_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_h1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_ou_2_5",
-    "pbx_iou_t2_h1_0_5",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902744886,
-   "home": "Al Sadd",
-   "away": "Al Quwa Al Jawiya",
-   "league": "AFC Champions League",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 21:15",
-   "kickoff_utc": "2026-12-07 18:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_competitor1_over_under_0_5",
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor1_to_win_either_half",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5"
-   ],
-   "stored_ft": "6-1"
-  },
-  {
-   "id": 902744889,
-   "home": "Esteghlal Tehran",
-   "away": "Neftchi Fargona",
-   "league": "AFC Champions League",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 21:15",
-   "kickoff_utc": "2026-12-07 18:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "2nd_half_double_chance",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t2_h1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_ou_2_5"
-   ],
-   "stored_ft": "1-1"
   }
  ]
 }

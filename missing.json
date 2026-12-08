@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 16:09",
- "count": 17,
+ "updated_utc": "2026-12-08 16:24",
+ "count": 16,
  "matches": [
   {
    "id": 902792182,
@@ -311,38 +311,6 @@
     "over_under_1_5",
     "pbx_iou_t2_h1_0_5"
    ]
-  },
-  {
-   "id": 902798645,
-   "home": "FAC Wien",
-   "away": "ASK Voitsberg",
-   "league": "2 Liga",
-   "country": "Austria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 16:30",
-   "kickoff_utc": "2026-12-08 13:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_2_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_h1_2",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "5-2"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 16:54",
- "count": 16,
+ "updated_utc": "2026-12-08 17:39",
+ "count": 18,
  "matches": [
   {
    "id": 902792182,
@@ -311,6 +311,60 @@
     "over_under_1_5",
     "pbx_iou_t2_h1_0_5"
    ]
+  },
+  {
+   "id": 902803632,
+   "home": "Bayern Munich U19",
+   "away": "Slavia Prague U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 18:00",
+   "kickoff_utc": "2026-12-08 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_3_5",
+    "pbx_tsg_t1_h1"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902795730,
+   "home": "Portimonense U23",
+   "away": "UD Leiria U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 18:00",
+   "kickoff_utc": "2026-12-08 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pbx_hsh"
+   ],
+   "stored_ft": "0-6"
   }
  ]
 }

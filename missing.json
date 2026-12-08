@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08 20:55",
+ "updated_utc": "2026-12-08 21:10",
  "count": 19,
  "matches": [
   {
@@ -349,7 +349,6 @@
     "over_under_3_5",
     "over_under_4_5",
     "pb_cor_1x2_h1",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_t2_6_5",
     "pb_y_iou_t1_2_5",
     "pbx_rbts",
@@ -382,43 +381,57 @@
    "stored_ft": "3-2"
   },
   {
-   "id": 902744888,
-   "home": "Al Ahli Jeddah",
-   "away": "Shabab Al Ahli Dubai",
-   "league": "AFC Champions League",
-   "country": "ASIA",
+   "id": 902715760,
+   "home": "Sampdoria",
+   "away": "Modena",
+   "league": "Serie B",
+   "country": "Italy",
    "sport": "football",
-   "kickoff_eat": "2026-12-08 21:15",
-   "kickoff_utc": "2026-12-08 18:15",
+   "kickoff_eat": "2026-12-08 21:30",
+   "kickoff_utc": "2026-12-08 18:30",
    "status": "result_saved_parts_missing",
    "needs": [
-    "corners"
+    "cards",
+    "corners",
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_double_chance",
+    "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
+    "1st_half_over_under_1",
+    "1st_half_over_under_1_5",
     "1x2",
     "2nd_half_over_under_0_5",
-    "2nd_half_over_under_1_5",
-    "3_way",
-    "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
     "dc",
     "double_chance",
+    "handicap_hcp_0_1",
     "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "ou25",
+    "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
+    "ou15",
+    "over_under_0_5",
+    "over_under_1_5",
     "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
     "pb_cor_ou_9_5",
-    "pb_cor_ou_t2_3_5",
-    "pbx_hsh",
-    "pbx_rbts",
+    "pb_cor_ou_h1_4",
+    "pb_cor_ou_h1_4_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_rcard",
+    "pb_y_iou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_dc_15m",
+    "pbx_gm_0_15",
     "pbx_tgbts_2_5",
     "pbx_weh"
    ],
-   "stored_ft": "4-0"
+   "stored_ft": "1-0"
   }
  ]
 }

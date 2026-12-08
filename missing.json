@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 17:54",
- "count": 16,
+ "updated_utc": "2026-12-08 18:39",
+ "count": 19,
  "matches": [
   {
    "id": 902792182,
@@ -311,6 +311,124 @@
     "over_under_1_5",
     "pbx_iou_t2_h1_0_5"
    ]
+  },
+  {
+   "id": 902803640,
+   "home": "Al Hussein",
+   "away": "Seeb",
+   "league": "AFC Champions League 2",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 19:00",
+   "kickoff_utc": "2026-12-08 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "3_way_over_under_3_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_2_5",
+    "competitor1_to_win_either_half",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "over_under_2_5",
+    "pb_cor_ou_8_5",
+    "pbx_dc_h2",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902803639,
+   "home": "Al Shorta SC",
+   "away": "East Bengal",
+   "league": "AFC Champions League 2",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 19:00",
+   "kickoff_utc": "2026-12-08 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "3_way",
+    "3_way_over_under_3_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "highest_scoring_half",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_3w_h1_4",
+    "pb_cor_ou_9_5",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "3-0"
+  },
+  {
+   "id": 902744882,
+   "home": "Al Gharrafa",
+   "away": "Al-Nassr Riyadh",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 19:00",
+   "kickoff_utc": "2026-12-08 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_2_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_2_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "competitor2_total_4_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "handicap_hcp_3_0",
+    "handicap_hcp_4_0",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_6_5",
+    "pb_y_iou_t1_2_5",
+    "pbx_rbts",
+    "pbx_rtgwo_t2_2_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "1-3"
   }
  ]
 }

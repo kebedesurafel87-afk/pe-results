@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 19:40",
- "count": 20,
+ "updated_utc": "2026-12-08 19:55",
+ "count": 18,
  "matches": [
   {
    "id": 902792182,
@@ -383,68 +383,6 @@
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "3-2"
-  },
-  {
-   "id": 902781875,
-   "home": "Nea Salamis",
-   "away": "Karmiotissa",
-   "league": "1st Division",
-   "country": "Cyprus",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 20:00",
-   "kickoff_utc": "2026-12-08 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_1x2_over_under_1_5",
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "ou35",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5",
-    "pb_cor_ou_3w_h1_4",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902804311,
-   "home": "AZ Alkmaar U19",
-   "away": "Glasgow Rangers U19",
-   "league": " UEFA Youth League",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 20:00",
-   "kickoff_utc": "2026-12-08 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "pb_cor_1x2",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t2_3_5"
-   ],
-   "stored_ft": "1-1"
   }
  ]
 }

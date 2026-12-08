@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 21:10",
- "count": 19,
+ "updated_utc": "2026-12-08 21:25",
+ "count": 18,
  "matches": [
   {
    "id": 902792182,
@@ -379,59 +379,6 @@
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "3-2"
-  },
-  {
-   "id": 902715760,
-   "home": "Sampdoria",
-   "away": "Modena",
-   "league": "Serie B",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 21:30",
-   "kickoff_utc": "2026-12-08 18:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "ou15",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_h1_4",
-    "pb_cor_ou_h1_4_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_5_5",
-    "pb_rcard",
-    "pb_y_iou_t2_1_5",
-    "pbx_1x2_10m",
-    "pbx_dc_15m",
-    "pbx_gm_0_15",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "1-0"
   }
  ]
 }

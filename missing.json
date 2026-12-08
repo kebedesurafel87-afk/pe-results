@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 15:09",
- "count": 15,
+ "updated_utc": "2026-12-08 15:39",
+ "count": 19,
  "matches": [
   {
    "id": 902792182,
@@ -288,9 +288,118 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "over_under_1_5",
     "pbx_iou_t1_h1_0_5"
    ]
+  },
+  {
+   "id": 902803633,
+   "home": "Roma U19",
+   "away": "Sporting CP U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 16:00",
+   "kickoff_utc": "2026-12-08 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_odd_even",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "handicap_hcp_0_1",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_3_5",
+    "pbx_tgbts_2_5"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902803634,
+   "home": "Napoli U19",
+   "away": "Club Brugge U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 16:00",
+   "kickoff_utc": "2026-12-08 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_correct_score",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_3_0",
+    "pb_cor_dc",
+    "pb_cor_ou_t1_3_5",
+    "pbx_tgbts_2_5",
+    "pbx_tng_v2",
+    "pbx_tsg_t2_h1"
+   ],
+   "stored_ft": "0-2"
+  },
+  {
+   "id": 902801603,
+   "home": "Al Hilal Omdurman",
+   "away": "Gicumbi",
+   "league": "National League",
+   "country": "Rwanda",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 16:00",
+   "kickoff_utc": "2026-12-08 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "over_under_1_5",
+    "pbx_iou_t2_h1_0_5"
+   ]
+  },
+  {
+   "id": 902803585,
+   "home": "Wigan Athletic U21",
+   "away": "Peterborough United U21",
+   "league": "Prof. Development League",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-08 16:00",
+   "kickoff_utc": "2026-12-08 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_1_5",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_3_5",
+    "pb_cor_1x2"
+   ],
+   "stored_ft": "3-2"
   }
  ]
 }

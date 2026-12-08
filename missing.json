@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 14:54",
- "count": 16,
+ "updated_utc": "2026-12-08 15:09",
+ "count": 15,
  "matches": [
   {
    "id": 902792182,
@@ -87,24 +87,6 @@
    "markets": [
     "dc",
     "handicap_hcp_1_0"
-   ]
-  },
-  {
-   "id": 902795757,
-   "home": "Kasem Bundit University U21",
-   "away": "Buriram United U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 11:30",
-   "kickoff_utc": "2026-12-07 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
    ]
   },
   {

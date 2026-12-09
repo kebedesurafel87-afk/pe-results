@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09 17:23",
+ "updated_utc": "2026-12-09 17:38",
  "count": 9,
  "matches": [
   {
@@ -149,33 +149,33 @@
    ]
   },
   {
-   "id": 902809385,
-   "home": "PAOK U19",
-   "away": "TSG Hoffenheim U19",
-   "league": " UEFA Youth League",
-   "country": "Europe",
+   "id": 902795727,
+   "home": "Rio Ave U23",
+   "away": "Maritimo Funchal U23",
+   "league": "League U23",
+   "country": "Portugal",
    "sport": "football",
-   "kickoff_eat": "2026-12-09 16:30",
-   "kickoff_utc": "2026-12-09 13:30",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-09 18:00",
+   "kickoff_utc": "2026-12-09 15:00",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
-    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
     "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
-    "handicap_hcp_0_1",
     "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t1_4",
-    "pbx_rtgnlo_t2_2_5"
-   ]
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_3_5"
+   ],
+   "stored_ft": "3-0"
   }
  ]
 }

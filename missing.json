@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 14:53",
- "count": 10,
+ "updated_utc": "2026-12-09 15:08",
+ "count": 9,
  "matches": [
   {
    "id": 902792182,
@@ -129,37 +129,6 @@
     "dc",
     "over_under_1_5"
    ]
-  },
-  {
-   "id": 902809383,
-   "home": "Lens U19",
-   "away": "FK Bodo/Glimt U19",
-   "league": " UEFA Youth League",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 14:00",
-   "kickoff_utc": "2026-12-09 11:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_4",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pb_cor_ou_t2_1_5",
-    "pb_cor_ou_t2_h2_1",
-    "pbx_iou_t1_h1_1_5",
-    "pbx_tsg_t1_h1"
-   ],
-   "stored_ft": "4-0"
   },
   {
    "id": 902810767,

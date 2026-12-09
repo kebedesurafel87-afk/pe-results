@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09 12:52",
+ "updated_utc": "2026-12-09 13:22",
  "count": 9,
  "matches": [
   {
@@ -150,7 +150,6 @@
     "dc",
     "handicap_hcp_0_1",
     "handicap_hcp_2_0",
-    "ou35",
     "over_under_3_5",
     "pbx_dc_h2",
     "pbx_iou_t2_h1_0_5"
@@ -176,7 +175,6 @@
     "dc",
     "double_chance",
     "ou25",
-    "ou35",
     "over_under_2_5",
     "over_under_3_5",
     "pbx_rtgnlo_t2_h2_1_5",

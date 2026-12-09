@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 15:53",
- "count": 10,
+ "updated_utc": "2026-12-09 16:08",
+ "count": 11,
  "matches": [
   {
    "id": 902792182,
@@ -149,41 +149,6 @@
    ]
   },
   {
-   "id": 902809413,
-   "home": "VfB Stuttgart U19",
-   "away": "Lille U19",
-   "league": " UEFA Youth League",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 15:00",
-   "kickoff_utc": "2026-12-09 12:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "ou35",
-    "over_under_4_5",
-    "pb_cor_1x2_h2",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t2_3_5",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_iou_t1_h2_0_5",
-    "pbx_iou_t2_h1_0_5",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "2-2"
-  },
-  {
    "id": 902809142,
    "home": "Liverpool U19",
    "away": "Porto U19",
@@ -216,6 +181,55 @@
     "pbx_rtg_h1_1_5",
     "pbx_rtgwu_t1_3_5",
     "pbx_tgbts_2_5"
+   ]
+  },
+  {
+   "id": 902809385,
+   "home": "PAOK U19",
+   "away": "TSG Hoffenheim U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 16:30",
+   "kickoff_utc": "2026-12-09 13:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_t1_4",
+    "pbx_rtgnlo_t2_2_5"
+   ]
+  },
+  {
+   "id": 902809418,
+   "home": "Cjarlins Muzane",
+   "away": "Piacenza Calcio",
+   "league": "Serie D Cup",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 16:30",
+   "kickoff_utc": "2026-12-09 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance"
    ]
   }
  ]

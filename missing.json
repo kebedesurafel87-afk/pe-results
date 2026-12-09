@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 06:37",
- "count": 14,
+ "updated_utc": "2026-12-09 06:52",
+ "count": 7,
  "matches": [
   {
    "id": 902792182,
@@ -90,26 +90,6 @@
    ]
   },
   {
-   "id": 902797665,
-   "home": "Shabab Al Ahli Dubai U21",
-   "away": "Al Arabi Umm Al Quwain U21",
-   "league": "UAE U21 Cup",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 15:45",
-   "kickoff_utc": "2026-12-07 12:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score",
-    "1x2",
-    "over_under_6_5"
-   ],
-   "stored_ft": "9-0"
-  },
-  {
    "id": 902797667,
    "home": "Al Wasl SC U21",
    "away": "Al Dhaid U21",
@@ -131,28 +111,6 @@
    ]
   },
   {
-   "id": 902795781,
-   "home": "Al Istiqlal (W)",
-   "away": "Al Naser (W)",
-   "league": "Jordan Cup Women",
-   "country": "Jordan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 18:00",
-   "kickoff_utc": "2026-12-07 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_correct_score",
-    "1x2",
-    "both_teams_to_score",
-    "over_under_3_5"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
    "id": 902795876,
    "home": "Stade Renard",
    "away": "Canon de Yaounde",
@@ -170,98 +128,6 @@
     "both_teams_to_score",
     "dc",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902804382,
-   "home": "Assam Police",
-   "away": "Sports Authority of India",
-   "league": "Guwahati Premier League",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 11:30",
-   "kickoff_utc": "2026-12-08 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance"
-   ]
-  },
-  {
-   "id": 902807013,
-   "home": "Prachuap U21",
-   "away": "Kanchanaburi Power U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 13:30",
-   "kickoff_utc": "2026-12-08 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902809029,
-   "home": "Telstar U21",
-   "away": "HHC Hardenberg U21",
-   "league": "League U21",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 22:00",
-   "kickoff_utc": "2026-12-08 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902797620,
-   "home": "Hampton & Richmond",
-   "away": "Salisbury City",
-   "league": "National League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 22:45",
-   "kickoff_utc": "2026-12-08 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "odd_even"
-   ]
-  },
-  {
-   "id": 902797623,
-   "home": "Dover Athletic",
-   "away": "Billericay Town",
-   "league": "National League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 22:45",
-   "kickoff_utc": "2026-12-08 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc",
-    "handicap_hcp_2_0"
    ]
   }
  ]

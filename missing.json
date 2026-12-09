@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 16:38",
- "count": 11,
+ "updated_utc": "2026-12-09 16:53",
+ "count": 12,
  "matches": [
   {
    "id": 902792182,
@@ -234,6 +234,34 @@
     "over_under_1_5",
     "over_under_2_5"
    ]
+  },
+  {
+   "id": 902807979,
+   "home": "Riffa",
+   "away": "Al Nasr Dubai",
+   "league": "Gulf Clubs Championship",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 17:15",
+   "kickoff_utc": "2026-12-09 14:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_3w_9",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "1-3"
   }
  ]
 }

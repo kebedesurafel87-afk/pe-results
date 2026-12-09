@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 06:52",
- "count": 7,
+ "updated_utc": "2026-12-09 09:37",
+ "count": 8,
  "matches": [
   {
    "id": 902792182,
@@ -128,6 +128,30 @@
     "both_teams_to_score",
     "dc",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902809414,
+   "home": "Kairat U19",
+   "away": "Hradec Kralove U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 10:00",
+   "kickoff_utc": "2026-12-09 07:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "double_chance",
+    "over_under_2_5",
+    "pb_cor_ou_9_5",
+    "pbx_rtg_2_5"
    ]
   }
  ]

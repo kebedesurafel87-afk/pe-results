@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09 14:08",
+ "updated_utc": "2026-12-09 14:23",
  "count": 9,
  "matches": [
   {
@@ -155,7 +155,6 @@
     "correct_score",
     "handicap_hcp_0_2",
     "handicap_hcp_0_4",
-    "handicap_hcp_0_5",
     "over_under_4_5",
     "over_under_5_5",
     "pb_cor_ou_t2_1_5",

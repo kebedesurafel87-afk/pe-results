@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 09:37",
- "count": 8,
+ "updated_utc": "2026-12-09 10:37",
+ "count": 9,
  "matches": [
   {
    "id": 902792182,
@@ -152,6 +152,33 @@
     "over_under_2_5",
     "pb_cor_ou_9_5",
     "pbx_rtg_2_5"
+   ]
+  },
+  {
+   "id": 902809415,
+   "home": "Super Nova U19",
+   "away": "Legia Warsaw U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 11:00",
+   "kickoff_utc": "2026-12-09 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "handicap_hcp_4_0",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_dc_h2",
+    "pbx_iou_t2_h2_1_5"
    ]
   }
  ]

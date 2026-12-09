@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 15:38",
- "count": 11,
+ "updated_utc": "2026-12-09 15:53",
+ "count": 10,
  "matches": [
   {
    "id": 902792182,
@@ -157,12 +157,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-09 15:00",
    "kickoff_utc": "2026-12-09 12:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_3_way",
@@ -181,9 +179,9 @@
     "pbx_iou_t1_h1_0_5",
     "pbx_iou_t1_h2_0_5",
     "pbx_iou_t2_h1_0_5",
-    "pbx_rtgnlu_t1_h1_1_5",
     "pbx_tgbts_2_5"
-   ]
+   ],
+   "stored_ft": "2-2"
   },
   {
    "id": 902809142,
@@ -216,28 +214,8 @@
     "pbx_dc_h2",
     "pbx_iou_t1_h1_0_5",
     "pbx_rtg_h1_1_5",
-    "pbx_rtgnlu_t1_h1_1_5",
     "pbx_rtgwu_t1_3_5",
     "pbx_tgbts_2_5"
-   ]
-  },
-  {
-   "id": 902810711,
-   "home": "Esperance ST",
-   "away": "ES Hammam-Sousse",
-   "league": "Ligue 1",
-   "country": "Tunisia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 16:00",
-   "kickoff_utc": "2026-12-09 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_1_5",
-    "over_under_2_5"
    ]
   }
  ]

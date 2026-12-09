@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-08 22:55",
- "count": 24,
+ "updated_utc": "2026-12-09 00:10",
+ "count": 23,
  "matches": [
   {
    "id": 902792182,
@@ -268,24 +268,6 @@
     "both_teams_to_score",
     "dc",
     "double_chance"
-   ]
-  },
-  {
-   "id": 902801603,
-   "home": "Al Hilal Omdurman",
-   "away": "Gicumbi",
-   "league": "National League",
-   "country": "Rwanda",
-   "sport": "football",
-   "kickoff_eat": "2026-12-08 16:00",
-   "kickoff_utc": "2026-12-08 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "pbx_iou_t2_h1_0_5"
    ]
   },
   {

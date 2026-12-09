@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 13:22",
- "count": 9,
+ "updated_utc": "2026-12-09 13:38",
+ "count": 12,
  "matches": [
   {
    "id": 902792182,
@@ -179,6 +179,89 @@
     "over_under_3_5",
     "pbx_rtgnlo_t2_h2_1_5",
     "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902809383,
+   "home": "Lens U19",
+   "away": "FK Bodo/Glimt U19",
+   "league": " UEFA Youth League",
+   "country": "Europe",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 14:00",
+   "kickoff_utc": "2026-12-09 11:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "correct_score",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_4",
+    "handicap_hcp_0_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_cor_ou_t2_1_5",
+    "pb_cor_ou_t2_h2_1",
+    "pbx_iou_t1_h1_1_5",
+    "pbx_tsg_t1_h1",
+    "pbx_tsg_t2"
+   ]
+  },
+  {
+   "id": 902795728,
+   "home": "Estoril Praia U23",
+   "away": "Estrela Amadora U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 14:00",
+   "kickoff_utc": "2026-12-09 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_9_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "3-2"
+  },
+  {
+   "id": 902810767,
+   "home": "Makedonija Gj. P U19",
+   "away": "Akademija Pandev U19",
+   "league": "League U19",
+   "country": "North Macedonia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-09 14:00",
+   "kickoff_utc": "2026-12-09 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
    ]
   }
  ]

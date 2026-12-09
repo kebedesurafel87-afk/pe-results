@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09 14:38",
+ "updated_utc": "2026-12-09 14:53",
  "count": 10,
  "matches": [
   {
@@ -139,12 +139,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-09 14:00",
    "kickoff_utc": "2026-12-09 11:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_3_way",
@@ -152,7 +150,6 @@
     "3_way",
     "both_teams_to_score",
     "btts",
-    "correct_score",
     "handicap_hcp_0_2",
     "handicap_hcp_0_4",
     "over_under_4_5",
@@ -160,9 +157,9 @@
     "pb_cor_ou_t2_1_5",
     "pb_cor_ou_t2_h2_1",
     "pbx_iou_t1_h1_1_5",
-    "pbx_tsg_t1_h1",
-    "pbx_tsg_t2"
-   ]
+    "pbx_tsg_t1_h1"
+   ],
+   "stored_ft": "4-0"
   },
   {
    "id": 902810767,
@@ -208,7 +205,6 @@
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "ou35",
-    "over_under_3_5",
     "over_under_4_5",
     "pb_cor_1x2_h2",
     "pb_cor_ou_t1_4_5",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 17:08",
- "count": 11,
+ "updated_utc": "2026-12-09 17:23",
+ "count": 9,
  "matches": [
   {
    "id": 902792182,
@@ -149,40 +149,6 @@
    ]
   },
   {
-   "id": 902809142,
-   "home": "Liverpool U19",
-   "away": "Porto U19",
-   "league": " UEFA Youth League",
-   "country": "Europe",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 16:00",
-   "kickoff_utc": "2026-12-09 13:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t2_h2_2",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_rtg_h1_1_5",
-    "pbx_rtgwu_t1_3_5",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "2-3"
-  },
-  {
    "id": 902809385,
    "home": "PAOK U19",
    "away": "TSG Hoffenheim U19",
@@ -209,29 +175,6 @@
     "pb_cor_ou_8_5",
     "pb_cor_ou_t1_4",
     "pbx_rtgnlo_t2_2_5"
-   ]
-  },
-  {
-   "id": 902806988,
-   "home": "Bravos do Maquis",
-   "away": "Wiliete SC",
-   "league": "Premier League",
-   "country": "Angola",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 17:00",
-   "kickoff_utc": "2026-12-09 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 12:37",
- "count": 11,
+ "updated_utc": "2026-12-09 12:52",
+ "count": 9,
  "matches": [
   {
    "id": 902792182,
@@ -131,45 +131,6 @@
    ]
   },
   {
-   "id": 902808001,
-   "home": "Yokohama FC",
-   "away": "Tokyo",
-   "league": "Emperors Cup",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 13:00",
-   "kickoff_utc": "2026-12-09 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_handicap_hcp_2_0",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "2nd_half_handicap_hcp_1_0",
-    "3_way",
-    "3_way_both_teams_to_score",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "competitor2_total_3_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_3_0",
-    "ou25",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_1x2_10m"
-   ]
-  },
-  {
    "id": 902809384,
    "home": "Crvena Zvezda U19",
    "away": "Red Bull Salzburg U19",
@@ -214,47 +175,11 @@
     "btts",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
     "ou25",
     "ou35",
     "over_under_2_5",
     "over_under_3_5",
     "pbx_rtgnlo_t2_h2_1_5",
-    "pbx_weh_t1"
-   ]
-  },
-  {
-   "id": 902807996,
-   "home": "Vissel Kobe",
-   "away": "Shimizu S-Pulse",
-   "league": "Emperors Cup",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 13:00",
-   "kickoff_utc": "2026-12-09 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "2nd_half_handicap_hcp_0_1",
-    "2nd_half_handicap_hcp_1_0",
-    "3_way",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "competitor2_total_2_5",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_0_5",
-    "over_under_1_5",
     "pbx_weh_t1"
    ]
   }

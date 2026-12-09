@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 16:08",
- "count": 11,
+ "updated_utc": "2026-12-09 16:23",
+ "count": 10,
  "matches": [
   {
    "id": 902792182,
@@ -211,25 +211,6 @@
     "pb_cor_ou_8_5",
     "pb_cor_ou_t1_4",
     "pbx_rtgnlo_t2_2_5"
-   ]
-  },
-  {
-   "id": 902809418,
-   "home": "Cjarlins Muzane",
-   "away": "Piacenza Calcio",
-   "league": "Serie D Cup",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 16:30",
-   "kickoff_utc": "2026-12-09 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance"
    ]
   }
  ]

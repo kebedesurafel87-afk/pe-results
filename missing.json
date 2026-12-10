@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-09 22:54",
- "count": 9,
+ "updated_utc": "2026-12-10 06:09",
+ "count": 7,
  "matches": [
   {
    "id": 902792182,
@@ -90,27 +90,6 @@
    ]
   },
   {
-   "id": 902797667,
-   "home": "Al Wasl SC U21",
-   "away": "Al Dhaid U21",
-   "league": "UAE U21 Cup",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2026-12-07 15:45",
-   "kickoff_utc": "2026-12-07 12:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902795876,
    "home": "Stade Renard",
    "away": "Canon de Yaounde",
@@ -129,26 +108,6 @@
     "dc",
     "over_under_1_5"
    ]
-  },
-  {
-   "id": 902804968,
-   "home": "Al Wahda Abu Dhabi",
-   "away": "Nasaf",
-   "league": "AFC Champions League 2",
-   "country": "ASIA",
-   "sport": "football",
-   "kickoff_eat": "2026-12-09 19:00",
-   "kickoff_utc": "2026-12-09 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "btts",
-    "dc",
-    "pb_cor_dc"
-   ],
-   "stored_ft": "2-1"
   },
   {
    "id": 902814565,

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-10 20:42",
- "count": 11,
+ "updated_utc": "2026-12-10 22:12",
+ "count": 12,
  "matches": [
   {
    "id": 902795876,
@@ -296,6 +296,29 @@
     "pbx_weh"
    ],
    "stored_ft": "2-3"
+  },
+  {
+   "id": 902815580,
+   "home": "Birkirkara(W)",
+   "away": "Swieqi Utd (W)",
+   "league": "1st Division Women",
+   "country": "Malta",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 22:30",
+   "kickoff_utc": "2026-12-10 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_correct_score",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "ou25"
+   ]
   }
  ]
 }

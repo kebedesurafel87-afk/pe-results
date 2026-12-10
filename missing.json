@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-10 14:55",
- "count": 9,
+ "updated_utc": "2026-12-10 15:11",
+ "count": 15,
  "matches": [
   {
    "id": 902786502,
@@ -132,35 +132,10 @@
     "odd_even",
     "ou25",
     "over_under_1_5",
-    "over_under_2_5",
     "pbx_ou_h2_0_5",
     "pbx_sbh_t1"
    ],
    "stored_ft": "3-1"
-  },
-  {
-   "id": 902815749,
-   "home": "Al Quwa Al Jawiya U21",
-   "away": "Ghaz Al Shamal U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-10 14:00",
-   "kickoff_utc": "2026-12-10 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "ou25",
-    "ou35",
-    "over_under_2_5"
-   ]
   },
   {
    "id": 902815738,
@@ -184,7 +159,6 @@
     "ou25",
     "ou35",
     "over_under_1_5",
-    "over_under_2_5",
     "pbx_hsh"
    ]
   },
@@ -205,9 +179,191 @@
     "3_way",
     "both_teams_to_score",
     "double_chance",
-    "over_under_2_5",
     "over_under_3_5"
    ]
+  },
+  {
+   "id": 902815749,
+   "home": "Al Quwa Al Jawiya U21",
+   "away": "Ghaz Al Shamal U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 14:00",
+   "kickoff_utc": "2026-12-10 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "ou25",
+    "ou35"
+   ]
+  },
+  {
+   "id": 902810791,
+   "home": "Dayrout",
+   "away": "Pharco FC",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 15:30",
+   "kickoff_utc": "2026-12-10 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou25",
+    "over_under_1_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_h1_4"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902810792,
+   "home": "Al Nasr Cairo",
+   "away": "Maleyet Kafr El Zayiat",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 15:30",
+   "kickoff_utc": "2026-12-10 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "over_under_1_5",
+    "pb_cor_ou_8",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_h1_4",
+    "pbx_bts_h2"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902816081,
+   "home": "Cong An Nhan Dan",
+   "away": "Svay Rieng FC",
+   "league": "ASEAN Club Championship",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 15:30",
+   "kickoff_utc": "2026-12-10 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "ou35",
+    "over_under_3_5",
+    "pb_cor_ou_8_5",
+    "pbx_wbh_t1"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902810794,
+   "home": "El Entag El Harby",
+   "away": "Team FC Cairo",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 15:30",
+   "kickoff_utc": "2026-12-10 12:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "ou25",
+    "pb_cor_ou_7_5",
+    "pb_cor_ou_8_5"
+   ]
+  },
+  {
+   "id": 902810790,
+   "home": "Delta United",
+   "away": "Proxy SC",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 15:30",
+   "kickoff_utc": "2026-12-10 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "pb_cor_ou_8",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_h1_4",
+    "pbx_sbh_t2"
+   ],
+   "stored_ft": "1-3"
+  },
+  {
+   "id": 902810795,
+   "home": "Haras El Hedood",
+   "away": "Tersana",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 15:30",
+   "kickoff_utc": "2026-12-10 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "pb_cor_ou_8",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_t2_h1_2",
+    "pbx_bts_h2",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "1-0"
   }
  ]
 }

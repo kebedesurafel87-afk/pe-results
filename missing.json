@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-10 22:12",
- "count": 12,
+ "updated_utc": "2026-12-10 22:42",
+ "count": 11,
  "matches": [
   {
    "id": 902795876,
@@ -58,7 +58,6 @@
    ],
    "markets": [
     "1st_half_correct_score",
-    "1x2",
     "3_way",
     "pbx_iou_t2_h1_0_5"
    ]
@@ -101,15 +100,10 @@
    ],
    "markets": [
     "1st_half_correct_score",
-    "1x2",
     "3_way",
-    "both_teams_to_score",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
-    "over_under_1_5",
-    "pbx_ou_h2_0_5",
-    "pbx_sbh_t1"
+    "over_under_1_5"
    ],
    "stored_ft": "3-1"
   },
@@ -168,7 +162,6 @@
     "corners"
    ],
    "markets": [
-    "1x2",
     "dc",
     "pb_cor_ou_7_5"
    ],
@@ -189,7 +182,6 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "double_chance",
     "ou25"
    ]
@@ -205,20 +197,16 @@
    "kickoff_utc": "2026-12-10 16:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "3_way",
     "both_teams_to_score",
     "btts",
     "dc",
     "double_chance",
-    "ou25",
-    "over_under_0_5",
-    "over_under_1_5"
+    "ou25"
    ]
   },
   {
@@ -237,88 +225,27 @@
     "ht"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_competitor2_over_under_1_5",
-    "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_1_0",
     "1st_half_handicap_hcp_2_0",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_handicap_hcp_0_1",
     "2nd_half_handicap_hcp_1_0",
     "2nd_half_handicap_hcp_2_0",
-    "2nd_half_over_under_0_5",
-    "3_way_over_under_1_5",
     "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_3_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
     "handicap_hcp_4_0",
     "highest_scoring_half",
-    "ou25",
     "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pb_cor_ah_3_5",
-    "pb_cor_ou_3w_8",
     "pb_cor_ou_9",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_2_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_5_5",
-    "pb_rcard",
-    "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
-    "pb_y_ou_3",
-    "pb_y_ou_3_5",
     "pbx_1x2_10m",
-    "pbx_dc_30m",
-    "pbx_fls_1x2",
-    "pbx_fls_ou_28_5",
-    "pbx_fls_ou_t1_10_5",
-    "pbx_gm_45_60",
-    "pbx_rtgnlu_t2_4_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
+    "pbx_fls_1x2"
    ],
    "stored_ft": "2-3"
-  },
-  {
-   "id": 902815580,
-   "home": "Birkirkara(W)",
-   "away": "Swieqi Utd (W)",
-   "league": "1st Division Women",
-   "country": "Malta",
-   "sport": "football",
-   "kickoff_eat": "2026-12-10 22:30",
-   "kickoff_utc": "2026-12-10 19:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou25"
-   ]
   }
  ]
 }

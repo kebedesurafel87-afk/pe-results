@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-10 12:10",
- "count": 5,
+ "updated_utc": "2026-12-10 12:40",
+ "count": 7,
  "matches": [
   {
    "id": 902786502,
@@ -111,6 +111,70 @@
     "ou25",
     "over_under_3_5"
    ]
+  },
+  {
+   "id": 902807976,
+   "home": "Simal FK",
+   "away": "Moik Baku",
+   "league": "1st Division",
+   "country": "Azerbaijan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 13:00",
+   "kickoff_utc": "2026-12-10 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_correct_score",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "draw_no_bet",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pbx_tsg_t2"
+   ]
+  },
+  {
+   "id": 902816127,
+   "home": "Shashemene Kenema FC",
+   "away": "Nib FC",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-10 13:00",
+   "kickoff_utc": "2026-12-10 10:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "odd_even",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_ou_h2_0_5",
+    "pbx_sbh_t1"
+   ],
+   "stored_ft": "3-1"
   }
  ]
 }

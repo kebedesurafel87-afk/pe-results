@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 14:28",
- "count": 10,
+ "updated_utc": "2026-12-11 15:13",
+ "count": 11,
  "matches": [
   {
    "id": 902795876,
@@ -206,6 +206,29 @@
     "dc",
     "double_chance",
     "ou25"
+   ]
+  },
+  {
+   "id": 902823143,
+   "home": "Telecom Egypt",
+   "away": "FC Masar",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-11 15:30",
+   "kickoff_utc": "2026-12-11 12:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "pb_cor_ou_8_5",
+    "pbx_bts_h2"
    ]
   }
  ]

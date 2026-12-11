@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 22:44",
- "count": 14,
+ "updated_utc": "2026-12-11 22:59",
+ "count": 15,
  "matches": [
   {
    "id": 902814565,
@@ -289,6 +289,35 @@
     "1x2",
     "over_under_3_5"
    ]
+  },
+  {
+   "id": 902791795,
+   "home": "Academico Viseu",
+   "away": "Arouca",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-11 23:15",
+   "kickoff_utc": "2026-12-11 20:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "2nd_half_handicap_hcp_0_1",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou15",
+    "pb_cor_ou_t1_h1_1_5",
+    "pbx_gm_60_75"
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

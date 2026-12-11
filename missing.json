@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 16:43",
- "count": 12,
+ "updated_utc": "2026-12-11 16:58",
+ "count": 14,
  "matches": [
   {
    "id": 902814565,
@@ -250,6 +250,58 @@
    "markets": [
     "dc",
     "double_chance"
+   ]
+  },
+  {
+   "id": 902814578,
+   "home": "Duhok",
+   "away": "Naft Maysan",
+   "league": "Stars League",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-11 17:15",
+   "kickoff_utc": "2026-12-11 14:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "pb_cor_ou_8_5",
+    "pbx_hsh"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902677975,
+   "home": "Al-Qadsiah (W)",
+   "away": "Al-Ula FC (W)",
+   "league": "Premier League Women",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-11 17:25",
+   "kickoff_utc": "2026-12-11 14:25",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "handicap_hcp_0_4",
+    "over_under_4_5"
    ]
   }
  ]

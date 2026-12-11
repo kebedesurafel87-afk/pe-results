@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 16:58",
- "count": 14,
+ "updated_utc": "2026-12-11 17:13",
+ "count": 13,
  "matches": [
   {
    "id": 902814565,
@@ -227,30 +227,11 @@
    "markets": [
     "1x2",
     "dc",
-    "handicap_hcp_2_0",
     "highest_scoring_half",
     "over_under_1_5",
     "pb_cor_ou_7_5"
    ],
    "stored_ft": "0-7"
-  },
-  {
-   "id": 902828051,
-   "home": "AS Khroub",
-   "away": "JS Azazga",
-   "league": "2nd Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 17:00",
-   "kickoff_utc": "2026-12-11 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance"
-   ]
   },
   {
    "id": 902814578,
@@ -272,7 +253,6 @@
     "btts",
     "dc",
     "double_chance",
-    "handicap_hcp_0_2",
     "pb_cor_ou_8_5",
     "pbx_hsh"
    ],
@@ -287,9 +267,8 @@
    "sport": "football",
    "kickoff_eat": "2026-12-11 17:25",
    "kickoff_utc": "2026-12-11 14:25",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
@@ -302,7 +281,8 @@
     "dc",
     "handicap_hcp_0_4",
     "over_under_4_5"
-   ]
+   ],
+   "stored_ft": "3-1"
   }
  ]
 }

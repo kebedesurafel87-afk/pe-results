@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-11 17:29",
+ "updated_utc": "2026-12-11 17:44",
  "count": 13,
  "matches": [
   {
@@ -211,28 +211,6 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902823165,
-   "home": "Singida Black Stars FC",
-   "away": "Young Africans",
-   "league": "Premier League",
-   "country": "Tanzania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 16:15",
-   "kickoff_utc": "2026-12-11 13:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "highest_scoring_half",
-    "over_under_1_5",
-    "pb_cor_ou_7_5"
-   ],
-   "stored_ft": "0-7"
-  },
-  {
    "id": 902814578,
    "home": "Duhok",
    "away": "Naft Maysan",
@@ -248,11 +226,9 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "btts",
     "dc",
     "double_chance",
-    "pb_cor_ou_8_5",
-    "pbx_hsh"
+    "pb_cor_ou_8_5"
    ],
    "stored_ft": "1-1"
   },
@@ -280,6 +256,29 @@
     "handicap_hcp_0_4"
    ],
    "stored_ft": "3-1"
+  },
+  {
+   "id": 902804692,
+   "home": "CS Dinamo Bucuresti",
+   "away": "Cetatea Suceava",
+   "league": "Liga 2",
+   "country": "Romania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-11 18:00",
+   "kickoff_utc": "2026-12-11 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way_over_under_1_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ],
+   "stored_ft": "2-2"
   }
  ]
 }

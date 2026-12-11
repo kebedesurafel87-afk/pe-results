@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-11 15:13",
+ "updated_utc": "2026-12-11 15:43",
  "count": 11,
  "matches": [
   {
@@ -217,10 +217,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-11 15:30",
    "kickoff_utc": "2026-12-11 12:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "1x2",
@@ -229,7 +228,8 @@
     "over_under_1_5",
     "pb_cor_ou_8_5",
     "pbx_bts_h2"
-   ]
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

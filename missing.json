@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 22:29",
- "count": 18,
+ "updated_utc": "2026-12-11 22:44",
+ "count": 14,
  "matches": [
   {
    "id": 902814565,
@@ -202,72 +202,9 @@
     "corners"
    ],
    "markets": [
-    "both_teams_to_score",
-    "over_under_1_5",
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "1-1"
-  },
-  {
-   "id": 902814578,
-   "home": "Duhok",
-   "away": "Naft Maysan",
-   "league": "Stars League",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 17:15",
-   "kickoff_utc": "2026-12-11 14:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902677975,
-   "home": "Al-Qadsiah (W)",
-   "away": "Al-Ula FC (W)",
-   "league": "Premier League Women",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 17:25",
-   "kickoff_utc": "2026-12-11 14:25",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way"
-   ],
-   "stored_ft": "3-1"
-  },
-  {
-   "id": 902804692,
-   "home": "CS Dinamo Bucuresti",
-   "away": "Cetatea Suceava",
-   "league": "Liga 2",
-   "country": "Romania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 18:00",
-   "kickoff_utc": "2026-12-11 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc",
-    "double_chance"
-   ],
-   "stored_ft": "2-2"
   },
   {
    "id": 902814544,
@@ -308,33 +245,8 @@
    "markets": [
     "1x2",
     "dc",
-    "handicap_hcp_0_2",
-    "over_under_4_5"
+    "handicap_hcp_0_2"
    ]
-  },
-  {
-   "id": 902799232,
-   "home": "AS Eupen",
-   "away": "Gent II",
-   "league": "First Division B",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 22:00",
-   "kickoff_utc": "2026-12-11 19:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance",
-    "ou25"
-   ],
-   "stored_ft": "4-2"
   },
   {
    "id": 902800952,
@@ -348,21 +260,16 @@
    "status": "no_result",
    "needs": [
     "corners",
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "3_way",
     "both_teams_to_score",
     "dc",
     "double_chance",
     "handicap_hcp_3_0",
-    "pb_cor_1x2",
-    "pb_cor_ou_3w_11",
-    "pb_cor_ou_t1_3_5",
-    "pbx_iou_t2_h1_0_5"
+    "pb_cor_1x2"
    ]
   },
   {

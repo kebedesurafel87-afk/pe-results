@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-11 17:13",
+ "updated_utc": "2026-12-11 17:29",
  "count": 13,
  "matches": [
   {
@@ -206,8 +206,7 @@
     "both_teams_to_score",
     "dc",
     "over_under_1_5",
-    "pb_cor_ou_8_5",
-    "pbx_bts_h2"
+    "pb_cor_ou_8_5"
    ],
    "stored_ft": "1-1"
   },
@@ -248,7 +247,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_both_teams_to_score",
     "1x2",
     "btts",
     "dc",
@@ -279,8 +277,7 @@
     "both_teams_to_score",
     "btts",
     "dc",
-    "handicap_hcp_0_4",
-    "over_under_4_5"
+    "handicap_hcp_0_4"
    ],
    "stored_ft": "3-1"
   }

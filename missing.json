@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 14:13",
- "count": 11,
+ "updated_utc": "2026-12-11 14:28",
+ "count": 10,
  "matches": [
   {
    "id": 902795876,
@@ -206,43 +206,6 @@
     "dc",
     "double_chance",
     "ou25"
-   ]
-  },
-  {
-   "id": 902791788,
-   "home": "Al Qadsiah",
-   "away": "Al Fateh",
-   "league": "Professional League",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 14:40",
-   "kickoff_utc": "2026-12-11 11:40",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_1x2_both_teams_to_score",
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "3_way_both_teams_to_score",
-    "both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor2_total_1_5",
-    "dc",
-    "halftime_fulltime",
-    "handicap_hcp_0_4",
-    "highest_scoring_half",
-    "odd_even",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pbx_rtgnlu_t1_5_5",
-    "pbx_tgbts_2_5"
    ]
   }
  ]

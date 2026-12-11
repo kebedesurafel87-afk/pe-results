@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 11:43",
- "count": 11,
+ "updated_utc": "2026-12-11 11:58",
+ "count": 10,
  "matches": [
   {
    "id": 902795876,
@@ -206,27 +206,6 @@
     "dc",
     "double_chance",
     "ou25"
-   ]
-  },
-  {
-   "id": 902820193,
-   "home": "MC Oran (W)",
-   "away": "MC Alger (W)",
-   "league": "Algeria Cup Women",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 12:00",
-   "kickoff_utc": "2026-12-11 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "over_under_3_5",
-    "over_under_5_5"
    ]
   }
  ]

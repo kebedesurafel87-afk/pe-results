@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-12 21:47",
+ "updated_utc": "2026-12-12 22:02",
  "count": 29,
  "matches": [
   {
@@ -537,34 +537,48 @@
    ]
   },
   {
-   "id": 902795928,
-   "home": "Slask Wroclaw",
-   "away": "Gornik Zabrze",
-   "league": "Ekstraklasa",
-   "country": "Poland",
+   "id": 902797973,
+   "home": "BSC Young Boys",
+   "away": "FC Lausanne Sport",
+   "league": "Super League",
+   "country": "Switzerland",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 22:15",
-   "kickoff_utc": "2026-12-12 19:15",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-12 22:30",
+   "kickoff_utc": "2026-12-12 19:30",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_handicap_hcp_0_1",
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_over_under_1_5",
     "1x2",
+    "3_way",
+    "3_way_over_under_1_5",
     "both_teams_to_score",
     "btts",
     "dc",
     "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
     "ou25",
     "over_under_2_5",
-    "pb_cor_ou_3w_9",
-    "pb_cor_ou_t1_2_5",
-    "pb_cor_ou_t2_h1_1_5"
-   ]
+    "pb_cor_1x2",
+    "pb_cor_ou_t1_7_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h2_4_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pbx_1x2_30m",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_iou_t1_h2_0_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "5-1"
   }
  ]
 }

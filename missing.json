@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 20:17",
- "count": 27,
+ "updated_utc": "2026-12-12 20:32",
+ "count": 31,
  "matches": [
   {
    "id": 902814554,
@@ -499,61 +499,127 @@
    ]
   },
   {
-   "id": 902757317,
-   "home": "SC Heerenveen",
-   "away": "GO Ahead Eagles",
-   "league": "Eredivisie",
-   "country": "Netherlands",
+   "id": 902795931,
+   "home": "Glentoran",
+   "away": "Portadown",
+   "league": "Premiership",
+   "country": "Northern Ireland",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 20:45",
-   "kickoff_utc": "2026-12-12 17:45",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-12 21:00",
+   "kickoff_utc": "2026-12-12 18:00",
+   "status": "no_result",
    "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "competitor1_over_under_3_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3"
+   ]
+  },
+  {
+   "id": 902820629,
+   "home": "RSC Anderlecht (W)",
+   "away": "KAA Gent (W)",
+   "league": "Super League Women",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 21:00",
+   "kickoff_utc": "2026-12-12 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_correct_score",
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
     "1x2",
-    "2nd_half_handicap_hcp_0_2",
-    "2nd_half_handicap_hcp_1_0",
+    "both_teams_to_score",
+    "halftime_fulltime",
+    "ou25",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902829877,
+   "home": "Young Boys Diekirch (W)",
+   "away": "FC Mamer 32 (W)",
+   "league": "Ligue 1 Women",
+   "country": "Luxembourg",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 21:00",
+   "kickoff_utc": "2026-12-12 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902793987,
+   "home": "CS Maritimo",
+   "away": "Rio Ave",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 21:00",
+   "kickoff_utc": "2026-12-12 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
     "2nd_half_over_under_0_5",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
     "competitor2_total_0_5",
-    "competitor2_total_3_5",
     "dc",
     "double_chance",
-    "double_chance_over_under_1_5",
-    "double_chance_over_under_4_5",
     "draw_no_bet",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "odd_even",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_h1_5",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t1_h1_1_5",
-    "pb_cor_ou_t1_h1_3_5",
-    "pb_cor_ou_t2_h1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pbx_y_1x2_h1"
+   ]
+  },
+  {
+   "id": 902821105,
+   "home": "DH El Jadida",
+   "away": "HUS Agadir",
+   "league": "GNF 1",
+   "country": "Morocco",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 21:00",
+   "kickoff_utc": "2026-12-12 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
    ],
-   "stored_ft": "3-0"
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_1_5",
+    "over_under_4_5"
+   ]
   }
  ]
 }

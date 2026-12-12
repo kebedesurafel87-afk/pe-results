@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 13:16",
- "count": 17,
+ "updated_utc": "2026-12-12 13:31",
+ "count": 31,
  "matches": [
   {
    "id": 902814565,
@@ -332,6 +332,287 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902829067,
+   "home": "Levante UD (W)",
+   "away": "Athletic Bilbao B (W)",
+   "league": "Primera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_2_5",
+    "1x2",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902829084,
+   "home": "Phrae United",
+   "away": "Satun United",
+   "league": "Division 2",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902791802,
+   "home": "LNZ Cherkasy",
+   "away": "Bukovyna Chernivtsi",
+   "league": "Premier League",
+   "country": "Ukraine",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance_over_under_4_5",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902824322,
+   "home": "Manacor",
+   "away": "PE Sant Jordi",
+   "league": "Tercera Div. RFEF Group 11",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902817284,
+   "home": "Villarreal III",
+   "away": "JS Hercules II",
+   "league": "Tercera Div. RFEF Group 6",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "btts",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902823139,
+   "home": "Urartu FC",
+   "away": "BKMA Yerevan",
+   "league": "Premier League",
+   "country": "Armenia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_2_5",
+    "1x2",
+    "dc",
+    "double_chance",
+    "highest_scoring_half",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_iou_t1_h2_0_5"
+   ]
+  },
+  {
+   "id": 902827491,
+   "home": "Hawassa City Fc (W)",
+   "away": "Dire Dawa (W)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "over_under_2_5",
+    "pbx_hsh"
+   ]
+  },
+  {
+   "id": 902827488,
+   "home": "IJsselmeervogels U21",
+   "away": "RKVV DEM U21",
+   "league": "League U21",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902821129,
+   "home": "Wycombe Wanderers U21",
+   "away": "Hull City U21",
+   "league": "Premier League U21 Cup",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_2_5",
+    "pb_cor_ou_10_5"
+   ]
+  },
+  {
+   "id": 902828892,
+   "home": "Truong Tuoi Dong Nai",
+   "away": "Ninh Binh",
+   "league": "V-League 1",
+   "country": "Vietnam",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902829841,
+   "home": "Xuan Thien Phu Tho",
+   "away": "Aurora Saigon United",
+   "league": "V-League 2",
+   "country": "Vietnam",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 902827489,
+   "home": "Vitesse U19",
+   "away": "Heerenveen U19",
+   "league": "Eredivisie U19",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902802265,
+   "home": "Levyy Bereg Kyiv",
+   "away": "Dynamo Kiev",
+   "league": "Premier League",
+   "country": "Ukraine",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 5778593526,
+   "home": "Hawassa City (Women)",
+   "away": "Dire Dawa (Women)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:00",
+   "kickoff_utc": "2026-12-12 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_2_5"
    ]
   }
  ]

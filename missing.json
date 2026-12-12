@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 18:02",
- "count": 34,
+ "updated_utc": "2026-12-12 18:17",
+ "count": 28,
  "matches": [
   {
    "id": 902814554,
@@ -332,7 +332,6 @@
     "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "handicap_hcp_0_1",
@@ -413,23 +412,6 @@
    ]
   },
   {
-   "id": 902835226,
-   "home": "Jong De Graafschap U21",
-   "away": "PEC Zwolle U21",
-   "league": "League U21",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 17:00",
-   "kickoff_utc": "2026-12-12 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts"
-   ]
-  },
-  {
    "id": 902830945,
    "home": "Al Saqer",
    "away": "Al Zulfi",
@@ -444,25 +426,6 @@
    ],
    "markets": [
     "btts"
-   ]
-  },
-  {
-   "id": 902827198,
-   "home": "Yeka",
-   "away": "Debre Birhan Ketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:00",
-   "kickoff_utc": "2026-12-12 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2"
    ]
   },
   {
@@ -522,6 +485,25 @@
    ]
   },
   {
+   "id": 902827198,
+   "home": "Yeka",
+   "away": "Debre Birhan Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 18:00",
+   "kickoff_utc": "2026-12-12 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2"
+   ]
+  },
+  {
    "id": 5778564298,
    "home": "Yeka",
    "away": "Semien Shewa Debre Birhan",
@@ -539,123 +521,6 @@
    ]
   },
   {
-   "id": 902757318,
-   "home": "Utrecht",
-   "away": "Fortuna Sittard",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:30",
-   "kickoff_utc": "2026-12-12 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_double_chance_both_teams_to_score",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1st_half_over_under_3",
-    "1x2",
-    "2nd_half_handicap_hcp_1_0",
-    "2nd_half_over_under_0_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor1_to_win_either_half",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "draw_no_bet",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t1_7_5",
-    "pb_cor_ou_t1_h1_1_5",
-    "pb_cor_ou_t2_2_5",
-    "pb_cor_ou_t2_3_5",
-    "pb_cor_ou_t2_h1_0_5",
-    "pb_cor_ou_t2_h2_0_5",
-    "pb_rcard",
-    "pbx_1x2_10m",
-    "pbx_ou_0_10_0_5",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902757832,
-   "home": "Iraklis",
-   "away": "Aris Saloniki",
-   "league": "Superleague",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:30",
-   "kickoff_utc": "2026-12-12 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1x2",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "highest_scoring_half",
-    "over_under_1_5",
-    "pb_cor_ou_t1_3",
-    "pb_cor_ou_t1_h2_0_5"
-   ],
-   "stored_ft": "1-2"
-  },
-  {
-   "id": 902797943,
-   "home": "Hapoel Ramat Gan",
-   "away": "Maccabi Haifa",
-   "league": "Premier League",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:30",
-   "kickoff_utc": "2026-12-12 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_4_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_3_0",
-    "ou25",
-    "over_under_2_5",
-    "pb_cor_ou_9_5"
-   ],
-   "stored_ft": "0-2"
-  },
-  {
    "id": 902817191,
    "home": "Alcantarilla",
    "away": "Mar Menor CF",
@@ -670,60 +535,6 @@
    ],
    "markets": [
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902793988,
-   "home": "Estoril Praia",
-   "away": "CD Santa Clara",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:30",
-   "kickoff_utc": "2026-12-12 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5",
-    "pb_cor_ou_t1_h2_3_5",
-    "pb_cor_ou_t2_h1_0_5",
-    "pb_cor_ou_t2_h1_1_5"
-   ],
-   "stored_ft": "2-0"
-  },
-  {
-   "id": 902834531,
-   "home": "Touring KE",
-   "away": "Eibar III",
-   "league": "Tercera Div. RFEF Group 4",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:30",
-   "kickoff_utc": "2026-12-12 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   }
  ]

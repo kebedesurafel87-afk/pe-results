@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 21:17",
- "count": 27,
+ "updated_utc": "2026-12-12 21:32",
+ "count": 35,
  "matches": [
   {
    "id": 902814554,
@@ -517,8 +517,185 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902804702,
+   "home": "CR Belouizdad",
+   "away": "Red Arrows",
+   "league": "CAF Confederation Cup",
+   "country": "Africa",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902829804,
+   "home": "R AEC Mons",
+   "away": "RCS Onhaye",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "dc",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902829807,
+   "home": "Union Rochefortoise",
+   "away": "FC Flenu",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "dc",
+    "pbx_iou_t1_h1_1_5"
+   ]
+  },
+  {
+   "id": 902758555,
+   "home": "FC Metz",
+   "away": "Stade Reims",
+   "league": "Ligue 2",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902831613,
+   "home": "Toluca U21",
+   "away": "Leon U21",
+   "league": "League U21",
+   "country": "Mexico",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "ou25"
+   ]
+  },
+  {
+   "id": 902829806,
+   "home": "KVC Houtvenne",
+   "away": "Belisia Bilzen SV",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902817426,
+   "home": "Gualberto Villarroel",
+   "away": "Independiente Petroleros",
+   "league": "Primera Division",
+   "country": "Bolivia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "handicap_hcp_3_0"
+   ]
+  },
+  {
+   "id": 902829808,
+   "home": "Charleroi II",
+   "away": "RWDM Brussels",
+   "league": "First Amateur Division",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 22:00",
+   "kickoff_utc": "2026-12-12 19:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "pbx_iou_t1_h1_1_5"
    ]
   }
  ]

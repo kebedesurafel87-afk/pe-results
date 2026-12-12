@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 16:16",
- "count": 30,
+ "updated_utc": "2026-12-12 16:31",
+ "count": 33,
  "matches": [
   {
    "id": 902814554,
@@ -369,29 +369,6 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902829915,
-   "home": "Juventus U20",
-   "away": "Roma U20",
-   "league": "Primavera 1",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score",
-    "1x2",
-    "both_teams_to_score",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902817395,
    "home": "RSV Eintracht",
    "away": "Carl Zeiss Jena",
@@ -536,86 +513,278 @@
    ]
   },
   {
-   "id": 902834355,
-   "home": "Gomora United",
-   "away": "Real Native",
-   "league": "First Division",
-   "country": "South Africa",
+   "id": 902797846,
+   "home": "Mantova",
+   "away": "Benevento",
+   "league": "Serie B",
+   "country": "Italy",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 16:30",
-   "kickoff_utc": "2026-12-12 13:30",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft"
+    "corners"
    ],
    "markets": [
-    "dc"
-   ]
-  },
-  {
-   "id": 902834356,
-   "home": "The Bees FC",
-   "away": "Pretoria University",
-   "league": "First Division",
-   "country": "South Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:30",
-   "kickoff_utc": "2026-12-12 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
+    "1st_half_both_teams_to_score",
     "1x2",
-    "over_under_3_5"
-   ]
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5",
+    "pb_cor_1x2"
+   ],
+   "stored_ft": "1-1"
   },
   {
-   "id": 902792736,
-   "home": "KS Wieczysta Krakow",
-   "away": "Radomiak Radom",
-   "league": "Ekstraklasa",
-   "country": "Poland",
+   "id": 902715783,
+   "home": "Pisa",
+   "away": "Ascoli Calcio",
+   "league": "Serie B",
+   "country": "Italy",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 16:45",
-   "kickoff_utc": "2026-12-12 13:45",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners",
     "corners_h1"
    ],
    "markets": [
-    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
     "1x2",
     "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
     "competitor2_total_1_5",
     "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
     "handicap_hcp_0_3",
+    "handicap_hcp_2_0",
+    "highest_scoring_half",
+    "ou15",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t2_4_5"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902758045,
+   "home": "Cagliari",
+   "away": "Venezia",
+   "league": "Serie A",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "cards_h1",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2",
+    "1x2",
+    "2nd_half_double_chance",
+    "2nd_half_handicap_hcp_0_1",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_2_5",
+    "2nd_half_over_under_3",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
+    "mb_offsides_ft_62",
+    "mb_shots_on_target_ft_17",
+    "ou15",
+    "ou25",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_t1_h1_1_5"
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_ou_9",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_h1_4_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h2_1_5",
+    "pb_cor_ou_t2_4",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pb_rcard",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pb_y_ou_h1_1",
+    "pbx_1x2_10m",
+    "pbx_1x2_15m",
+    "pbx_ch_2_cor_u_9_5",
+    "pbx_fls_ou_23_5",
+    "pbx_fls_ou_t1_10_5",
+    "pbx_fls_ou_t2_11_5",
+    "pbx_fls_ou_t2_9_5",
+    "pbx_gm_0_15",
+    "pbx_ou_0_15_0_5",
+    "pbx_rbts",
+    "pbx_tgbts_2_5",
+    "pbx_y_iou_t1_h1_0_5",
+    "pbx_y_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902715782,
+   "home": "Juve Stabia",
+   "away": "Padova Calcio",
+   "league": "Serie B",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "2nd_half_handicap_hcp_1_0",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h2_1_5"
    ],
    "stored_ft": "2-1"
   },
   {
-   "id": 902792740,
-   "home": "Le Puy",
-   "away": "Rouen",
-   "league": "Ligue 3",
-   "country": "France",
+   "id": 902829870,
+   "home": "Haverfordwest County",
+   "away": "The New Saints",
+   "league": "League Cup",
+   "country": "Wales",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 16:45",
-   "kickoff_utc": "2026-12-12 13:45",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "dc",
+    "over_under_2_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902797941,
+   "home": "HNK Gorica",
+   "away": "Istra 1961",
+   "league": "HNL",
+   "country": "Croatia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners"
    ],
    "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "over_under_1_5",
-    "pb_cor_ou_8_5"
+    "pb_cor_ou_3w_11"
    ],
-   "stored_ft": "0-1"
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902835226,
+   "home": "Jong De Graafschap U21",
+   "away": "PEC Zwolle U21",
+   "league": "League U21",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "btts"
+   ]
+  },
+  {
+   "id": 902817146,
+   "home": "Pro Vercelli U19",
+   "away": "Padova U19",
+   "league": "Primavera 2",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 17:00",
+   "kickoff_utc": "2026-12-12 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "btts",
+    "dc"
+   ]
   }
  ]
 }

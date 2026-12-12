@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 14:31",
- "count": 38,
+ "updated_utc": "2026-12-12 14:46",
+ "count": 23,
  "matches": [
   {
    "id": 902814554,
@@ -293,7 +293,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "btts"
    ]
   },
@@ -398,12 +397,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 15:00",
    "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_over_under_0_5",
@@ -412,7 +409,6 @@
     "both_teams_to_score",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
     "competitor1_to_win_either_half",
     "dc",
     "ou25",
@@ -422,158 +418,8 @@
     "pb_cor_ou_t2_2_5",
     "pb_cor_ou_t2_h1_0_5",
     "pbx_weh"
-   ]
-  },
-  {
-   "id": 902829066,
-   "home": "Osasuna (W)",
-   "away": "Atletico Madrid II (W)",
-   "league": "Primera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
    ],
-   "markets": [
-    "1x2",
-    "double_chance"
-   ]
-  },
-  {
-   "id": 902827195,
-   "home": "Adama City",
-   "away": "Welwalo Adigrat",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_competitor2_over_under_0_5",
-    "1st_half_correct_score",
-    "1st_half_handicap_hcp_0_1",
-    "1x2",
-    "2nd_half_3_way",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "correct_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "highest_scoring_half",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_iou_t1_h1_1_5",
-    "pbx_ou_h2_1_5",
-    "pbx_tsg_t1",
-    "pbx_weh_t1"
-   ]
-  },
-  {
-   "id": 902791799,
-   "home": "Holstein Kiel",
-   "away": "Hannover 96",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_10",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_12",
-    "pb_cor_ou_t1_h1_1_5",
-    "pb_cor_ou_t2_4_5",
-    "pbx_tgbts_2_5"
-   ]
-  },
-  {
-   "id": 902827209,
-   "home": "FC Copenhagen (W)",
-   "away": "Aarhus (W)",
-   "league": "Elitedivisionen",
-   "country": "Denmark",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902822957,
-   "home": "Migori Youth",
-   "away": "Muranga Seal",
-   "league": "KPL",
-   "country": "Kenya",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902827165,
-   "home": "Gagra",
-   "away": "Dinamo Batumi",
-   "league": "Georgia Cup",
-   "country": "Georgia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou35",
-    "over_under_2_5",
-    "pb_cor_ou_3w_10"
-   ]
+   "stored_ft": "1-1"
   },
   {
    "id": 902829915,
@@ -596,197 +442,6 @@
     "double_chance",
     "over_under_2_5",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902810066,
-   "home": "Persija Jakarta",
-   "away": "Bali United",
-   "league": "Liga 1",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "competitor1_over_under_2_5",
-    "handicap_hcp_0_2",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902815567,
-   "home": "Port FC",
-   "away": "Ratchaburi FC",
-   "league": "Thai League I",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor1_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902791800,
-   "home": "Eintracht Braunschweig",
-   "away": "Karlsruher SC",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor2_to_win_either_half",
-    "dc",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_dc",
-    "pb_cor_ou_10",
-    "pb_cor_ou_3w_12",
-    "pb_cor_ou_t1_h1_1_5"
-   ]
-  },
-  {
-   "id": 902827210,
-   "home": "Odense BK (W)",
-   "away": "FC Nordsjaelland (W)",
-   "league": "Elitedivisionen",
-   "country": "Denmark",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902814543,
-   "home": "Power Dynamos",
-   "away": "Kansanshi Dynamos",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902828045,
-   "home": "Kendal Tornado",
-   "away": "RANS Nusantara",
-   "league": "Liga 2",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "pb_cor_ou_10_5"
-   ]
-  },
-  {
-   "id": 902829501,
-   "home": "Yesil Yalova FK",
-   "away": "Kucukcekmece Sinopspor",
-   "league": "TFF 3 League",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902828047,
-   "home": "Sumsel United",
-   "away": "Adhyaksa Bekasi",
-   "league": "Liga 2",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "btts",
-    "pb_cor_ou_10_5"
-   ]
-  },
-  {
-   "id": 902828046,
-   "home": "De Red FC",
-   "away": "Deltras Sidoarjo",
-   "league": "Liga 2",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:00",
-   "kickoff_utc": "2026-12-12 12:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "pb_cor_ou_10_5"
    ]
   },
   {

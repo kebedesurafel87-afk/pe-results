@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 07:15",
- "count": 15,
+ "updated_utc": "2026-12-12 07:30",
+ "count": 17,
  "matches": [
   {
    "id": 902814565,
@@ -300,23 +300,58 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902795891,
-   "home": "Consadole Sapporo",
-   "away": "Kataller Toyama",
+   "id": 902790041,
+   "home": "Fujieda MYFC",
+   "away": "Tochigi UVA",
    "league": "J2 League",
    "country": "Japan",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 07:45",
-   "kickoff_utc": "2026-12-12 04:45",
+   "kickoff_eat": "2026-12-12 08:00",
+   "kickoff_utc": "2026-12-12 05:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1x2",
-    "competitor2_total_2_5"
+    "both_teams_to_score",
+    "over_under_1_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902810075,
+   "home": "Thespa Kusatsu",
+   "away": "Gainare Tottori",
+   "league": "J3 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 08:00",
+   "kickoff_utc": "2026-12-12 05:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_1_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902817399,
+   "home": "Gwangju",
+   "away": "Seoul E-Land",
+   "league": "K League 1",
+   "country": "Korea Republic",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 08:00",
+   "kickoff_utc": "2026-12-12 05:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "competitor1_over_under_2_5"
    ]
   }
  ]

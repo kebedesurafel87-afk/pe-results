@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 16:01",
- "count": 28,
+ "updated_utc": "2026-12-12 16:16",
+ "count": 30,
  "matches": [
   {
    "id": 902814554,
@@ -514,7 +514,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "ou15",
     "over_under_1_5"
    ]
   },
@@ -529,11 +528,9 @@
    "kickoff_utc": "2026-12-12 13:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "dc"
    ]
@@ -572,6 +569,53 @@
     "1x2",
     "over_under_3_5"
    ]
+  },
+  {
+   "id": 902792736,
+   "home": "KS Wieczysta Krakow",
+   "away": "Radomiak Radom",
+   "league": "Ekstraklasa",
+   "country": "Poland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 16:45",
+   "kickoff_utc": "2026-12-12 13:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_1_5",
+    "dc",
+    "handicap_hcp_0_3",
+    "over_under_2_5",
+    "pb_cor_ou_t1_h1_1_5"
+   ],
+   "stored_ft": "2-1"
+  },
+  {
+   "id": 902792740,
+   "home": "Le Puy",
+   "away": "Rouen",
+   "league": "Ligue 3",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 16:45",
+   "kickoff_utc": "2026-12-12 13:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "0-1"
   }
  ]
 }

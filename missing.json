@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 11:15",
- "count": 17,
+ "updated_utc": "2026-12-12 11:30",
+ "count": 18,
  "matches": [
   {
    "id": 902814565,
@@ -334,31 +334,39 @@
    ]
   },
   {
-   "id": 902713902,
-   "home": "Melbourne Victory",
-   "away": "Newcastle Jets",
-   "league": "A-League",
-   "country": "Australia",
+   "id": 902828031,
+   "home": "Asia Lion",
+   "away": "Manaw",
+   "league": "League 2",
+   "country": "Myanmar",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 11:40",
-   "kickoff_utc": "2026-12-12 08:40",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-12 12:00",
+   "kickoff_utc": "2026-12-12 09:00",
+   "status": "no_result",
    "needs": [
-    "corners"
+    "ft"
    ],
    "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "3_way",
-    "competitor1_over_under_4_5",
-    "dc",
-    "double_chance",
-    "ou25",
-    "pb_cor_dc",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_11"
+    "1x2"
+   ]
+  },
+  {
+   "id": 902829859,
+   "home": "BGC of Asian Scholars Women",
+   "away": "Chonburi Sports School (W)",
+   "league": "League Women",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 12:00",
+   "kickoff_utc": "2026-12-12 09:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
    ],
-   "stored_ft": "2-1"
+   "markets": [
+    "1x2",
+    "btts"
+   ]
   }
  ]
 }

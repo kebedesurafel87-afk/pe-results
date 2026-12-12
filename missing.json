@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-11 22:59",
- "count": 15,
+ "updated_utc": "2026-12-12 00:14",
+ "count": 14,
  "matches": [
   {
    "id": 902814565,
@@ -224,29 +224,9 @@
     "1x2",
     "dc",
     "double_chance",
-    "handicap_hcp_0_2",
     "pbx_dc_h2"
    ],
    "stored_ft": "1-0"
-  },
-  {
-   "id": 902824324,
-   "home": "Young Boys II",
-   "away": "Lausanne II",
-   "league": "Club Friendlies",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 20:30",
-   "kickoff_utc": "2026-12-11 17:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "handicap_hcp_0_2"
-   ]
   },
   {
    "id": 902800952,

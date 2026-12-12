@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 18:47",
- "count": 34,
+ "updated_utc": "2026-12-12 19:02",
+ "count": 35,
  "matches": [
   {
    "id": 902814554,
@@ -581,19 +581,16 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 19:15",
    "kickoff_utc": "2026-12-12 16:15",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "cards_h1",
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_1x2_both_teams_to_score",
     "1st_half_3_way",
-    "1st_half_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
@@ -631,7 +628,6 @@
     "over_under_2_5",
     "over_under_3_5",
     "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
     "pb_cor_1x2",
     "pb_cor_1x2_h1",
     "pb_cor_ou_9",
@@ -653,18 +649,16 @@
     "pb_y_ou_3",
     "pb_y_ou_h1_1_5",
     "pbx_1x2_10m",
-    "pbx_1x2_30m",
     "pbx_fls_1x2",
     "pbx_fls_ou_17_5",
     "pbx_fls_ou_18_5",
     "pbx_fls_ou_t1_7_5",
     "pbx_fls_ou_t2_10_5",
     "pbx_fls_ou_t2_12_5",
-    "pbx_gm_0_15",
-    "pbx_rbts",
     "pbx_tgbts_2_5",
     "pbx_weh"
-   ]
+   ],
+   "stored_ft": "2-0"
   },
   {
    "id": 902715781,
@@ -675,19 +669,16 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 19:15",
    "kickoff_utc": "2026-12-12 16:15",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
-    "cards_h1",
-    "ft"
+    "cards_h1"
    ],
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
@@ -700,7 +691,8 @@
     "over_under_4_5",
     "pb_y_ou_h1_1",
     "pbx_weh"
-   ]
+   ],
+   "stored_ft": "0-1"
   },
   {
    "id": 902830554,
@@ -720,20 +712,49 @@
    ]
   },
   {
-   "id": 902830556,
-   "home": "Bullom Stars",
-   "away": "FC Kallon",
-   "league": "Premier League",
-   "country": "Sierra Leone",
+   "id": 902757831,
+   "home": "Levadiakos",
+   "away": "Asteras Tripolis",
+   "league": "Superleague",
+   "country": "Greece",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 19:15",
-   "kickoff_utc": "2026-12-12 16:15",
+   "kickoff_eat": "2026-12-12 19:30",
+   "kickoff_utc": "2026-12-12 16:30",
    "status": "no_result",
    "needs": [
-    "ft"
+    "ft",
+    "ht"
    ],
    "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
     "dc"
+   ]
+  },
+  {
+   "id": 902793345,
+   "home": "Motor Lublin",
+   "away": "Widzew Lodz",
+   "league": "Ekstraklasa",
+   "country": "Poland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 19:30",
+   "kickoff_utc": "2026-12-12 16:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "pb_cor_ou_3w_11"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 13:46",
- "count": 21,
+ "updated_utc": "2026-12-12 14:01",
+ "count": 24,
  "matches": [
   {
    "id": 902814554,
@@ -315,23 +315,6 @@
    ]
   },
   {
-   "id": 902824322,
-   "home": "Manacor",
-   "away": "PE Sant Jordi",
-   "league": "Tercera Div. RFEF Group 11",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 14:00",
-   "kickoff_utc": "2026-12-12 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902827491,
    "home": "Hawassa City Fc (W)",
    "away": "Dire Dawa (W)",
@@ -403,6 +386,85 @@
    "markets": [
     "1x2",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902817186,
+   "home": "Deportivo Alaves III",
+   "away": "Lagun Onak",
+   "league": "Tercera Div. RFEF Group 4",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:30",
+   "kickoff_utc": "2026-12-12 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "ou35",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902829845,
+   "home": "Young Lions II",
+   "away": "FC Jurong U23",
+   "league": "Premier League 2",
+   "country": "Singapore",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:30",
+   "kickoff_utc": "2026-12-12 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou25"
+   ]
+  },
+  {
+   "id": 902829846,
+   "home": "Geylang International II",
+   "away": "Balestier Khalsa Fc (R)",
+   "league": "Premier League 2",
+   "country": "Singapore",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:30",
+   "kickoff_utc": "2026-12-12 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "ou25"
+   ]
+  },
+  {
+   "id": 902826425,
+   "home": "Dunav Ruse",
+   "away": "Lokomotiv Sofia",
+   "league": "Bulgarian Cup",
+   "country": "Bulgaria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 14:30",
+   "kickoff_utc": "2026-12-12 11:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "handicap_hcp_0_2",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
    ]
   }
  ]

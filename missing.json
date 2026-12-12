@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 14:01",
- "count": 24,
+ "updated_utc": "2026-12-12 14:16",
+ "count": 22,
  "matches": [
   {
    "id": 902814554,
@@ -336,24 +336,6 @@
    "stored_ft": "0-1"
   },
   {
-   "id": 902827488,
-   "home": "IJsselmeervogels U21",
-   "away": "RKVV DEM U21",
-   "league": "League U21",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 14:00",
-   "kickoff_utc": "2026-12-12 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902827489,
    "home": "Vitesse U19",
    "away": "Heerenveen U19",
@@ -423,24 +405,6 @@
    "markets": [
     "1x2",
     "dc",
-    "ou25"
-   ]
-  },
-  {
-   "id": 902829846,
-   "home": "Geylang International II",
-   "away": "Balestier Khalsa Fc (R)",
-   "league": "Premier League 2",
-   "country": "Singapore",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 14:30",
-   "kickoff_utc": "2026-12-12 11:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
     "ou25"
    ]
   },

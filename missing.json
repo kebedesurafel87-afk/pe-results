@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 11:30",
- "count": 18,
+ "updated_utc": "2026-12-12 12:30",
+ "count": 22,
  "matches": [
   {
    "id": 902814565,
@@ -271,35 +271,6 @@
    ]
   },
   {
-   "id": 902791795,
-   "home": "Academico Viseu",
-   "away": "Arouca",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 23:15",
-   "kickoff_utc": "2026-12-11 20:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "2nd_half_handicap_hcp_0_1",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "ou15",
-    "pb_cor_ou_t1_h1_1_5",
-    "pbx_gm_60_75"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
    "id": 902829838,
    "home": "Thonburi United FC",
    "away": "Raj Pracha",
@@ -366,6 +337,98 @@
    "markets": [
     "1x2",
     "btts"
+   ]
+  },
+  {
+   "id": 902829876,
+   "home": "Termez Surkhon",
+   "away": "Olympic Mobius",
+   "league": "PFL",
+   "country": "Uzbekistan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 13:00",
+   "kickoff_utc": "2026-12-12 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_0_5"
+   ]
+  },
+  {
+   "id": 902798638,
+   "home": "Metalul Buzau",
+   "away": "CSM Resita",
+   "league": "Liga 2",
+   "country": "Romania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 13:00",
+   "kickoff_utc": "2026-12-12 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902827159,
+   "home": "Sampdoria U19",
+   "away": "Venezia U19",
+   "league": "Primavera 2",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 13:00",
+   "kickoff_utc": "2026-12-12 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "ou35",
+    "over_under_2_5",
+    "pbx_iou_t1_h2_1_5"
+   ]
+  },
+  {
+   "id": 902827160,
+   "home": "Virtus Entella U19",
+   "away": "Udinese U19",
+   "league": "Primavera 2",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 13:00",
+   "kickoff_utc": "2026-12-12 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902829837,
+   "home": "Phetchaburi",
+   "away": "VRN Muangnont FC",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 13:00",
+   "kickoff_utc": "2026-12-12 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

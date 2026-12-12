@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 15:31",
- "count": 44,
+ "updated_utc": "2026-12-12 15:46",
+ "count": 28,
  "matches": [
   {
    "id": 902814554,
@@ -318,23 +318,6 @@
    "stored_ft": "0-1"
   },
   {
-   "id": 902827489,
-   "home": "Vitesse U19",
-   "away": "Heerenveen U19",
-   "league": "Eredivisie U19",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 14:00",
-   "kickoff_utc": "2026-12-12 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902829845,
    "home": "Young Lions II",
    "away": "FC Jurong U23",
@@ -464,31 +447,6 @@
    ]
   },
   {
-   "id": 902730950,
-   "home": "Chelsea (W)",
-   "away": "London City Lionesses (W)",
-   "league": "WSL",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:45",
-   "kickoff_utc": "2026-12-12 12:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_1_0",
-    "over_under_2_5",
-    "pb_cor_ou_10"
-   ],
-   "stored_ft": "5-1"
-  },
-  {
    "id": 902757827,
    "home": "Levante UD",
    "away": "CD Alaves",
@@ -497,16 +455,13 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 16:00",
    "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
@@ -519,12 +474,10 @@
     "btts",
     "competitor1_highest_scoring_half",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
     "competitor1_over_under_3_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "competitor2_total_2_5",
-    "correct_score",
     "dc",
     "double_chance",
     "double_chance_over_under_4_5",
@@ -559,27 +512,8 @@
     "pbx_fls_ou_t2_13_5",
     "pbx_rbts",
     "pbx_y_iou_t2_h2_2_5"
-   ]
-  },
-  {
-   "id": 902823215,
-   "home": "Hoffenheim (W)",
-   "away": "Hamburger SV (W)",
-   "league": "Bundesliga Women",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
    ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "double_chance",
-    "over_under_2_5"
-   ]
+   "stored_ft": "3-3"
   },
   {
    "id": 902763470,
@@ -590,13 +524,11 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 16:00",
    "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_over_under_0_5",
@@ -619,7 +551,8 @@
     "pb_cor_ou_t2_3_5",
     "pb_y_iou_t2_1_5",
     "pbx_ou_0_10_0_5"
-   ]
+   ],
+   "stored_ft": "1-2"
   },
   {
    "id": 902809067,
@@ -630,13 +563,11 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 16:00",
    "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
     "competitor2_total_0_5",
     "dc",
@@ -647,7 +578,8 @@
     "pb_cor_ou_3w_10",
     "pb_cor_ou_t1_3",
     "pbx_tgbts_2_5"
-   ]
+   ],
+   "stored_ft": "0-0"
   },
   {
    "id": 902793971,
@@ -658,12 +590,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 16:00",
    "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_double_chance",
@@ -677,178 +607,8 @@
     "pb_cor_ou_t1_5_5",
     "pb_cor_ou_t1_h2_1_5",
     "pbx_rbts"
-   ]
-  },
-  {
-   "id": 902759852,
-   "home": "Pau",
-   "away": "St Etienne",
-   "league": "Ligue 2",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
    ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1x2",
-    "btts",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance_over_under_4_5",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "ou15",
-    "over_under_1_5",
-    "pbx_rtgnlu_t2_h2_2_5",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902759855,
-   "home": "Red Star",
-   "away": "Grenoble",
-   "league": "Ligue 2",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor1_over_under_0_5",
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "competitor1_over_under_1_5",
-    "dc",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902827163,
-   "home": "Spezia U19",
-   "away": "Catanzaro U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902811212,
-   "home": "Nkana",
-   "away": "NAPSA Stars",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
-   "id": 902820594,
-   "home": "US Chaouia",
-   "away": "CR Beni Thour",
-   "league": "2nd Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902820623,
-   "home": "JSM Skikda",
-   "away": "JS Djidjel",
-   "league": "2nd Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902828909,
-   "home": "Paradou",
-   "away": "MSP Batna",
-   "league": "2nd Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902822964,
-   "home": "Al Arabi Irbid",
-   "away": "Al Ramtha",
-   "league": "Premier League",
-   "country": "Jordan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5"
-   ]
+   "stored_ft": "3-3"
   },
   {
    "id": 902821102,
@@ -868,100 +628,6 @@
    ]
   },
   {
-   "id": 902821097,
-   "home": "1. FC Bocholt",
-   "away": "Borussia Monchengladbach II",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902827985,
-   "home": "Sidama Bunna (W)",
-   "away": "Ethiopia Nigd Bank (W)",
-   "league": "Premier League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "over_under_1_5",
-    "pbx_hsh",
-    "pbx_ou_h2_1_5"
-   ]
-  },
-  {
-   "id": 902799283,
-   "home": "Fajr Sepasi",
-   "away": "Traktor Sazi",
-   "league": "Pro League",
-   "country": "Iran",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "double_chance"
-   ]
-  },
-  {
-   "id": 902793073,
-   "home": "Wehen Wiesbaden",
-   "away": "Stuttgart 2",
-   "league": "3. Liga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "handicap_hcp_2_0",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902829090,
-   "home": "Al Hilal Omdurman",
-   "away": "Al Merreikh",
-   "league": "National League",
-   "country": "Rwanda",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902833782,
    "home": "Mukura",
    "away": "Marines",
@@ -975,8 +641,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc"
+    "1x2"
    ]
   },
   {

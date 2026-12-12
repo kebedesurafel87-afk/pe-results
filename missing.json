@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 22:32",
- "count": 27,
+ "updated_utc": "2026-12-12 22:47",
+ "count": 25,
  "matches": [
   {
    "id": 902814554,
@@ -480,97 +480,6 @@
     "1x2",
     "handicap_hcp_3_0"
    ]
-  },
-  {
-   "id": 902757850,
-   "home": "Real Betis",
-   "away": "Racing Santander",
-   "league": "La Liga",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 23:00",
-   "kickoff_utc": "2026-12-12 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
-    "competitor1_over_under_4_5",
-    "competitor1_to_win_either_half",
-    "competitor2_total_2_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
-    "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "over_under_7_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_1x2_h2",
-    "pb_cor_ou_t2_3",
-    "pb_cor_ou_t2_3_5",
-    "pb_rcard",
-    "pb_y_1x2",
-    "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_2_5",
-    "pb_y_ou_3_5",
-    "pbx_1x2_30m",
-    "pbx_fls_ou_20_5",
-    "pbx_fls_ou_21_5",
-    "pbx_fls_ou_23_5",
-    "pbx_fls_ou_t1_8_5",
-    "pbx_fls_ou_t1_9_5",
-    "pbx_fls_ou_t2_11_5",
-    "pbx_gm_0_15",
-    "pbx_weh",
-    "pbx_weh_t1"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902757314,
-   "home": "Zwolle",
-   "away": "Excelsior Rotterdam",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 23:00",
-   "kickoff_utc": "2026-12-12 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_2_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "pb_cor_ou_t1_4_5"
-   ],
-   "stored_ft": "0-2"
   }
  ]
 }

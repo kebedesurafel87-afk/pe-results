@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 12:30",
- "count": 22,
+ "updated_utc": "2026-12-12 12:46",
+ "count": 17,
  "matches": [
   {
    "id": 902814565,
@@ -207,28 +207,6 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902814544,
-   "home": "Al Karma",
-   "away": "Al Talaba",
-   "league": "Stars League",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 19:30",
-   "kickoff_utc": "2026-12-11 16:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1x2",
-    "dc",
-    "double_chance",
-    "pbx_dc_h2"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
    "id": 902800952,
    "home": "AZ II",
    "away": "NAC Breda",
@@ -337,81 +315,6 @@
    "markets": [
     "1x2",
     "btts"
-   ]
-  },
-  {
-   "id": 902829876,
-   "home": "Termez Surkhon",
-   "away": "Olympic Mobius",
-   "league": "PFL",
-   "country": "Uzbekistan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 13:00",
-   "kickoff_utc": "2026-12-12 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_0_5"
-   ]
-  },
-  {
-   "id": 902798638,
-   "home": "Metalul Buzau",
-   "away": "CSM Resita",
-   "league": "Liga 2",
-   "country": "Romania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 13:00",
-   "kickoff_utc": "2026-12-12 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902827159,
-   "home": "Sampdoria U19",
-   "away": "Venezia U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 13:00",
-   "kickoff_utc": "2026-12-12 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou35",
-    "over_under_2_5",
-    "pbx_iou_t1_h2_1_5"
-   ]
-  },
-  {
-   "id": 902827160,
-   "home": "Virtus Entella U19",
-   "away": "Udinese U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 13:00",
-   "kickoff_utc": "2026-12-12 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "ou35",
-    "over_under_1_5",
-    "over_under_2_5"
    ]
   },
   {

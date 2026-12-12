@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 19:17",
- "count": 32,
+ "updated_utc": "2026-12-12 19:32",
+ "count": 49,
  "matches": [
   {
    "id": 902814554,
@@ -590,26 +590,532 @@
    ]
   },
   {
-   "id": 902793345,
-   "home": "Motor Lublin",
-   "away": "Widzew Lodz",
-   "league": "Ekstraklasa",
-   "country": "Poland",
+   "id": 902797971,
+   "home": "FC St Gallen",
+   "away": "Vaduz",
+   "league": "Super League",
+   "country": "Switzerland",
    "sport": "football",
-   "kickoff_eat": "2026-12-12 19:30",
-   "kickoff_utc": "2026-12-12 16:30",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
    "needs": [
-    "corners"
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_1",
+    "3_way_over_under_1_5",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_4_5",
+    "competitor1_to_win_either_half",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_11",
+    "pb_cor_ou_h1_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pbx_rbts",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902797972,
+   "home": "FC Zurich",
+   "away": "Grasshoppers Zürich",
+   "league": "Super League",
+   "country": "Switzerland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_handicap_hcp_1_0",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_2",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pbx_tgbts_2_5"
+   ]
+  },
+  {
+   "id": 902822984,
+   "home": "Palmeiras",
+   "away": "Mamelodi Sundowns",
+   "league": "Intercontinental Cup",
+   "country": "World",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "handicap_hcp_0_3",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_y_iou_t2_1_5"
+   ]
+  },
+  {
+   "id": 902793480,
+   "home": "Maccabi Tel Aviv",
+   "away": "Hapoel Jerusalem",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_1_5",
+    "3_way_over_under_2_5",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_4_5",
+    "dc",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_3",
+    "over_under_3_5",
+    "pb_cor_ou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902793476,
+   "home": "Winterthur",
+   "away": "SC Kriens",
+   "league": "Challenge League",
+   "country": "Switzerland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "2nd_half_over_under_1",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_rtgwu_t1_3_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902795911,
+   "home": "Hradec Kralove",
+   "away": "Zbrojovka Brno",
+   "league": "1st League",
+   "country": "Czech Republic",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "handicap_hcp_0_2",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902803653,
+   "home": "Apoel Nicosia",
+   "away": "AEK Larnaca",
+   "league": "1st Division",
+   "country": "Cyprus",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "ou15",
+    "over_under_1_5",
+    "pb_cor_ou_8_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902758046,
+   "home": "Lecce",
+   "away": "Sassuolo",
+   "league": "Serie A",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_competitor1_over_under_0_5",
+    "2nd_half_double_chance",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_3",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
+    "odd_even",
+    "ou15",
+    "ou25",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h1_3_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_iou_t2_2",
+    "pb_y_ou_3",
+    "pb_y_ou_3_5",
+    "pbx_ch_2_y_u_3_5",
+    "pbx_fls_ou_21_5",
+    "pbx_fls_ou_23_5",
+    "pbx_fls_ou_24_5",
+    "pbx_fls_ou_h1_10_5",
+    "pbx_fls_ou_h2_12_5",
+    "pbx_fls_ou_t1_13_5",
+    "pbx_fls_ou_t2_9_5",
+    "pbx_gm_0_15"
+   ]
+  },
+  {
+   "id": 902831596,
+   "home": "Toulouse (W)",
+   "away": "Paris Saint Germain (W)",
+   "league": "Feminine Division 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_over_under_1_5",
+    "handicap_hcp_2_0",
+    "mb_h1_8"
+   ]
+  },
+  {
+   "id": 902800962,
+   "home": "ZP Sport Podbrezova",
+   "away": "Zilina",
+   "league": "Super Liga",
+   "country": "Slovakia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "pb_cor_dc"
+   ]
+  },
+  {
+   "id": 902835237,
+   "home": "Saint Pryve Saint Hilaire",
+   "away": "Haguenau",
+   "league": "National 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902831595,
+   "home": "US Saint Malo (W)",
+   "away": "RC Lens (W)",
+   "league": "Feminine Division 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "dc"
+   ]
+  },
+  {
+   "id": 902835236,
+   "home": "Atletico Monzon",
+   "away": "Andorra (SPA)",
+   "league": "Tercera Div. RFEF Group 17",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902835238,
+   "home": "Hyeres",
+   "away": "Lyon-Duchere",
+   "league": "National 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902827499,
+   "home": "Jwaneng Galaxy",
+   "away": "Mochudi Central Chiefs",
+   "league": "Botswana Cup",
+   "country": "Botswana",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902828862,
+   "home": "Lexington (w)",
+   "away": "Sporting JAX (W)",
+   "league": "USL Super League Women",
+   "country": "USA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
    ],
    "markets": [
     "1x2",
     "both_teams_to_score",
     "dc",
-    "draw_no_bet",
-    "pb_cor_ou_3w_11"
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902820648,
+   "home": "Montpellier (W)",
+   "away": "Strasbourg (W)",
+   "league": "Feminine Division 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
    ],
-   "stored_ft": "1-3"
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
+   "id": 902835232,
+   "home": "SD Revilla",
+   "away": "Bezana",
+   "league": "Tercera Div. RFEF Group 3",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-12 20:00",
+   "kickoff_utc": "2026-12-12 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_2_5"
+   ]
   }
  ]
 }

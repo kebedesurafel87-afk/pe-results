@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 06:47",
- "count": 8,
+ "updated_utc": "2026-12-13 07:32",
+ "count": 9,
  "matches": [
   {
    "id": 902814554,
@@ -160,6 +160,25 @@
    "markets": [
     "1x2"
    ]
+  },
+  {
+   "id": 902796915,
+   "home": "Fagiano Okayama",
+   "away": "Kashiwa Reysol",
+   "league": "J1 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 08:00",
+   "kickoff_utc": "2026-12-13 05:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "dc",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "0-0"
   }
  ]
 }

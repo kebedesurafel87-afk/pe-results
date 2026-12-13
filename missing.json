@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 11:47",
- "count": 9,
+ "updated_utc": "2026-12-13 12:32",
+ "count": 17,
  "matches": [
   {
    "id": 902814554,
@@ -176,6 +176,151 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902837208,
+   "home": "Trabzonspor (W)",
+   "away": "Fenerbahce (W)",
+   "league": "SuperLeague Women",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902836697,
+   "home": "Bayern Munich U19",
+   "away": "TSG Hoffenheim U19",
+   "league": "DFB-Pokal U19",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts",
+    "dc",
+    "mb_ft_15",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902816153,
+   "home": "Adana 1954 FK",
+   "away": "Yeni Iskenderunspor",
+   "league": "TFF 2 League",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902811204,
+   "home": "Elazigspor",
+   "away": "Mus Spor FC",
+   "league": "TFF 2 League",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902837578,
+   "home": "Thanh Hoa",
+   "away": "Ho Chi Minh City",
+   "league": "V-League 1",
+   "country": "Vietnam",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902837207,
+   "home": "Bakirkoy Kadin (W)",
+   "away": "Kayseri Genclerbirligi (W)",
+   "league": "SuperLeague Women",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902834875,
+   "home": "Al Ahed U20",
+   "away": "Jwaya FC U20",
+   "league": "Lebanon U20 League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "mb_ft_19"
+   ]
+  },
+  {
+   "id": 902811205,
+   "home": "Isparta 32 Spor",
+   "away": "Ankaraspor",
+   "league": "TFF 2 League",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 13:00",
+   "kickoff_utc": "2026-12-13 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

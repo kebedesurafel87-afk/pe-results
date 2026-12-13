@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 05:31",
- "count": 23,
+ "updated_utc": "2026-12-13 05:46",
+ "count": 20,
  "matches": [
   {
    "id": 902814554,
@@ -187,29 +187,6 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902800952,
-   "home": "AZ II",
-   "away": "NAC Breda",
-   "league": "Eerste Divisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 22:00",
-   "kickoff_utc": "2026-12-11 19:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_3_0",
-    "pb_cor_1x2"
-   ]
-  },
-  {
    "id": 902829838,
    "home": "Thonburi United FC",
    "away": "Raj Pracha",
@@ -275,24 +252,6 @@
    ],
    "markets": [
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902817147,
-   "home": "Frosinone U20",
-   "away": "Salernitana 1919 U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:30",
-   "kickoff_utc": "2026-12-12 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
    ]
   },
   {
@@ -373,24 +332,6 @@
    "sport": "football",
    "kickoff_eat": "2026-12-12 21:00",
    "kickoff_utc": "2026-12-12 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902829803,
-   "home": "Royale Union Saint-Gilloise II",
-   "away": "R.O.C. de Charleroi-Marchienne",
-   "league": "First Amateur Division",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 21:30",
-   "kickoff_utc": "2026-12-12 18:30",
    "status": "no_result",
    "needs": [
     "ft"

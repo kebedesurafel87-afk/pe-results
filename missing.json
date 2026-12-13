@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 04:03",
- "count": 22,
+ "updated_utc": "2026-12-13 04:33",
+ "count": 23,
  "matches": [
   {
    "id": 902814554,
@@ -415,6 +415,23 @@
    ],
    "markets": [
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902834727,
+   "home": "Meiji University",
+   "away": "Tokoha University SC",
+   "league": "University Championship",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 05:00",
+   "kickoff_utc": "2026-12-13 02:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score"
    ]
   }
  ]

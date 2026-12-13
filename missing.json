@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 03:33",
- "count": 23,
+ "updated_utc": "2026-12-13 04:03",
+ "count": 22,
  "matches": [
   {
    "id": 902814554,
@@ -415,23 +415,6 @@
    ],
    "markets": [
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902827500,
-   "home": "Auckland City",
-   "away": "Wellington Olympic",
-   "league": "Premier League",
-   "country": "New Zealand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 04:00",
-   "kickoff_utc": "2026-12-13 01:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   }
  ]

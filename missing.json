@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 16:48",
- "count": 16,
+ "updated_utc": "2026-12-13 17:03",
+ "count": 15,
  "matches": [
   {
    "id": 902814554,
@@ -260,24 +260,6 @@
    ],
    "markets": [
     "dc"
-   ]
-  },
-  {
-   "id": 902826726,
-   "home": "ACSD Saluzzo",
-   "away": "Fezzanese",
-   "league": "Serie D",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 17:00",
-   "kickoff_utc": "2026-12-13 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_2_5"
    ]
   },
   {

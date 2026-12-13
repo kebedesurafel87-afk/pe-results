@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-12 23:17",
- "count": 25,
+ "updated_utc": "2026-12-13 00:18",
+ "count": 21,
  "matches": [
   {
    "id": 902814554,
@@ -261,50 +261,6 @@
    ]
   },
   {
-   "id": 902827196,
-   "home": "Mekelakeya",
-   "away": "Wolaita Dicha",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 15:30",
-   "kickoff_utc": "2026-12-12 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_1_0",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_tsg_t1"
-   ]
-  },
-  {
-   "id": 902821102,
-   "home": "SC Wiedenbrück 2000",
-   "away": "Westfalia Rhynern",
-   "league": "Regionalliga West",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 5778593523,
    "home": "Sidama Bunna (Women)",
    "away": "CBE SA (Women)",
@@ -354,25 +310,6 @@
    ],
    "markets": [
     "btts"
-   ]
-  },
-  {
-   "id": 902793952,
-   "home": "Stranraer",
-   "away": "Forfar Athletic",
-   "league": "League Two",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:00",
-   "kickoff_utc": "2026-12-12 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_1_5",
-    "1x2"
    ]
   },
   {
@@ -461,24 +398,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902817426,
-   "home": "Gualberto Villarroel",
-   "away": "Independiente Petroleros",
-   "league": "Primera Division",
-   "country": "Bolivia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 22:00",
-   "kickoff_utc": "2026-12-12 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "handicap_hcp_3_0"
    ]
   }
  ]

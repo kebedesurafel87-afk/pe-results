@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 04:33",
- "count": 23,
+ "updated_utc": "2026-12-13 05:03",
+ "count": 24,
  "matches": [
   {
    "id": 902814554,
@@ -432,6 +432,23 @@
    ],
    "markets": [
     "both_teams_to_score"
+   ]
+  },
+  {
+   "id": 902834680,
+   "home": "Albirex Niigata (W)",
+   "away": "Sanfrecce Hiroshima (W)",
+   "league": "Japan Cup Women",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 05:30",
+   "kickoff_utc": "2026-12-13 02:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

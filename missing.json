@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 23:04",
- "count": 19,
+ "updated_utc": "2026-12-13 23:19",
+ "count": 18,
  "matches": [
   {
    "id": 902814554,
@@ -276,7 +276,6 @@
     "pb_cor_ou_t2_3_5",
     "pb_y_iou_t2_1_5",
     "pb_y_ou_h1_0_5",
-    "pbx_1x2_10m",
     "pbx_dc_15m"
    ],
    "stored_ft": "0-1"
@@ -359,7 +358,6 @@
     "pb_y_iou_t2_1_5",
     "pb_y_iou_t2_2_5",
     "pb_y_ou_3",
-    "pbx_fls_ou_t2_10_5",
     "pbx_gm_0_15",
     "pbx_ou_0_15_0_5",
     "pbx_weh",
@@ -404,38 +402,6 @@
     "pbx_y_iou_t2_h2_1_5"
    ],
    "stored_ft": "5-0"
-  },
-  {
-   "id": 902801001,
-   "home": "FC Porto",
-   "away": "Estrela Amadora",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 23:30",
-   "kickoff_utc": "2026-12-13 20:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "2nd_half_handicap_hcp_0_2",
-    "both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "handicap_hcp_0_5",
-    "handicap_hcp_1_0",
-    "ou25",
-    "pb_cor_ou_h1_5",
-    "pbx_1x2_10m"
-   ],
-   "stored_ft": "3-2"
   }
  ]
 }

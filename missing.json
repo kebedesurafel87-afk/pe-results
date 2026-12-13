@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 10:32",
- "count": 11,
+ "updated_utc": "2026-12-13 10:47",
+ "count": 9,
  "matches": [
   {
    "id": 902814554,
@@ -162,32 +162,6 @@
    ]
   },
   {
-   "id": 902713904,
-   "home": "Western Sydney Wanderers FC",
-   "away": "Wellington Phoenix",
-   "league": "A-League",
-   "country": "Australia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 11:00",
-   "kickoff_utc": "2026-12-13 08:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_10_5"
-   ],
-   "stored_ft": "1-6"
-  },
-  {
    "id": 902837214,
    "home": "Royal Navy",
    "away": "BFB Pattaya City",
@@ -203,24 +177,6 @@
    "markets": [
     "1x2",
     "pbx_oe_t2"
-   ]
-  },
-  {
-   "id": 902833781,
-   "home": "Nejmet Al Sahra U20",
-   "away": "Racing Beirut U20",
-   "league": "Lebanon U20 League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 11:00",
-   "kickoff_utc": "2026-12-13 08:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "mb_ft_2"
    ]
   }
  ]

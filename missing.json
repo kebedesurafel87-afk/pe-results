@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 08:47",
- "count": 8,
+ "updated_utc": "2026-12-13 09:32",
+ "count": 11,
  "matches": [
   {
    "id": 902814554,
@@ -159,6 +159,57 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902834332,
+   "home": "Sheger Ketema (w)",
+   "away": "Yirga Chefe Bunna (w)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 10:00",
+   "kickoff_utc": "2026-12-13 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902834334,
+   "home": "Arba Minch (W)",
+   "away": "Fasil Kenema (w)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 10:00",
+   "kickoff_utc": "2026-12-13 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902836680,
+   "home": "New Taipei Hangyuan FC",
+   "away": "Kaohsiung",
+   "league": "Premier League",
+   "country": "Chinese Taipei",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 10:00",
+   "kickoff_utc": "2026-12-13 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

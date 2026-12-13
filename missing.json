@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 06:16",
- "count": 16,
+ "updated_utc": "2026-12-13 06:32",
+ "count": 13,
  "matches": [
   {
    "id": 902814554,
@@ -46,28 +46,6 @@
    ]
   },
   {
-   "id": 902816127,
-   "home": "Shashemene Kenema FC",
-   "away": "Nib FC",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-10 13:00",
-   "kickoff_utc": "2026-12-10 10:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score",
-    "3_way",
-    "dc",
-    "double_chance",
-    "over_under_1_5"
-   ],
-   "stored_ft": "3-1"
-  },
-  {
    "id": 902815738,
    "home": "Al Talaba U21",
    "away": "Al Nasiriyah U21",
@@ -106,25 +84,6 @@
     "3_way",
     "over_under_3_5"
    ]
-  },
-  {
-   "id": 902810794,
-   "home": "El Entag El Harby",
-   "away": "Team FC Cairo",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-10 15:30",
-   "kickoff_utc": "2026-12-10 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "dc",
-    "pb_cor_ou_7_5"
-   ],
-   "stored_ft": "1-0"
   },
   {
    "id": 902815699,
@@ -167,24 +126,6 @@
     "double_chance",
     "ou25"
    ]
-  },
-  {
-   "id": 902823143,
-   "home": "Telecom Egypt",
-   "away": "FC Masar",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-11 15:30",
-   "kickoff_utc": "2026-12-11 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "1-1"
   },
   {
    "id": 902829838,

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 19:34",
- "count": 20,
+ "updated_utc": "2026-12-13 19:49",
+ "count": 16,
  "matches": [
   {
    "id": 902814554,
@@ -209,9 +209,7 @@
    ],
    "markets": [
     "1x2",
-    "handicap_hcp_0_2",
-    "over_under_1_5",
-    "over_under_3_5"
+    "handicap_hcp_0_2"
    ]
   },
   {
@@ -281,7 +279,6 @@
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
-    "competitor1_to_win_either_half",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
@@ -302,8 +299,7 @@
     "pb_y_ou_2_5",
     "pb_y_ou_h1_0_5",
     "pbx_1x2_10m",
-    "pbx_dc_15m",
-    "pbx_rtgnlu_t1_3_5"
+    "pbx_dc_15m"
    ],
    "stored_ft": "0-1"
   },
@@ -339,167 +335,6 @@
    ],
    "markets": [
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902757830,
-   "home": "AEK Athens",
-   "away": "Volos NPS",
-   "league": "Superleague",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 20:00",
-   "kickoff_utc": "2026-12-13 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "2nd_half_3_way",
-    "2nd_half_over_under_0_5",
-    "3_way_over_under_1_5",
-    "3_way_over_under_4_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_4_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_4",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_t1_h1_4_5",
-    "pbx_1x2_10m"
-   ],
-   "stored_ft": "4-0"
-  },
-  {
-   "id": 902758047,
-   "home": "Parma",
-   "away": "Fiorentina",
-   "league": "Serie A",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 20:00",
-   "kickoff_utc": "2026-12-13 17:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_handicap_hcp_2_0",
-    "1st_half_odd_even",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_competitor2_over_under_0_5",
-    "2nd_half_handicap_hcp_2_0",
-    "2nd_half_over_under_0_5",
-    "3_way_both_teams_to_score",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "competitor2_total_3_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "draw_no_bet",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "handicap_hcp_4_0",
-    "highest_scoring_half",
-    "mb_h2_11412",
-    "mb_shots_on_target_ft_15",
-    "ou15",
-    "ou25",
-    "ou35",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t1_h1_2_5",
-    "pb_cor_ou_t1_h2_1_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_ou_3_5",
-    "pbx_1x2_15m",
-    "pbx_fls_ou_22_5",
-    "pbx_fls_ou_24_5",
-    "pbx_fls_ou_t1_10_5",
-    "pbx_fls_ou_t1_9_5",
-    "pbx_fls_ou_t2_13_5",
-    "pbx_gm_0_15",
-    "pbx_ou_0_15_0_5",
-    "pbx_rbts",
-    "pbx_weh",
-    "pbx_y_iou_t2_h1_0_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902828073,
-   "home": "Cartagines",
-   "away": "Sporting San Jose",
-   "league": "Primera Division",
-   "country": "Costa Rica",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 20:00",
-   "kickoff_utc": "2026-12-13 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902842758,
-   "home": "Atletico Mancha Real",
-   "away": "Motril",
-   "league": "Tercera Div. RFEF Group 9",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 20:00",
-   "kickoff_utc": "2026-12-13 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "double_chance",
-    "over_under_1_5"
    ]
   }
  ]

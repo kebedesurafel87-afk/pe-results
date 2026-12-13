@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 17:03",
- "count": 15,
+ "updated_utc": "2026-12-13 17:18",
+ "count": 13,
  "matches": [
   {
    "id": 902814554,
@@ -143,14 +143,14 @@
    ]
   },
   {
-   "id": 902837214,
-   "home": "Royal Navy",
-   "away": "BFB Pattaya City",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
+   "id": 902837871,
+   "home": "PVF-CAND",
+   "away": "SQC Binh Dinh",
+   "league": "V-League 2",
+   "country": "Vietnam",
    "sport": "football",
-   "kickoff_eat": "2026-12-13 11:00",
-   "kickoff_utc": "2026-12-13 08:00",
+   "kickoff_eat": "2026-12-13 14:00",
+   "kickoff_utc": "2026-12-13 11:00",
    "status": "no_result",
    "needs": [
     "ft"
@@ -160,26 +160,9 @@
    ]
   },
   {
-   "id": 902834692,
-   "home": "Bangor Celtic",
-   "away": "Kilbarrack United",
-   "league": "Leinster Senior League",
-   "country": "Ireland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 14:00",
-   "kickoff_utc": "2026-12-13 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902837871,
-   "home": "PVF-CAND",
-   "away": "SQC Binh Dinh",
+   "id": 902837870,
+   "home": "B.Binh Duong",
+   "away": "Hung Yen",
    "league": "V-League 2",
    "country": "Vietnam",
    "sport": "football",
@@ -199,23 +182,6 @@
    "away": "Kamphaeng Phet FC",
    "league": "League Cup 3rd",
    "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 14:00",
-   "kickoff_utc": "2026-12-13 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902837870,
-   "home": "B.Binh Duong",
-   "away": "Hung Yen",
-   "league": "V-League 2",
-   "country": "Vietnam",
    "sport": "football",
    "kickoff_eat": "2026-12-13 14:00",
    "kickoff_utc": "2026-12-13 11:00",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 22:34",
- "count": 21,
+ "updated_utc": "2026-12-13 22:49",
+ "count": 20,
  "matches": [
   {
    "id": 902814554,
@@ -281,7 +281,6 @@
     "over_under_2_5",
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t2_3_5",
-    "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
     "pb_y_ou_h1_0_5",
     "pbx_1x2_10m",
@@ -413,9 +412,6 @@
    "kickoff_utc": "2026-12-13 20:00",
    "status": "result_saved_parts_missing",
    "needs": [
-    "cards",
-    "corners",
-    "corners_h1",
     "ht"
    ],
    "markets": [
@@ -440,49 +436,17 @@
     "handicap_hcp_0_4",
     "handicap_hcp_0_5",
     "highest_scoring_half",
-    "mb_offsides_ft_15",
     "ou25",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_5_5",
-    "pb_cor_ou_t1_7_5",
     "pb_cor_ou_t1_8_5",
     "pb_cor_ou_t1_h1_4_5",
-    "pb_cor_ou_t2_2",
-    "pb_cor_ou_t2_2_5",
-    "pb_y_iou_t2_2",
     "pbx_1x2_10m",
     "pbx_gm_0_15",
     "pbx_y_iou_t2_h2_1_5"
    ],
    "stored_ft": "5-0"
-  },
-  {
-   "id": 902800985,
-   "home": "Real Valladolid",
-   "away": "CD Tenerife",
-   "league": "Segunda Division",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 23:00",
-   "kickoff_utc": "2026-12-13 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "3_way_over_under_1_5",
-    "both_teams_to_score",
-    "dc",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_t1_5",
-    "pb_y_iou_t2_1_5"
-   ],
-   "stored_ft": "2-1"
   },
   {
    "id": 902817267,

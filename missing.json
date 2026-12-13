@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 18:03",
- "count": 25,
+ "updated_utc": "2026-12-13 18:18",
+ "count": 19,
  "matches": [
   {
    "id": 902814554,
@@ -143,23 +143,6 @@
    ]
   },
   {
-   "id": 902837871,
-   "home": "PVF-CAND",
-   "away": "SQC Binh Dinh",
-   "league": "V-League 2",
-   "country": "Vietnam",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 14:00",
-   "kickoff_utc": "2026-12-13 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902837870,
    "home": "B.Binh Duong",
    "away": "Hung Yen",
@@ -212,23 +195,6 @@
    ]
   },
   {
-   "id": 902837528,
-   "home": "Standard Liege II",
-   "away": "RSC Habay",
-   "league": "First Amateur Division",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 17:00",
-   "kickoff_utc": "2026-12-13 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902798675,
    "home": "FK Jablonec",
    "away": "Bohemians Praha",
@@ -267,110 +233,6 @@
    ]
   },
   {
-   "id": 902757825,
-   "home": "Deportivo La Coruna",
-   "away": "Athletic Bilbao",
-   "league": "La Liga",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 18:15",
-   "kickoff_utc": "2026-12-13 15:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "cards_h1",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_both_teams_to_score",
-    "2nd_half_handicap_hcp_0_1",
-    "2nd_half_over_under_0_5",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "dc",
-    "double_chance",
-    "draw_no_bet",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "mb_shots_on_target_ft_62",
-    "ou15",
-    "ou25",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_10",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t1_h2_3_5",
-    "pb_cor_ou_t2_5",
-    "pb_cor_ou_t2_h1_1_5",
-    "pb_cor_ou_t2_h1_3_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_ou_3_5",
-    "pb_y_ou_h1_1_5",
-    "pbx_fls_ou_23_5",
-    "pbx_gm_0_15",
-    "pbx_weh",
-    "pbx_weh_t2",
-    "pbx_y_iou_t1_h2_1_5"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902799259,
-   "home": "Granada CF",
-   "away": "Girona CF",
-   "league": "Segunda Division",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 18:15",
-   "kickoff_utc": "2026-12-13 15:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_1",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_9_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_ou_5_5"
-   ],
-   "stored_ft": "0-0"
-  },
-  {
    "id": 902799281,
    "home": "Lugano",
    "away": "FC Thun",
@@ -379,11 +241,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-13 18:30",
    "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
     "1st_half_3_way",
@@ -401,7 +261,6 @@
     "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
     "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
@@ -417,7 +276,8 @@
     "pbx_tgbts_2_5",
     "pbx_weh",
     "pbx_weh_t1"
-   ]
+   ],
+   "stored_ft": "2-1"
   },
   {
    "id": 902799280,
@@ -428,15 +288,12 @@
    "sport": "football",
    "kickoff_eat": "2026-12-13 18:30",
    "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_2",
     "1st_half_handicap_hcp_1_0",
@@ -464,10 +321,10 @@
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t2_3_5",
     "pbx_1x2_10m",
-    "pbx_rbts",
     "pbx_tgbts_2_5",
     "pbx_weh"
-   ]
+   ],
+   "stored_ft": "3-2"
   },
   {
    "id": 902799270,
@@ -478,13 +335,11 @@
    "sport": "football",
    "kickoff_eat": "2026-12-13 18:30",
    "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_double_chance",
@@ -493,65 +348,19 @@
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_2_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
     "handicap_hcp_2_0",
     "ou15",
     "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
     "pb_cor_ou_8_5",
     "pb_cor_ou_t2_4",
     "pb_cor_ou_t2_h1_1_5",
     "pb_y_iou_t1_1_5",
     "pbx_tgbts_2_5"
-   ]
-  },
-  {
-   "id": 902814474,
-   "home": "Arnedo",
-   "away": "Girona II",
-   "league": "Segunda Division RFEF. Group 2",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 18:30",
-   "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
    ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "ou35"
-   ]
-  },
-  {
-   "id": 902800967,
-   "home": "Yverdon-Sport",
-   "away": "Rapperswil Jona",
-   "league": "Challenge League",
-   "country": "Switzerland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 18:30",
-   "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "competitor1_over_under_3_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "over_under_2_5",
-    "over_under_4_5"
-   ]
+   "stored_ft": "2-2"
   },
   {
    "id": 902799271,
@@ -562,23 +371,18 @@
    "sport": "football",
    "kickoff_eat": "2026-12-13 18:30",
    "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_1_5",
     "1x2",
     "2nd_half_over_under_0_5",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_2_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
@@ -586,29 +390,10 @@
     "ou15",
     "ou25",
     "over_under_1_5",
-    "over_under_2_5",
     "pb_cor_ou_9_5",
     "pb_cor_ou_h1_4_5"
-   ]
-  },
-  {
-   "id": 902830548,
-   "home": "Alhama CF (W)",
-   "away": "Extremadura (W)",
-   "league": "Primera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 18:30",
-   "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
    ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc"
-   ]
+   "stored_ft": "0-1"
   },
   {
    "id": 902837379,
@@ -636,13 +421,85 @@
    "sport": "football",
    "kickoff_eat": "2026-12-13 18:30",
    "kickoff_utc": "2026-12-13 15:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft"
+    "corners"
    ],
    "markets": [
     "pb_cor_ou_7_5"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902757313,
+   "home": "AZ Alkmaar",
+   "away": "NEC",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 18:45",
+   "kickoff_utc": "2026-12-13 15:45",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "cards_h1",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_handicap_hcp_0_2",
+    "2nd_half_handicap_hcp_1_0",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor1_to_win_either_half",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "odd_even",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_10",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pb_y_ou_h1_0_5",
+    "pbx_1x2_10m",
+    "pbx_dc_15m",
+    "pbx_rtgnlu_t1_3_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh_t1"
    ]
   }
  ]

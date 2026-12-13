@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 20:19",
- "count": 16,
+ "updated_utc": "2026-12-13 20:34",
+ "count": 19,
  "matches": [
   {
    "id": 902814554,
@@ -334,6 +334,88 @@
     "ft"
    ],
    "markets": [
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902821109,
+   "home": "WAC Casablanca",
+   "away": "MAS Fez",
+   "league": "GNF 1",
+   "country": "Morocco",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 21:00",
+   "kickoff_utc": "2026-12-13 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "handicap_hcp_0_2"
+   ]
+  },
+  {
+   "id": 902801000,
+   "home": "Vitoria Guimaraes",
+   "away": "FC Alverca",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 21:00",
+   "kickoff_utc": "2026-12-13 18:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_h2_5_5",
+    "pb_cor_ou_t1_5",
+    "pb_cor_ou_t1_h2_3_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902837251,
+   "home": "AD Marata",
+   "away": "Propria",
+   "league": "Sergipano A3",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 21:00",
+   "kickoff_utc": "2026-12-13 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
     "over_under_2_5"
    ]
   }

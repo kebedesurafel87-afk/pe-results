@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 15:48",
- "count": 15,
+ "updated_utc": "2026-12-13 16:03",
+ "count": 19,
  "matches": [
   {
    "id": 902814554,
@@ -160,11 +160,11 @@
    ]
   },
   {
-   "id": 902837213,
-   "home": "Phichit United",
-   "away": "Kamphaeng Phet FC",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
+   "id": 902834692,
+   "home": "Bangor Celtic",
+   "away": "Kilbarrack United",
+   "league": "Leinster Senior League",
+   "country": "Ireland",
    "sport": "football",
    "kickoff_eat": "2026-12-13 14:00",
    "kickoff_utc": "2026-12-13 11:00",
@@ -173,7 +173,7 @@
     "ft"
    ],
    "markets": [
-    "1x2"
+    "both_teams_to_score"
    ]
   },
   {
@@ -194,11 +194,11 @@
    ]
   },
   {
-   "id": 902834692,
-   "home": "Bangor Celtic",
-   "away": "Kilbarrack United",
-   "league": "Leinster Senior League",
-   "country": "Ireland",
+   "id": 902837213,
+   "home": "Phichit United",
+   "away": "Kamphaeng Phet FC",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
    "sport": "football",
    "kickoff_eat": "2026-12-13 14:00",
    "kickoff_utc": "2026-12-13 11:00",
@@ -207,8 +207,7 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "btts"
+    "1x2"
    ]
   },
   {
@@ -226,25 +225,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902834200,
-   "home": "FC Spaeri",
-   "away": "Samtredia",
-   "league": "Erovnuli Liga",
-   "country": "Georgia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 16:00",
-   "kickoff_utc": "2026-12-13 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "over_under_4_5"
    ]
   },
   {
@@ -282,6 +262,225 @@
    "markets": [
     "1x2",
     "btts"
+   ]
+  },
+  {
+   "id": 902758056,
+   "home": "Grazer AK",
+   "away": "Sturm Graz",
+   "league": "Bundesliga",
+   "country": "Austria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 16:30",
+   "kickoff_utc": "2026-12-13 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_3_way",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_to_win_either_half",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_1",
+    "handicap_hcp_1_0",
+    "handicap_hcp_3_0",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_10",
+    "pbx_weh_t2"
+   ],
+   "stored_ft": "1-3"
+  },
+  {
+   "id": 902758058,
+   "home": "Red Bull Salzburg",
+   "away": "Wolfsberger AC",
+   "league": "Bundesliga",
+   "country": "Austria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 16:30",
+   "kickoff_utc": "2026-12-13 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_over_under_1",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_2_5",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor1_over_under_5_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "ou35",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_t2_2_5"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902757312,
+   "home": "Groningen",
+   "away": "Feyenoord",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 16:30",
+   "kickoff_utc": "2026-12-13 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor2_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_double_chance_both_teams_to_score",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_handicap_hcp_2_0",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_competitor1_over_under_0_5",
+    "2nd_half_double_chance",
+    "2nd_half_handicap_hcp_0_1",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor2_to_win_either_half",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "competitor2_total_4_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "double_chance_over_under_4_5",
+    "draw_no_bet",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h2",
+    "pb_cor_dc",
+    "pb_cor_ou_3w_10",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_2_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t1_h1_0_5",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_ou_2_5",
+    "pbx_1x2_10m",
+    "pbx_rtgnlo_t2_1_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh",
+    "pbx_weh_t2",
+    "pbx_wtn"
+   ],
+   "stored_ft": "6-5"
+  },
+  {
+   "id": 902757315,
+   "home": "Willem II",
+   "away": "ADO Den Haag",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 16:30",
+   "kickoff_utc": "2026-12-13 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "mb_h1_19",
+    "odd_even",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_3w_9",
+    "pb_cor_ou_t1_h1_0_5",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_y_dc",
+    "pb_y_ou_2_5",
+    "pbx_1x2_10m",
+    "pbx_dc_30m",
+    "pbx_dc_h2",
+    "pbx_rtgnlo_t2_h1_1_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902823282,
+   "home": "USD Casatese",
+   "away": "AC Crema 1908",
+   "league": "Serie D",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 16:30",
+   "kickoff_utc": "2026-12-13 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_1_5"
    ]
   }
  ]

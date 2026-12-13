@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 06:01",
- "count": 18,
+ "updated_utc": "2026-12-13 06:16",
+ "count": 16,
  "matches": [
   {
    "id": 902814554,
@@ -221,23 +221,6 @@
    ]
   },
   {
-   "id": 902828031,
-   "home": "Asia Lion",
-   "away": "Manaw",
-   "league": "League 2",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 12:00",
-   "kickoff_utc": "2026-12-12 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 5778593523,
    "home": "Sidama Bunna (Women)",
    "away": "CBE SA (Women)",
@@ -321,24 +304,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902829877,
-   "home": "Young Boys Diekirch (W)",
-   "away": "FC Mamer 32 (W)",
-   "league": "Ligue 1 Women",
-   "country": "Luxembourg",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 21:00",
-   "kickoff_utc": "2026-12-12 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
    ]
   }
  ]

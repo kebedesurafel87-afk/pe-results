@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 20:34",
- "count": 19,
+ "updated_utc": "2026-12-13 20:49",
+ "count": 20,
  "matches": [
   {
    "id": 902814554,
@@ -357,49 +357,6 @@
    ]
   },
   {
-   "id": 902801000,
-   "home": "Vitoria Guimaraes",
-   "away": "FC Alverca",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 21:00",
-   "kickoff_utc": "2026-12-13 18:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "draw_no_bet",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "ou35",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_h2_5_5",
-    "pb_cor_ou_t1_5",
-    "pb_cor_ou_t1_h2_3_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
-   ]
-  },
-  {
    "id": 902837251,
    "home": "AD Marata",
    "away": "Propria",
@@ -417,6 +374,71 @@
     "both_teams_to_score",
     "dc",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902763480,
+   "home": "KAA Gent",
+   "away": "Sint-Truidense",
+   "league": "First Division A",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 21:15",
+   "kickoff_utc": "2026-12-13 18:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_3",
+    "1x2",
+    "2nd_half_double_chance",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_to_win_either_half",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "ou15",
+    "ou25",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_dc"
+   ],
+   "stored_ft": "2-2"
+  },
+  {
+   "id": 902801029,
+   "home": "KSC Lokeren-Temse",
+   "away": "Club Brugge II",
+   "league": "First Division B",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 21:15",
+   "kickoff_utc": "2026-12-13 18:15",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "handicap_hcp_0_3",
+    "over_under_3_5",
+    "pb_cor_ou_10_5",
+    "pbx_iou_t2_h1_1_5"
    ]
   }
  ]

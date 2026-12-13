@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 06:32",
- "count": 13,
+ "updated_utc": "2026-12-13 06:47",
+ "count": 8,
  "matches": [
   {
    "id": 902814554,
@@ -128,57 +128,6 @@
    ]
   },
   {
-   "id": 902829838,
-   "home": "Thonburi United FC",
-   "away": "Raj Pracha",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 11:00",
-   "kickoff_utc": "2026-12-12 08:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 5778596863,
-   "home": "Kirkos Addis Ababa (Women)",
-   "away": "Addis Ababa Ketema (Women)",
-   "league": "Higher League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 11:00",
-   "kickoff_utc": "2026-12-12 08:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 5778593523,
-   "home": "Sidama Bunna (Women)",
-   "away": "CBE SA (Women)",
-   "league": "Premier League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 16:00",
-   "kickoff_utc": "2026-12-12 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902830945,
    "home": "Al Saqer",
    "away": "Al Zulfi",
@@ -193,41 +142,6 @@
    ],
    "markets": [
     "btts"
-   ]
-  },
-  {
-   "id": 902827198,
-   "home": "Yeka",
-   "away": "Debre Birhan Ketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:00",
-   "kickoff_utc": "2026-12-12 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way"
-   ]
-  },
-  {
-   "id": 5778564298,
-   "home": "Yeka",
-   "away": "Semien Shewa Debre Birhan",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-12 18:00",
-   "kickoff_utc": "2026-12-12 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 22:19",
- "count": 19,
+ "updated_utc": "2026-12-13 22:34",
+ "count": 21,
  "matches": [
   {
    "id": 902814554,
@@ -258,8 +258,7 @@
    "needs": [
     "cards",
     "cards_h1",
-    "corners",
-    "corners_h1"
+    "corners"
    ],
    "markets": [
     "1st_half_handicap_hcp_0_1",
@@ -272,7 +271,6 @@
     "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
-    "competitor1_over_under_3_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
@@ -282,11 +280,9 @@
     "ou25",
     "over_under_2_5",
     "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t1_h1_1_5",
     "pb_cor_ou_t2_3_5",
     "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
-    "pb_y_ou_2_5",
     "pb_y_ou_h1_0_5",
     "pbx_1x2_10m",
     "pbx_dc_15m"
@@ -343,7 +339,6 @@
    "markets": [
     "1x2",
     "dc",
-    "handicap_hcp_0_3",
     "pb_cor_ou_10_5"
    ],
    "stored_ft": "1-0"
@@ -359,9 +354,6 @@
    "kickoff_utc": "2026-12-13 19:45",
    "status": "result_saved_parts_missing",
    "needs": [
-    "cards",
-    "corners",
-    "corners_h1",
     "ht"
    ],
    "markets": [
@@ -389,25 +381,19 @@
     "handicap_hcp_2_0",
     "handicap_hcp_3_0",
     "highest_scoring_half",
-    "mb_fouls_ft_17",
     "ou15",
     "over_under_0_5",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_ou_9",
-    "pb_cor_ou_t1_5_5",
     "pb_cor_ou_t1_h1_3_5",
     "pb_cor_ou_t2_3",
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_h2_1_5",
-    "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
     "pb_y_iou_t2_2_5",
     "pb_y_ou_3",
     "pb_y_ou_3_5",
-    "pbx_fls_ou_21_5",
     "pbx_fls_ou_t2_10_5",
     "pbx_gm_0_15",
     "pbx_ou_0_15_0_5",
@@ -417,14 +403,69 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902758372,
-   "home": "Lyon",
-   "away": "Olympique Marseille",
-   "league": "Ligue 1",
-   "country": "France",
+   "id": 902757848,
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "league": "La Liga",
+   "country": "Spain",
    "sport": "football",
-   "kickoff_eat": "2026-12-13 22:45",
-   "kickoff_utc": "2026-12-13 19:45",
+   "kickoff_eat": "2026-12-13 23:00",
+   "kickoff_utc": "2026-12-13 20:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_1",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_handicap_hcp_0_3",
+    "2nd_half_over_under_1_5",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_5_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_4",
+    "handicap_hcp_0_5",
+    "highest_scoring_half",
+    "mb_offsides_ft_15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_5_5",
+    "pb_cor_ou_t1_7_5",
+    "pb_cor_ou_t1_8_5",
+    "pb_cor_ou_t1_h1_4_5",
+    "pb_cor_ou_t2_2",
+    "pb_cor_ou_t2_2_5",
+    "pb_y_iou_t2_2",
+    "pbx_1x2_10m",
+    "pbx_gm_0_15",
+    "pbx_y_iou_t2_h2_1_5"
+   ],
+   "stored_ft": "5-0"
+  },
+  {
+   "id": 902800985,
+   "home": "Real Valladolid",
+   "away": "CD Tenerife",
+   "league": "Segunda Division",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 23:00",
+   "kickoff_utc": "2026-12-13 20:00",
    "status": "result_saved_parts_missing",
    "needs": [
     "cards",
@@ -432,49 +473,37 @@
     "corners_h1"
    ],
    "markets": [
-    "1st_half_3_way",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
+    "1st_half_handicap_hcp_0_2",
     "1x2",
-    "2nd_half_handicap_hcp_0_1",
-    "2nd_half_handicap_hcp_0_2",
-    "2nd_half_over_under_0_5",
+    "3_way_over_under_1_5",
     "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
     "dc",
-    "double_chance",
-    "double_chance_over_under_4_5",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "ou15",
-    "ou25",
-    "ou35",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_ou_9",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t1_h1_3_5",
-    "pb_cor_ou_t2_4",
-    "pb_cor_ou_t2_h1_0_5",
-    "pb_cor_ou_t2_h2_1_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_ou_3_5",
-    "pbx_fls_ou_t1_11_5",
-    "pbx_y_iou_t2_h1_0_5"
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_t1_5",
+    "pb_y_iou_t2_1_5"
    ],
-   "stored_ft": "1-2"
+   "stored_ft": "2-1"
+  },
+  {
+   "id": 902817267,
+   "home": "Real Potosi",
+   "away": "Always Ready",
+   "league": "Primera Division",
+   "country": "Bolivia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-13 23:00",
+   "kickoff_utc": "2026-12-13 20:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_competitor2_over_under_1_5",
+    "1x2",
+    "dc",
+    "over_under_1_5"
+   ],
+   "stored_ft": "1-3"
   }
  ]
 }

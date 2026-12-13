@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 05:46",
- "count": 20,
+ "updated_utc": "2026-12-13 06:01",
+ "count": 18,
  "matches": [
   {
    "id": 902814554,
@@ -338,40 +338,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902802266,
-   "home": "River Plate",
-   "away": "Rosario Central",
-   "league": "Primera Division",
-   "country": "Argentina",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 01:00",
-   "kickoff_utc": "2026-12-12 22:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902834727,
-   "home": "Meiji University",
-   "away": "Tokoha University SC",
-   "league": "University Championship",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 05:00",
-   "kickoff_utc": "2026-12-13 02:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
     "both_teams_to_score"
    ]
   }

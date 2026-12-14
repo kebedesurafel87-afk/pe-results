@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 14:36",
- "count": 5,
+ "updated_utc": "2026-12-14 14:51",
+ "count": 7,
  "matches": [
   {
    "id": 902816122,
@@ -98,10 +98,60 @@
    ],
    "markets": [
     "1x2",
-    "btts",
     "over_under_2_5",
     "over_under_3_5"
    ]
+  },
+  {
+   "id": 902842816,
+   "home": "Al Ansar",
+   "away": "Al Mabarra",
+   "league": "Lebanon Premier League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-14 15:15",
+   "kickoff_utc": "2026-12-14 12:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "dc",
+    "double_chance",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "pb_cor_ou_8_5",
+    "pbx_rtg_1_5"
+   ],
+   "stored_ft": "4-0"
+  },
+  {
+   "id": 902842815,
+   "home": "Tripoli",
+   "away": "Al Nejmeh",
+   "league": "Lebanon Premier League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-14 15:15",
+   "kickoff_utc": "2026-12-14 12:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "mb_h1_17",
+    "over_under_2_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

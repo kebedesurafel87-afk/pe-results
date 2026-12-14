@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-13 23:19",
- "count": 18,
+ "updated_utc": "2026-12-14 00:04",
+ "count": 15,
  "matches": [
   {
    "id": 902814554,
@@ -140,57 +140,6 @@
    ],
    "markets": [
     "1x2"
-   ]
-  },
-  {
-   "id": 902837870,
-   "home": "B.Binh Duong",
-   "away": "Hung Yen",
-   "league": "V-League 2",
-   "country": "Vietnam",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 14:00",
-   "kickoff_utc": "2026-12-13 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902837213,
-   "home": "Phichit United",
-   "away": "Kamphaeng Phet FC",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 14:00",
-   "kickoff_utc": "2026-12-13 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902817398,
-   "home": "VSG Altglienicke",
-   "away": "SV Babelsberg 03",
-   "league": "Regionalliga Nordost",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 16:00",
-   "kickoff_utc": "2026-12-13 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts"
    ]
   },
   {

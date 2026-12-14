@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 05:05",
- "count": 15,
+ "updated_utc": "2026-12-14 05:50",
+ "count": 11,
  "matches": [
   {
    "id": 902814554,
@@ -143,24 +143,6 @@
    ]
   },
   {
-   "id": 902798675,
-   "home": "FK Jablonec",
-   "away": "Bohemians Praha",
-   "league": "1st League",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 17:00",
-   "kickoff_utc": "2026-12-13 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "handicap_hcp_0_2"
-   ]
-  },
-  {
    "id": 902837189,
    "home": "CD Malaga Juniors FC",
    "away": "Atletico Malagueno",
@@ -195,41 +177,6 @@
    ]
   },
   {
-   "id": 902757313,
-   "home": "AZ Alkmaar",
-   "away": "NEC",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 18:45",
-   "kickoff_utc": "2026-12-13 15:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "cards_h1",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "2nd_half_handicap_hcp_0_2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "pb_cor_ou_t1_4_5",
-    "pb_cor_ou_t2_3_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_ou_h1_0_5",
-    "pbx_dc_15m"
-   ],
-   "stored_ft": "0-1"
-  },
-  {
    "id": 902837538,
    "home": "Canon de Yaounde",
    "away": "Abong Mbang",
@@ -262,95 +209,6 @@
    "markets": [
     "over_under_2_5"
    ]
-  },
-  {
-   "id": 902758044,
-   "home": "Napoli",
-   "away": "AC Milan",
-   "league": "Serie A",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 22:45",
-   "kickoff_utc": "2026-12-13 19:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_competitor2_over_under_0_5",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "2nd_half_handicap_hcp_0_2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "halftime_fulltime_over_under_4_5",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_3_0",
-    "highest_scoring_half",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_t1_h1_3_5",
-    "pb_cor_ou_t2_3",
-    "pb_cor_ou_t2_3_5",
-    "pb_cor_ou_t2_h2_1_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_iou_t2_2_5",
-    "pb_y_ou_3",
-    "pbx_gm_0_15",
-    "pbx_ou_0_15_0_5",
-    "pbx_weh",
-    "pbx_y_iou_t1_h2_0_5"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902757848,
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "league": "La Liga",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-13 23:00",
-   "kickoff_utc": "2026-12-13 20:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_1",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_handicap_hcp_0_3",
-    "2nd_half_over_under_1_5",
-    "3_way",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_5_5",
-    "dc",
-    "handicap_hcp_0_1",
-    "highest_scoring_half",
-    "over_under_2_5",
-    "over_under_5_5",
-    "pb_cor_ou_t1_h1_4_5",
-    "pbx_1x2_10m",
-    "pbx_gm_0_15",
-    "pbx_y_iou_t2_h2_1_5"
-   ],
-   "stored_ft": "5-0"
   }
  ]
 }

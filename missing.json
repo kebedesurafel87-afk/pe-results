@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 00:04",
- "count": 15,
+ "updated_utc": "2026-12-14 04:50",
+ "count": 16,
  "matches": [
   {
    "id": 902814554,
@@ -351,6 +351,23 @@
     "pbx_y_iou_t2_h2_1_5"
    ],
    "stored_ft": "5-0"
+  },
+  {
+   "id": 902829086,
+   "home": "Guadalajara",
+   "away": "Cruz Azul",
+   "league": "Liga MX",
+   "country": "Mexico",
+   "sport": "football",
+   "kickoff_eat": "2026-12-14 05:07",
+   "kickoff_utc": "2026-12-14 02:07",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 20:51",
- "count": 5,
+ "updated_utc": "2026-12-14 21:06",
+ "count": 6,
  "matches": [
   {
    "id": 902841221,
@@ -93,6 +93,57 @@
    "markets": [
     "1x2"
    ]
+  },
+  {
+   "id": 902809066,
+   "home": "Beitar Jerusalem",
+   "away": "Hapoel Tel Aviv",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-14 21:30",
+   "kickoff_utc": "2026-12-14 18:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "cards_h1",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_handicap_hcp_2_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_handicap_hcp_0_1",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t1_h2_1_5",
+    "pb_y_ou_5_5",
+    "pb_y_ou_h1_1_5",
+    "pbx_dc_h2",
+    "pbx_y_iou_t2_h2_1_5"
+   ],
+   "stored_ft": "1-0"
   }
  ]
 }

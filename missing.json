@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 14:51",
- "count": 7,
+ "updated_utc": "2026-12-14 15:06",
+ "count": 6,
  "matches": [
   {
    "id": 902816122,
@@ -103,55 +103,40 @@
    ]
   },
   {
-   "id": 902842816,
-   "home": "Al Ansar",
-   "away": "Al Mabarra",
-   "league": "Lebanon Premier League",
-   "country": "Lebanon",
+   "id": 902834170,
+   "home": "Ethiopian Insurance FC",
+   "away": "Hadiya Hossana",
+   "league": "Premier League",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-14 15:15",
-   "kickoff_utc": "2026-12-14 12:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc",
-    "double_chance",
-    "ou25",
-    "ou35",
-    "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pbx_rtg_1_5"
-   ],
-   "stored_ft": "4-0"
-  },
-  {
-   "id": 902842815,
-   "home": "Tripoli",
-   "away": "Al Nejmeh",
-   "league": "Lebanon Premier League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 15:15",
-   "kickoff_utc": "2026-12-14 12:15",
+   "kickoff_eat": "2026-12-14 15:30",
+   "kickoff_utc": "2026-12-14 12:30",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners",
     "corners_h1"
    ],
    "markets": [
+    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
+    "btts",
     "dc",
-    "mb_h1_17",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_9_5"
+    "pb_cor_ou_7_5",
+    "pb_cor_ou_h1_3_5",
+    "pbx_bts_h2",
+    "pbx_rtgnlu_t2_2_5",
+    "pbx_tsg_t1_h1",
+    "pbx_weh_t1"
    ],
-   "stored_ft": "1-1"
+   "stored_ft": "3-0"
   }
  ]
 }

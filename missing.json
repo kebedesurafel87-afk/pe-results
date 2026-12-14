@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-14 18:51",
+ "updated_utc": "2026-12-14 19:06",
  "count": 5,
  "matches": [
   {
@@ -63,29 +63,6 @@
    ]
   },
   {
-   "id": 902840733,
-   "home": "Tamale City",
-   "away": "Sankara Nationals",
-   "league": "1st Division",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 18:00",
-   "kickoff_utc": "2026-12-14 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902805277,
    "home": "FC Zlin",
    "away": "Viktoria Plzen",
@@ -100,6 +77,39 @@
    ],
    "markets": [
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902842763,
+   "home": "Al Sahel (KUW)",
+   "away": "Al Jahra",
+   "league": "Premier League",
+   "country": "Kuwait",
+   "sport": "football",
+   "kickoff_eat": "2026-12-14 19:35",
+   "kickoff_utc": "2026-12-14 16:35",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "handicap_hcp_2_0",
+    "mb_h2_11412",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_2_5"
    ]
   }
  ]

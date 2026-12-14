@@ -1,28 +1,7 @@
 {
- "updated_utc": "2026-12-14 15:51",
- "count": 5,
+ "updated_utc": "2026-12-14 16:06",
+ "count": 4,
  "matches": [
-  {
-   "id": 902816122,
-   "home": "Sirines Grevenon (W)",
-   "away": "Rethymniakis Enosos (w)",
-   "league": "Greece Cup Women",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-10 19:00",
-   "kickoff_utc": "2026-12-10 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance"
-   ]
-  },
   {
    "id": 902828940,
    "home": "Azam",
@@ -98,8 +77,7 @@
    ],
    "markets": [
     "1x2",
-    "over_under_2_5",
-    "over_under_3_5"
+    "over_under_2_5"
    ]
   }
  ]

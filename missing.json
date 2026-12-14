@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 22:52",
- "count": 6,
+ "updated_utc": "2026-12-14 23:07",
+ "count": 5,
  "matches": [
   {
    "id": 902791803,
@@ -93,41 +93,6 @@
     "double_chance",
     "handicap_hcp_0_2"
    ]
-  },
-  {
-   "id": 902804694,
-   "home": "Benfica",
-   "away": "Sporting Braga",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 23:15",
-   "kickoff_utc": "2026-12-14 20:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "2nd_half_competitor1_over_under_0_5",
-    "both_teams_to_score",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "handicap_hcp_0_5",
-    "mb_shots_on_target_ft_17",
-    "over_under_2_5",
-    "over_under_5_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t2_3",
-    "pb_y_ou_6",
-    "pbx_y_iou_t2_h2_1_5"
-   ],
-   "stored_ft": "3-2"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-15 18:39",
- "count": 7,
+ "updated_utc": "2026-12-15 18:54",
+ "count": 6,
  "matches": [
   {
    "id": 902791803,
@@ -127,56 +127,6 @@
     "over_under_2_5",
     "over_under_3_5",
     "pbx_bts_h2"
-   ]
-  },
-  {
-   "id": 902847264,
-   "home": "Levski Sofia",
-   "away": "Ludogorets",
-   "league": "Bulgarian Cup",
-   "country": "Bulgaria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-15 19:00",
-   "kickoff_utc": "2026-12-15 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "highest_scoring_half",
-    "mb_ft_87",
-    "mb_h2_2",
-    "ou15",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_hsh",
-    "pbx_rtgnlo_t1_1_5",
-    "pbx_rtgnlu_t1_3_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh",
-    "pbx_weh_t1"
    ]
   }
  ]

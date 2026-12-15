@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15 10:37",
+ "updated_utc": "2026-12-15 11:07",
  "count": 5,
  "matches": [
   {
@@ -83,35 +83,40 @@
    ]
   },
   {
-   "id": 902849245,
-   "home": "Udon Banchan United",
-   "away": "Phitsanulok FC",
-   "league": "League Cup",
-   "country": "Thailand",
+   "id": 902759857,
+   "home": "Adelaide United",
+   "away": "Brisbane Roar",
+   "league": "A-League",
+   "country": "Australia",
    "sport": "football",
-   "kickoff_eat": "2026-12-15 11:00",
-   "kickoff_utc": "2026-12-15 08:00",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-15 11:30",
+   "kickoff_utc": "2026-12-15 08:30",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
-    "ht"
+    "cards",
+    "corners"
    ],
    "markets": [
     "1st_half_double_chance",
-    "1st_half_double_chance_both_teams_to_score",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
     "1x2",
+    "3_way",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
     "competitor2_total_0_5",
-    "correct_score",
     "dc",
-    "handicap_hcp_0_2",
-    "odd_even",
-    "ou25",
+    "dnb",
+    "double_chance",
+    "handicap_hcp_1_0",
     "over_under_2_5",
-    "over_under_3_5"
-   ]
+    "over_under_3_5",
+    "pb_cor_ou_10",
+    "pb_y_ou_4_5"
+   ],
+   "stored_ft": "0-1"
   }
  ]
 }

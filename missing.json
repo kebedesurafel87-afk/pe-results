@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-14 23:22",
- "count": 6,
+ "updated_utc": "2026-12-15 00:07",
+ "count": 4,
  "matches": [
   {
    "id": 902791803,
@@ -20,40 +20,6 @@
     "mb_h1_8",
     "over_under_1_5",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902840730,
-   "home": "Hong Kong FC U22",
-   "away": "Shatin U22",
-   "league": "Premier League U22",
-   "country": "Hong Kong",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 15:00",
-   "kickoff_utc": "2026-12-14 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902805277,
-   "home": "FC Zlin",
-   "away": "Viktoria Plzen",
-   "league": "1st League",
-   "country": "Czech Republic",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 19:00",
-   "kickoff_utc": "2026-12-14 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
    ]
   },
   {

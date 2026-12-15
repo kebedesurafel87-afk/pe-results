@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-15 11:23",
- "count": 4,
+ "updated_utc": "2026-12-15 13:38",
+ "count": 6,
  "matches": [
   {
    "id": 902791803,
@@ -81,6 +81,71 @@
     "ou15",
     "over_under_1_5"
    ]
+  },
+  {
+   "id": 902849247,
+   "home": "Sisaket United",
+   "away": "Samui United",
+   "league": "League Cup",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-15 14:00",
+   "kickoff_utc": "2026-12-15 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_1_5",
+    "both_teams_to_score",
+    "btts",
+    "double_chance_over_under_2_5",
+    "handicap_hcp_0_3",
+    "over_under_3_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902842613,
+   "home": "SC Farense U23",
+   "away": "Felgueiras 1932 U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-15 14:00",
+   "kickoff_utc": "2026-12-15 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_2_0",
+    "mb_ft_15",
+    "mb_ft_2",
+    "odd_even",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_1x2_h2",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

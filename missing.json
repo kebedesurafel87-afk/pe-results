@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-15 19:54",
- "count": 7,
+ "updated_utc": "2026-12-15 20:09",
+ "count": 6,
  "matches": [
   {
    "id": 902791803,
@@ -122,42 +122,10 @@
     "3_way",
     "both_teams_to_score",
     "mb_h1_8",
-    "ou25",
     "ou35",
     "over_under_2_5",
     "over_under_3_5",
     "pbx_bts_h2"
-   ]
-  },
-  {
-   "id": 902803674,
-   "home": "AZ Alkmaar U19",
-   "away": "Ajax U19",
-   "league": "Eredivisie U19",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-15 20:00",
-   "kickoff_utc": "2026-12-15 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "draw_no_bet",
-    "handicap_hcp_0_1",
-    "mb_h1_19",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_oe_t2"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-15 01:22",
- "count": 4,
+ "updated_utc": "2026-12-15 10:37",
+ "count": 5,
  "matches": [
   {
    "id": 902791803,
@@ -80,6 +80,37 @@
     "handicap_hcp_0_2",
     "ou15",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902849245,
+   "home": "Udon Banchan United",
+   "away": "Phitsanulok FC",
+   "league": "League Cup",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-15 11:00",
+   "kickoff_utc": "2026-12-15 08:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_double_chance_both_teams_to_score",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "correct_score",
+    "dc",
+    "handicap_hcp_0_2",
+    "odd_even",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 17:11",
- "count": 15,
+ "updated_utc": "2026-12-16 17:26",
+ "count": 16,
  "matches": [
   {
    "id": 902744177,
@@ -305,11 +305,9 @@
    "markets": [
     "1st_half_3_way",
     "1st_half_both_teams_to_score",
-    "1st_half_correct_score",
     "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "competitor2_total_0_5",
@@ -344,6 +342,44 @@
    "markets": [
     "over_under_1_5"
    ]
+  },
+  {
+   "id": 902838313,
+   "home": "Al Shabab Riyadh",
+   "away": "Neom SC",
+   "league": "Professional League",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 17:45",
+   "kickoff_utc": "2026-12-16 14:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_rcard",
+    "pbx_ou_0_15_0_5",
+    "pbx_rtg_3_5",
+    "pbx_rtgwu_t1_4_5",
+    "pbx_tgbts_2_5"
+   ],
+   "stored_ft": "4-2"
   }
  ]
 }

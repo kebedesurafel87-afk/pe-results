@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 12:40",
- "count": 11,
+ "updated_utc": "2026-12-16 13:10",
+ "count": 10,
  "matches": [
   {
    "id": 902744177,
@@ -125,27 +125,6 @@
     "over_under_2_5"
    ],
    "stored_ft": "0-1"
-  },
-  {
-   "id": 902856090,
-   "home": "ISPE (W)",
-   "away": "Thitsar Arman FC (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 12:00",
-   "kickoff_utc": "2026-12-16 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "double_chance",
-    "ou25",
-    "over_under_3_5"
-   ]
   },
   {
    "id": 902842769,

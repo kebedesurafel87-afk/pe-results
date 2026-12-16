@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 06:39",
- "count": 4,
+ "updated_utc": "2026-12-16 08:40",
+ "count": 5,
  "matches": [
   {
    "id": 902744177,
@@ -84,6 +84,23 @@
     "mb_h1_8",
     "ou35",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 5779927869,
+   "home": "Semien Shewa Debre Birhan",
+   "away": "Melka Nono Kefleketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 09:00",
+   "kickoff_utc": "2026-12-16 06:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

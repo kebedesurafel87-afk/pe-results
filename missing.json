@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 08:40",
- "count": 5,
+ "updated_utc": "2026-12-16 11:10",
+ "count": 6,
  "matches": [
   {
    "id": 902744177,
@@ -102,6 +102,30 @@
    "markets": [
     "dc"
    ]
+  },
+  {
+   "id": 902853379,
+   "home": "Mekelle 70 Enderta FC",
+   "away": "Shashemene Kenema FC",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 11:30",
+   "kickoff_utc": "2026-12-16 08:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "over_under_1_5",
+    "over_under_2_5"
+   ],
+   "stored_ft": "0-1"
   }
  ]
 }

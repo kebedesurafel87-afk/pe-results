@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 14:56",
- "count": 10,
+ "updated_utc": "2026-12-16 15:11",
+ "count": 16,
  "matches": [
   {
    "id": 902744177,
@@ -232,6 +232,150 @@
     "pbx_sbh_t2"
    ],
    "stored_ft": "0-3"
+  },
+  {
+   "id": 902852977,
+   "home": "Team FC Cairo",
+   "away": "Haras El Hedood",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 15:30",
+   "kickoff_utc": "2026-12-16 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_8_5",
+    "pbx_bts_h2",
+    "pbx_tsg_t2"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902858398,
+   "home": "Burayo Ketema",
+   "away": "Batu Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 15:30",
+   "kickoff_utc": "2026-12-16 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "pbx_tsg_t2_h2"
+   ],
+   "stored_ft": "3-1"
+  },
+  {
+   "id": 902856434,
+   "home": "Naivas FC",
+   "away": "Nairobi City Stars",
+   "league": "KSL",
+   "country": "Kenya",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 15:30",
+   "kickoff_utc": "2026-12-16 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 5779931634,
+   "home": "Burayu",
+   "away": "Batu Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 15:30",
+   "kickoff_utc": "2026-12-16 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "mb_ft_19"
+   ]
+  },
+  {
+   "id": 902856097,
+   "home": "Fanja",
+   "away": "Al Nasr",
+   "league": "Sultan Cup",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 15:40",
+   "kickoff_utc": "2026-12-16 12:40",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_8_5"
+   ]
+  },
+  {
+   "id": 902848404,
+   "home": "Al Akhdoud",
+   "away": "Al Jeel Club",
+   "league": "1st Division",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 15:40",
+   "kickoff_utc": "2026-12-16 12:40",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 22:57",
- "count": 15,
+ "updated_utc": "2026-12-16 23:27",
+ "count": 16,
  "matches": [
   {
    "id": 902744177,
@@ -211,7 +211,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
     "over_under_1_5"
    ],
    "stored_ft": "2-4"
@@ -234,7 +233,6 @@
     "1x2",
     "3_way",
     "dc",
-    "double_chance",
     "pbx_rtgnlo_t1_2_5",
     "pbx_weh"
    ],
@@ -302,6 +300,34 @@
     "both_teams_to_score",
     "dc"
    ]
+  },
+  {
+   "id": 902856111,
+   "home": "Sporting Lisbon",
+   "away": "Atletico CP Lisbon",
+   "league": "Portuguese Cup",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 23:45",
+   "kickoff_utc": "2026-12-16 20:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "double_chance_over_under_1_5",
+    "double_chance_over_under_2_5",
+    "handicap_hcp_0_1",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pbx_1x2_10m",
+    "pbx_hsh",
+    "pbx_iou_t1_h1_0_5"
+   ],
+   "stored_ft": "7-1"
   }
  ]
 }

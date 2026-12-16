@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 13:25",
- "count": 10,
+ "updated_utc": "2026-12-16 13:40",
+ "count": 13,
  "matches": [
   {
    "id": 902744177,
@@ -145,7 +145,6 @@
     "1x2",
     "both_teams_to_score",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
     "competitor2_total_0_5",
     "competitor2_total_3_5",
     "dc",
@@ -165,32 +164,6 @@
    "stored_ft": "1-0"
   },
   {
-   "id": 902856080,
-   "home": "Sakarya Kadin (W)",
-   "away": "Telsizspor (W)",
-   "league": "TFF 1. League",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 13:00",
-   "kickoff_utc": "2026-12-16 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "odd_even",
-    "ou25",
-    "over_under_2_5",
-    "over_under_4_5",
-    "pbx_dc_h2"
-   ]
-  },
-  {
    "id": 902842770,
    "home": "Kashima Antlers",
    "away": "Machida Zelvia",
@@ -204,7 +177,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_correct_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_2",
     "1x2",
@@ -233,17 +205,117 @@
    "kickoff_utc": "2026-12-16 10:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_correct_score",
     "1x2",
-    "both_teams_to_score",
     "dc",
     "double_chance",
     "over_under_2_5"
    ]
+  },
+  {
+   "id": 902856080,
+   "home": "Sakarya Kadin (W)",
+   "away": "Telsizspor (W)",
+   "league": "TFF 1. League",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 13:00",
+   "kickoff_utc": "2026-12-16 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "odd_even",
+    "ou25",
+    "over_under_2_5",
+    "over_under_4_5",
+    "pbx_dc_h2"
+   ]
+  },
+  {
+   "id": 902855576,
+   "home": "Dacia Buiucani (w)",
+   "away": "Real Succes (W)",
+   "league": "National Division Women",
+   "country": "Moldova",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 14:00",
+   "kickoff_utc": "2026-12-16 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "handicap_hcp_3_0",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902853048,
+   "home": "Ho Chi Minh City",
+   "away": "Kuching FA",
+   "league": "ASEAN Club Championship",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 14:00",
+   "kickoff_utc": "2026-12-16 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_8_5",
+    "pbx_dc_h2"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902853046,
+   "home": "Manila Digger FC",
+   "away": "Buriram United",
+   "league": "ASEAN Club Championship",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 14:00",
+   "kickoff_utc": "2026-12-16 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1x2",
+    "2nd_half_double_chance",
+    "both_teams_to_score",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5"
+   ],
+   "stored_ft": "0-1"
   }
  ]
 }

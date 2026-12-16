@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16 13:55",
+ "updated_utc": "2026-12-16 14:10",
  "count": 11,
  "matches": [
   {
@@ -158,7 +158,6 @@
     "pb_cor_1x2_h2",
     "pb_cor_ou_9_5",
     "pb_y_ou_1_5",
-    "pbx_rbts",
     "pbx_weh_t2"
    ],
    "stored_ft": "1-0"
@@ -209,35 +208,8 @@
    ],
    "markets": [
     "1x2",
-    "dc",
     "double_chance",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902856080,
-   "home": "Sakarya Kadin (W)",
-   "away": "Telsizspor (W)",
-   "league": "TFF 1. League",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 13:00",
-   "kickoff_utc": "2026-12-16 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "odd_even",
-    "ou25",
-    "over_under_2_5",
-    "over_under_4_5",
-    "pbx_dc_h2"
    ]
   },
   {
@@ -258,9 +230,33 @@
     "1st_half_3_way",
     "1x2",
     "3_way",
-    "handicap_hcp_3_0",
     "over_under_3_5"
    ]
+  },
+  {
+   "id": 902856420,
+   "home": "Balestier Khalsa Fc (R)",
+   "away": "Young Lions II",
+   "league": "Premier League 2",
+   "country": "Singapore",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 14:30",
+   "kickoff_utc": "2026-12-16 11:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_3_5",
+    "pb_cor_ou_8_5",
+    "pbx_sbh_t2"
+   ],
+   "stored_ft": "0-3"
   }
  ]
 }

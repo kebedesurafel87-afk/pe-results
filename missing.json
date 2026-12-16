@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 19:56",
- "count": 15,
+ "updated_utc": "2026-12-16 20:11",
+ "count": 16,
  "matches": [
   {
    "id": 902744177,
@@ -337,6 +337,33 @@
     "pbx_iou_t2_h2_0_5",
     "pbx_weh_t1"
    ]
+  },
+  {
+   "id": 902855633,
+   "home": "CF Badalona",
+   "away": "Espanyol B",
+   "league": "Copa Catalunya",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 20:30",
+   "kickoff_utc": "2026-12-16 17:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_odd_even",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ],
+   "stored_ft": "2-4"
   }
  ]
 }

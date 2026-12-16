@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 15:11",
- "count": 16,
+ "updated_utc": "2026-12-16 15:26",
+ "count": 14,
  "matches": [
   {
    "id": 902744177,
@@ -188,27 +188,6 @@
    ]
   },
   {
-   "id": 902855576,
-   "home": "Dacia Buiucani (w)",
-   "away": "Real Succes (W)",
-   "league": "National Division Women",
-   "country": "Moldova",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 14:00",
-   "kickoff_utc": "2026-12-16 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902856420,
    "home": "Balestier Khalsa Fc (R)",
    "away": "Young Lions II",
@@ -328,11 +307,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-16 15:40",
    "kickoff_utc": "2026-12-16 12:40",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
     "1st_half_double_chance",
@@ -346,36 +323,8 @@
     "over_under_1_5",
     "over_under_2_5",
     "pb_cor_ou_8_5"
-   ]
-  },
-  {
-   "id": 902848404,
-   "home": "Al Akhdoud",
-   "away": "Al Jeel Club",
-   "league": "1st Division",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 15:40",
-   "kickoff_utc": "2026-12-16 12:40",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
    ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_4_5"
-   ]
+   "stored_ft": "1-1"
   }
  ]
 }

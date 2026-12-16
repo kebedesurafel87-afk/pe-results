@@ -1,27 +1,7 @@
 {
- "updated_utc": "2026-12-16 00:09",
- "count": 7,
+ "updated_utc": "2026-12-16 05:39",
+ "count": 6,
  "matches": [
-  {
-   "id": 902791803,
-   "home": "Loznica",
-   "away": "Metalac",
-   "league": "First League",
-   "country": "Serbia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 15:00",
-   "kickoff_utc": "2026-12-14 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "mb_h1_8",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
   {
    "id": 902744177,
    "home": "Arges Pitesti",

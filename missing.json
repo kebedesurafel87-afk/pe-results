@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 15:26",
- "count": 14,
+ "updated_utc": "2026-12-16 15:41",
+ "count": 16,
  "matches": [
   {
    "id": 902744177,
@@ -104,6 +104,35 @@
    ]
   },
   {
+   "id": 902842770,
+   "home": "Kashima Antlers",
+   "away": "Machida Zelvia",
+   "league": "J1 League",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 13:00",
+   "kickoff_utc": "2026-12-16 10:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_0_2",
+    "1x2",
+    "2nd_half_handicap_hcp_0_2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_2",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_9_5",
+    "pb_y_ou_h2_1_5"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
    "id": 902842769,
    "home": "Gamba Osaka",
    "away": "Kashiwa Reysol",
@@ -136,35 +165,6 @@
     "pb_cor_ou_9_5",
     "pb_y_ou_1_5",
     "pbx_weh_t2"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902842770,
-   "home": "Kashima Antlers",
-   "away": "Machida Zelvia",
-   "league": "J1 League",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 13:00",
-   "kickoff_utc": "2026-12-16 10:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_0_2",
-    "1x2",
-    "2nd_half_handicap_hcp_0_2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance_over_under_4_5",
-    "handicap_hcp_0_2",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_9_5",
-    "pb_y_ou_h2_1_5"
    ],
    "stored_ft": "1-0"
   },
@@ -299,32 +299,89 @@
    ]
   },
   {
-   "id": 902856097,
-   "home": "Fanja",
-   "away": "Al Nasr",
-   "league": "Sultan Cup",
-   "country": "Oman",
+   "id": 902855532,
+   "home": "AE Kifisias (W)",
+   "away": "Panathinaikos (W)",
+   "league": "Greece Cup Women",
+   "country": "Greece",
    "sport": "football",
-   "kickoff_eat": "2026-12-16 15:40",
-   "kickoff_utc": "2026-12-16 12:40",
+   "kickoff_eat": "2026-12-16 16:00",
+   "kickoff_utc": "2026-12-16 13:00",
    "status": "result_saved_parts_missing",
    "needs": [
-    "corners"
+    "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
+    "1st_half_3_way",
     "1x2",
+    "3_way",
+    "dc",
+    "ou25",
+    "over_under_2_5",
+    "over_under_4_5",
+    "over_under_5_5"
+   ],
+   "stored_ft": "0-3"
+  },
+  {
+   "id": 902853378,
+   "home": "Welwalo Adigrat",
+   "away": "Fasil Kenema",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 16:00",
+   "kickoff_utc": "2026-12-16 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_competitor2_over_under_0_5",
+    "1st_half_correct_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "3_way",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
+    "draw_no_bet",
+    "halftime_fulltime",
+    "handicap_hcp_0_1",
+    "handicap_hcp_1_0",
+    "ou15",
+    "ou25",
     "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_8_5"
+    "pb_cor_ou_7_5",
+    "pb_cor_ou_h1_3_5"
    ],
-   "stored_ft": "1-1"
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902856683,
+   "home": "Mutondo Stars",
+   "away": "Green Buffaloes",
+   "league": "Super League",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-16 16:00",
+   "kickoff_utc": "2026-12-16 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "over_under_1_5"
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17 16:58",
+ "updated_utc": "2026-12-17 17:13",
  "count": 9,
  "matches": [
   {
@@ -137,7 +137,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
     "btts",
     "dc",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 18:44",
- "count": 10,
+ "updated_utc": "2026-12-17 20:29",
+ "count": 11,
  "matches": [
   {
    "id": 902744177,
@@ -193,6 +193,66 @@
     "over_under_1_5",
     "over_under_2_5"
    ]
+  },
+  {
+   "id": 902853016,
+   "home": "Excelsior 31",
+   "away": "NEC",
+   "league": "KNVB Beker",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 20:45",
+   "kickoff_utc": "2026-12-17 17:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "cards_h1",
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_competitor2_over_under_0_5",
+    "1st_half_competitor2_over_under_2_5",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_2_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2",
+    "1st_half_over_under_2_5",
+    "1st_half_over_under_3_5",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_double_chance",
+    "2nd_half_handicap_hcp_3_0",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_1_5",
+    "2nd_half_over_under_3_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_total_5_5",
+    "dc",
+    "double_chance",
+    "halftime_fulltime",
+    "handicap_hcp_1_0",
+    "handicap_hcp_4_0",
+    "handicap_hcp_5_0",
+    "highest_scoring_half",
+    "over_under_4_5",
+    "pb_cor_ah_4_5",
+    "pb_cor_ou_3w_10",
+    "pb_cor_ou_t1_1_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t2_7_5",
+    "pb_y_ou_h1_0_5",
+    "pbx_iou_t2_h1_0_5",
+    "pbx_iou_t2_h1_1_5",
+    "pbx_wtn_t2"
+   ],
+   "stored_ft": "2-3"
   }
  ]
 }

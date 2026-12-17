@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 00:12",
- "count": 14,
+ "updated_utc": "2026-12-17 04:12",
+ "count": 13,
  "matches": [
   {
    "id": 902744177,
@@ -155,23 +155,6 @@
    "markets": [
     "1x2",
     "mb_ft_19"
-   ]
-  },
-  {
-   "id": 902856683,
-   "home": "Mutondo Stars",
-   "away": "Green Buffaloes",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 16:00",
-   "kickoff_utc": "2026-12-16 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_1_5"
    ]
   },
   {

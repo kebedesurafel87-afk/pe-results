@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16 23:42",
- "count": 15,
+ "updated_utc": "2026-12-17 00:12",
+ "count": 14,
  "matches": [
   {
    "id": 902744177,
@@ -210,8 +210,7 @@
     "1st_half_odd_even",
     "1x2",
     "both_teams_to_score",
-    "dc",
-    "over_under_1_5"
+    "dc"
    ],
    "stored_ft": "2-4"
   },
@@ -247,40 +246,16 @@
    "sport": "football",
    "kickoff_eat": "2026-12-16 22:45",
    "kickoff_utc": "2026-12-16 19:45",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
     "1st_half_over_under_1_5",
     "1x2",
-    "dc",
-    "double_chance",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902855562,
-   "home": "Whyteleafe",
-   "away": "Burgess Hill Town",
-   "league": "Isthmian League Cup",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 22:45",
-   "kickoff_utc": "2026-12-16 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
+    "dc"
    ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
+   "stored_ft": "4-3"
   },
   {
    "id": 902856435,

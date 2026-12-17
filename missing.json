@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 07:12",
- "count": 8,
+ "updated_utc": "2026-12-17 07:27",
+ "count": 6,
  "matches": [
   {
    "id": 902744177,
@@ -73,24 +73,6 @@
    ]
   },
   {
-   "id": 5779931634,
-   "home": "Burayu",
-   "away": "Batu Ketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 15:30",
-   "kickoff_utc": "2026-12-16 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "mb_ft_19"
-   ]
-  },
-  {
    "id": 902855531,
    "home": "Atromitos (W)",
    "away": "Asteras Tripolis (W)",
@@ -107,24 +89,6 @@
     "1st_half_3_way"
    ],
    "stored_ft": "1-5"
-  },
-  {
-   "id": 902855633,
-   "home": "CF Badalona",
-   "away": "Espanyol B",
-   "league": "Copa Catalunya",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 20:30",
-   "kickoff_utc": "2026-12-16 17:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_odd_even"
-   ],
-   "stored_ft": "2-4"
   },
   {
    "id": 902856435,

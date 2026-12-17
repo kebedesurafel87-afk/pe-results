@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17 15:58",
+ "updated_utc": "2026-12-17 16:13",
  "count": 9,
  "matches": [
   {
@@ -155,11 +155,9 @@
    "kickoff_utc": "2026-12-17 12:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "dc",
     "double_chance",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 12:43",
- "count": 9,
+ "updated_utc": "2026-12-17 12:58",
+ "count": 7,
  "matches": [
   {
    "id": 902744177,
@@ -55,24 +55,6 @@
    ]
   },
   {
-   "id": 902856434,
-   "home": "Naivas FC",
-   "away": "Nairobi City Stars",
-   "league": "KSL",
-   "country": "Kenya",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 15:30",
-   "kickoff_utc": "2026-12-16 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902855531,
    "home": "Atromitos (W)",
    "away": "Asteras Tripolis (W)",
@@ -108,29 +90,6 @@
    ]
   },
   {
-   "id": 902859199,
-   "home": "PSN Ngada",
-   "away": "Persekap Pasuruan",
-   "league": "Liga 3",
-   "country": "Indonesia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-17 11:30",
-   "kickoff_utc": "2026-12-17 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "2nd_half_over_under_2_5",
-    "both_teams_to_score",
-    "btts",
-    "pbx_iou_t2_h1_0_5"
-   ]
-  },
-  {
    "id": 902859447,
    "home": "Shillong Lajong U21",
    "away": "Sudeva Delhi FC U21",
@@ -146,8 +105,7 @@
    "markets": [
     "1x2",
     "dc",
-    "double_chance",
-    "mb_ft_2"
+    "double_chance"
    ]
   },
   {

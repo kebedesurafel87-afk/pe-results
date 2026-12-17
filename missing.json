@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 16:13",
- "count": 9,
+ "updated_utc": "2026-12-17 16:28",
+ "count": 8,
  "matches": [
   {
    "id": 902744177,
@@ -142,26 +142,6 @@
     "btts",
     "dc",
     "over_under_0_5"
-   ]
-  },
-  {
-   "id": 902860565,
-   "home": "Menge Belashangul",
-   "away": "Yeka",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-17 15:30",
-   "kickoff_utc": "2026-12-17 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1"
    ]
   }
  ]

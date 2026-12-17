@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 15:28",
- "count": 9,
+ "updated_utc": "2026-12-17 15:43",
+ "count": 10,
  "matches": [
   {
    "id": 902744177,
@@ -167,6 +167,28 @@
     "dc",
     "double_chance",
     "handicap_hcp_0_1"
+   ]
+  },
+  {
+   "id": 5779994982,
+   "home": "Lemi Kura (Women)",
+   "away": "Arba Minch (Women)",
+   "league": "Higher League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 16:00",
+   "kickoff_utc": "2026-12-17 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "mb_ft_62",
+    "mb_h1_8",
+    "over_under_2_5"
    ]
   }
  ]

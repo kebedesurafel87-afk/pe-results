@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 07:27",
- "count": 6,
+ "updated_utc": "2026-12-17 10:43",
+ "count": 7,
  "matches": [
   {
    "id": 902744177,
@@ -105,6 +105,36 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902859479,
+   "home": "Kasem Bundit University",
+   "away": "Police Tero",
+   "league": "League Cup",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 11:00",
+   "kickoff_utc": "2026-12-17 08:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_9_5"
    ]
   }
  ]

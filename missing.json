@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 12:58",
- "count": 7,
+ "updated_utc": "2026-12-17 13:43",
+ "count": 10,
  "matches": [
   {
    "id": 902744177,
@@ -124,6 +124,66 @@
    "markets": [
     "1x2",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 5779996683,
+   "home": "Akaki Kality (Women)",
+   "away": "Kirkos Addis Ababa (Women)",
+   "league": "Higher League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 14:00",
+   "kickoff_utc": "2026-12-17 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902861399,
+   "home": "Al-Masafi U21",
+   "away": "Al Jolan U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 14:00",
+   "kickoff_utc": "2026-12-17 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "over_under_0_5",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902861269,
+   "home": "Al Sinaa SC U21",
+   "away": "Al Zawra'a U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 14:00",
+   "kickoff_utc": "2026-12-17 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "double_chance",
+    "pbx_dc_h2"
    ]
   }
  ]

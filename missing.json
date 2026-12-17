@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 11:13",
- "count": 9,
+ "updated_utc": "2026-12-17 11:43",
+ "count": 10,
  "matches": [
   {
    "id": 902744177,
@@ -171,6 +171,29 @@
     "1x2",
     "dc",
     "ou25",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902859407,
+   "home": "SA Setif U20",
+   "away": "ES Setif U20",
+   "league": "Algeria U20 Cup",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-17 12:00",
+   "kickoff_utc": "2026-12-17 09:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "dc",
+    "double_chance",
+    "ou25",
+    "ou35",
     "over_under_2_5"
    ]
   }

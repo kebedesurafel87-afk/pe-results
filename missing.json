@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 21:47",
- "count": 13,
+ "updated_utc": "2026-12-18 22:02",
+ "count": 24,
  "matches": [
   {
    "id": 5779927869,
@@ -160,29 +160,6 @@
    ]
   },
   {
-   "id": 902852981,
-   "home": "Baladeyet Al-Mahalla",
-   "away": "El Seka El Hadid",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 15:30",
-   "kickoff_utc": "2026-12-18 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "2-0"
-  },
-  {
    "id": 902868605,
    "home": "PSG U19",
    "away": "Racing Paris U19",
@@ -265,14 +242,286 @@
    ]
   },
   {
-   "id": 902838578,
-   "home": "FC Aarau",
-   "away": "Winterthur",
-   "league": "Challenge League",
-   "country": "Switzerland",
+   "id": 902800993,
+   "home": "FC Bayern Munich",
+   "away": "Werder Bremen",
+   "league": "Bundesliga",
+   "country": "Germany",
    "sport": "football",
-   "kickoff_eat": "2026-12-18 22:15",
-   "kickoff_utc": "2026-12-18 19:15",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "cards_h1",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_1x2_both_teams_to_score",
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_double_chance_both_teams_to_score",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_3",
+    "1x2",
+    "2nd_half_3_way",
+    "2nd_half_over_under_1",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "3_way_over_under_1_5",
+    "3_way_over_under_2_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor1_over_under_5_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "correct_score",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "double_chance_over_under_1_5",
+    "double_chance_over_under_2_5",
+    "double_chance_over_under_4_5",
+    "halftime_fulltime",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "highest_scoring_half",
+    "mb_h1_11412",
+    "mb_shots_on_target_ft_17",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_5_5",
+    "pb_cor_ou_t1_7",
+    "pb_cor_ou_t1_7_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pb_y_ou_3",
+    "pb_y_ou_h2_1_5",
+    "pbx_1x2_10m",
+    "pbx_1x2_30m",
+    "pbx_dc_h2",
+    "pbx_fls_oe",
+    "pbx_fls_ou_16_5",
+    "pbx_fls_ou_17_5",
+    "pbx_fls_ou_t2_10_5",
+    "pbx_fls_ou_t2_9_5",
+    "pbx_gm_75_90",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_ou_0_15_0_5",
+    "pbx_tgbts_2_5",
+    "pbx_y_iou_t2_h2_1_5"
+   ]
+  },
+  {
+   "id": 902856082,
+   "home": "Newport City FC",
+   "away": "Caerphilly Athletic",
+   "league": "Championship South",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "over_under_both_teams_to_score_2_5"
+   ]
+  },
+  {
+   "id": 902856088,
+   "home": "Afan Lido",
+   "away": "Carmarthen Town",
+   "league": "Championship South",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902715771,
+   "home": "Verona",
+   "away": "Cremonese",
+   "league": "Serie B",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor2_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_handicap_hcp_1_0",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "ou15",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_3w_8",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_h2_1_5",
+    "pb_cor_ou_t1_h2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_h1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_ou_0_15_0_5",
+    "pbx_y_iou_t1_h2_1_5"
+   ]
+  },
+  {
+   "id": 902865512,
+   "home": "Mosta",
+   "away": "Santa Lucia",
+   "league": "Malta. FA Trophy",
+   "country": "Malta",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902833342,
+   "home": "Queen's Park",
+   "away": "Raith Rovers",
+   "league": "Championship",
+   "country": "Scotland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_over_under_2_5",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor2_total_2_5",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_1",
+    "highest_scoring_half",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_3w_8"
+   ]
+  },
+  {
+   "id": 902856084,
+   "home": "Baglan Dragons",
+   "away": "Cardiff Draconians",
+   "league": "Championship South",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902855815,
+   "home": "Team Altamura",
+   "away": "Salernitana",
+   "league": "Serie C Group C",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
    "status": "no_result",
    "needs": [
     "ft",
@@ -280,24 +529,125 @@
    ],
    "markets": [
     "1st_half_double_chance",
-    "1st_half_over_under_0_5",
     "1x2",
-    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "dc",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902860550,
+   "home": "Velarde",
+   "away": "Atletico Albericia",
+   "league": "Tercera Div. RFEF Group 3",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902856433,
+   "home": "Llanelli",
+   "away": "Llantwit Major",
+   "league": "Championship South",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902856086,
+   "home": "Swansea University",
+   "away": "Caerau Ely AFC",
+   "league": "Championship South",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_3_0",
-    "over_under_0_5",
-    "over_under_2_5",
     "over_under_3_5",
-    "over_under_4_5",
-    "pbx_rtgnlo_t2_2_5"
+    "over_under_both_teams_to_score_2_5"
+   ]
+  },
+  {
+   "id": 902865542,
+   "home": "FC Badalona (W)",
+   "away": "Sevilla (W)",
+   "league": "Copa De La Reina Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "pbx_sbh_t2"
+   ]
+  },
+  {
+   "id": 902856085,
+   "home": "Pontypridd Utd",
+   "away": "Ynyshir Albions",
+   "league": "Championship South",
+   "country": "Wales",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 22:30",
+   "kickoff_utc": "2026-12-18 19:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_3_5"
    ]
   }
  ]

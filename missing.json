@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 17:16",
- "count": 11,
+ "updated_utc": "2026-12-18 17:31",
+ "count": 14,
  "matches": [
   {
    "id": 902744177,
@@ -203,41 +203,91 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "ou25",
     "over_under_1_5",
     "pb_cor_ou_8_5"
    ]
   },
   {
-   "id": 902837532,
-   "home": "Al-Taawoun Buraidah",
-   "away": "Al Faisaly Harmah",
-   "league": "Professional League",
-   "country": "Saudi Arabia",
+   "id": 902865549,
+   "home": "Sitra",
+   "away": "Bahrain SC",
+   "league": "King's Cup",
+   "country": "Bahrain",
    "sport": "football",
-   "kickoff_eat": "2026-12-18 17:45",
-   "kickoff_utc": "2026-12-18 14:45",
+   "kickoff_eat": "2026-12-18 18:00",
+   "kickoff_utc": "2026-12-18 15:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
     "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
-    "handicap_hcp_0_3",
-    "ou15",
+    "over_under_0_5",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902866856,
+   "home": "True Democracy FC",
+   "away": "Inter Allies",
+   "league": "1st Division",
+   "country": "Ghana",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 18:00",
+   "kickoff_utc": "2026-12-18 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
     "over_under_1_5",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902865550,
+   "home": "A'ali Club",
+   "away": "Budaiya",
+   "league": "King's Cup",
+   "country": "Bahrain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 18:00",
+   "kickoff_utc": "2026-12-18 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "double_chance",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902866855,
+   "home": "Nsuopun Fidelity FC",
+   "away": "Elmina Sharks",
+   "league": "1st Division",
+   "country": "Ghana",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 18:00",
+   "kickoff_utc": "2026-12-18 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_0_5",
+    "over_under_1_5"
    ]
   }
  ]

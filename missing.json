@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 17:31",
- "count": 14,
+ "updated_utc": "2026-12-18 17:46",
+ "count": 12,
  "matches": [
   {
    "id": 902744177,
@@ -208,27 +208,6 @@
    ]
   },
   {
-   "id": 902865549,
-   "home": "Sitra",
-   "away": "Bahrain SC",
-   "league": "King's Cup",
-   "country": "Bahrain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 18:00",
-   "kickoff_utc": "2026-12-18 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_0_5",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902866856,
    "home": "True Democracy FC",
    "away": "Inter Allies",
@@ -248,25 +227,6 @@
     "double_chance",
     "over_under_1_5",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902865550,
-   "home": "A'ali Club",
-   "away": "Budaiya",
-   "league": "King's Cup",
-   "country": "Bahrain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 18:00",
-   "kickoff_utc": "2026-12-18 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "double_chance",
-    "over_under_1_5"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 14:15",
- "count": 10,
+ "updated_utc": "2026-12-18 14:30",
+ "count": 14,
  "matches": [
   {
    "id": 902744177,
@@ -194,6 +194,145 @@
    "markets": [
     "dc",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902848000,
+   "home": "Persita Tangerang",
+   "away": "Persebaya Surabaya",
+   "league": "Liga 1",
+   "country": "Indonesia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 15:00",
+   "kickoff_utc": "2026-12-18 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "ou15",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902842800,
+   "home": "Hapoel Jerusalem",
+   "away": "Hapoel Petach Tikva",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 15:00",
+   "kickoff_utc": "2026-12-18 12:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_1_0",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_h1_4_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5"
+   ]
+  },
+  {
+   "id": 902847999,
+   "home": "Bali United",
+   "away": "PSIM Yogyakarta",
+   "league": "Liga 1",
+   "country": "Indonesia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 15:00",
+   "kickoff_utc": "2026-12-18 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1x2",
+    "2nd_half_double_chance",
+    "3_way",
+    "3_way_over_under_4_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou15",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pbx_rtgnlu_t1_2_5"
+   ]
+  },
+  {
+   "id": 902845944,
+   "home": "Esteghal Khuzestan",
+   "away": "Foolad Khuzestan",
+   "league": "Pro League",
+   "country": "Iran",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 15:00",
+   "kickoff_utc": "2026-12-18 12:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
    ]
   }
  ]

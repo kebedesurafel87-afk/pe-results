@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18 19:01",
+ "updated_utc": "2026-12-18 19:16",
  "count": 9,
  "matches": [
   {
@@ -110,7 +110,6 @@
     "1x2",
     "3_way_over_under_1_5",
     "both_teams_to_score",
-    "halftime_fulltime",
     "handicap_hcp_4_0",
     "pb_cor_ou_t1_3_5"
    ],
@@ -137,7 +136,6 @@
     "dc",
     "double_chance",
     "double_chance_over_under_4_5",
-    "over_under_3_5",
     "pb_cor_ou_t1_4_5"
    ],
    "stored_ft": "1-1"

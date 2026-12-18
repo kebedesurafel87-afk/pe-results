@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 14:00",
- "count": 11,
+ "updated_utc": "2026-12-18 14:15",
+ "count": 10,
  "matches": [
   {
    "id": 902744177,
@@ -194,35 +194,6 @@
    "markets": [
     "dc",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902845943,
-   "home": "Chadormalu SC",
-   "away": "Paykan",
-   "league": "Pro League",
-   "country": "Iran",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 14:30",
-   "kickoff_utc": "2026-12-18 11:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_iou_t1_h1_0_5"
    ]
   }
  ]

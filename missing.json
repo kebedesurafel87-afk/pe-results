@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 12:00",
- "count": 9,
+ "updated_utc": "2026-12-18 12:30",
+ "count": 8,
  "matches": [
   {
    "id": 902744177,
@@ -158,24 +158,6 @@
     "pb_cor_ou_t1_4_5"
    ],
    "stored_ft": "1-1"
-  },
-  {
-   "id": 902865452,
-   "home": "Johor",
-   "away": "Sabah",
-   "league": "Super League",
-   "country": "Malaysia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 12:30",
-   "kickoff_utc": "2026-12-18 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_6_5"
-   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 20:16",
- "count": 9,
+ "updated_utc": "2026-12-18 20:31",
+ "count": 12,
  "matches": [
   {
    "id": 5779927869,
@@ -182,6 +182,102 @@
     "pb_cor_ou_8_5"
    ],
    "stored_ft": "2-0"
+  },
+  {
+   "id": 902868605,
+   "home": "PSG U19",
+   "away": "Racing Paris U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 21:00",
+   "kickoff_utc": "2026-12-18 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902865451,
+   "home": "Estoril Praia U23",
+   "away": "Benfica U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 21:00",
+   "kickoff_utc": "2026-12-18 18:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_h1_4_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902798633,
+   "home": "CFR Cluj",
+   "away": "Hunedoara",
+   "league": "Liga I",
+   "country": "Romania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-18 21:00",
+   "kickoff_utc": "2026-12-18 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "mb_ft_92",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
   }
  ]
 }

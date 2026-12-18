@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-17 23:29",
- "count": 9,
+ "updated_utc": "2026-12-18 00:14",
+ "count": 8,
  "matches": [
   {
    "id": 902744177,
@@ -106,27 +106,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902859406,
-   "home": "Gor Mahia",
-   "away": "Ulinzi Stars",
-   "league": "KPL",
-   "country": "Kenya",
-   "sport": "football",
-   "kickoff_eat": "2026-12-17 19:00",
-   "kickoff_utc": "2026-12-17 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "mb_h1_8",
     "over_under_2_5"
    ]
   },

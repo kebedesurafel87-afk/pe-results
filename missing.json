@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-18 17:46",
- "count": 12,
+ "updated_utc": "2026-12-18 18:01",
+ "count": 9,
  "matches": [
-  {
-   "id": 902744177,
-   "home": "Arges Pitesti",
-   "away": "CS U Craiova",
-   "league": "Liga I",
-   "country": "Romania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-14 21:00",
-   "kickoff_utc": "2026-12-14 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
   {
    "id": 5779927869,
    "home": "Semien Shewa Debre Birhan",
@@ -205,49 +188,6 @@
     "double_chance",
     "over_under_1_5",
     "pb_cor_ou_8_5"
-   ]
-  },
-  {
-   "id": 902866856,
-   "home": "True Democracy FC",
-   "away": "Inter Allies",
-   "league": "1st Division",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 18:00",
-   "kickoff_utc": "2026-12-18 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902866855,
-   "home": "Nsuopun Fidelity FC",
-   "away": "Elmina Sharks",
-   "league": "1st Division",
-   "country": "Ghana",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 18:00",
-   "kickoff_utc": "2026-12-18 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_0_5",
-    "over_under_1_5"
    ]
   }
  ]

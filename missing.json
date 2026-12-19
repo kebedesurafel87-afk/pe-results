@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 21:35",
- "count": 54,
+ "updated_utc": "2026-12-19 21:50",
+ "count": 53,
  "matches": [
   {
    "id": 5779927869,
@@ -1635,24 +1635,6 @@
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "0-2"
-  },
-  {
-   "id": 902868654,
-   "home": "Unipomezia",
-   "away": "Sarnese",
-   "league": "Serie D",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 22:00",
-   "kickoff_utc": "2026-12-19 19:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
   }
  ]
 }

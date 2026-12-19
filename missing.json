@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 14:19",
- "count": 8,
+ "updated_utc": "2026-12-19 14:34",
+ "count": 11,
  "matches": [
   {
    "id": 5779927869,
@@ -137,8 +137,7 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
-    "handicap_hcp_0_2"
+    "both_teams_to_score"
    ]
   },
   {
@@ -157,6 +156,103 @@
    "markets": [
     "1x2"
    ]
+  },
+  {
+   "id": 902837892,
+   "home": "Wolfsburg",
+   "away": "Arminia Bielefeld",
+   "league": "2 Bundesliga",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 15:00",
+   "kickoff_utc": "2026-12-19 12:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_1_0",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_t1_4_5"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902837890,
+   "home": "St. Pauli",
+   "away": "Hertha BSC",
+   "league": "2 Bundesliga",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 15:00",
+   "kickoff_utc": "2026-12-19 12:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_to_win_either_half",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "over_under_2_5",
+    "pb_cor_ou_10",
+    "pbx_1x2_10m",
+    "pbx_ou_0_15_0_5"
+   ],
+   "stored_ft": "1-4"
+  },
+  {
+   "id": 902837891,
+   "home": "Karlsruher SC",
+   "away": "Dynamo Dresden",
+   "league": "2 Bundesliga",
+   "country": "Germany",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 15:00",
+   "kickoff_utc": "2026-12-19 12:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_to_win_either_half",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t2_3_5"
+   ],
+   "stored_ft": "3-4"
   }
  ]
 }

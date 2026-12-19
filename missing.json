@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 07:03",
- "count": 5,
+ "updated_utc": "2026-12-19 07:33",
+ "count": 3,
  "matches": [
   {
    "id": 5779927869,
@@ -20,43 +20,6 @@
    ]
   },
   {
-   "id": 902859482,
-   "home": "Rasi Salai United U21",
-   "away": "Kasetsart U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-17 11:30",
-   "kickoff_utc": "2026-12-17 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902859408,
-   "home": "JS Djijel U20",
-   "away": "AS Khroub U20",
-   "league": "Algeria U20 Cup",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-17 17:00",
-   "kickoff_utc": "2026-12-17 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902853016,
    "home": "Excelsior 31",
    "away": "NEC",
@@ -70,7 +33,6 @@
     "corners"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "3_way_over_under_1_5",
     "handicap_hcp_4_0",
@@ -79,24 +41,25 @@
    "stored_ft": "2-3"
   },
   {
-   "id": 902852982,
-   "home": "Telecom Egypt",
-   "away": "Delta United",
-   "league": "2nd Division A",
-   "country": "Egypt",
+   "id": 902842765,
+   "home": "Nagoya Grampus",
+   "away": "Sanfrecce Hiroshima",
+   "league": "J1 League",
+   "country": "Japan",
    "sport": "football",
-   "kickoff_eat": "2026-12-18 15:30",
-   "kickoff_utc": "2026-12-18 12:30",
+   "kickoff_eat": "2026-12-19 08:00",
+   "kickoff_utc": "2026-12-19 05:00",
    "status": "result_saved_parts_missing",
    "needs": [
-    "ht"
+    "corners"
    ],
    "markets": [
-    "1st_half_3_way",
+    "1x2",
+    "competitor2_total_0_5",
     "dc",
-    "over_under_1_5"
+    "pb_cor_ou_9_5"
    ],
-   "stored_ft": "1-1"
+   "stored_ft": "0-4"
   }
  ]
 }

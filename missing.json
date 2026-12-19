@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 21:50",
- "count": 53,
+ "updated_utc": "2026-12-19 22:20",
+ "count": 52,
  "matches": [
   {
    "id": 5779927869,
@@ -113,31 +113,6 @@
    ]
   },
   {
-   "id": 902871523,
-   "home": "Ethiopia Nigd Bank",
-   "away": "Hadiya Hossana",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 15:30",
-   "kickoff_utc": "2026-12-19 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_tsg_t1"
-   ]
-  },
-  {
    "id": 902793965,
    "home": "Brentford",
    "away": "Newcastle",
@@ -154,19 +129,16 @@
     "1st_half_3_way",
     "1st_half_competitor1_over_under_1_5",
     "1st_half_competitor2_over_under_0_5",
-    "1st_half_correct_score",
     "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1st_half_over_under_2",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_competitor1_over_under_0_5",
     "2nd_half_double_chance",
     "2nd_half_handicap_hcp_0_2",
     "2nd_half_over_under_0_5",
     "2nd_half_over_under_1_5",
-    "2nd_half_over_under_2",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
@@ -178,13 +150,11 @@
     "double_chance",
     "double_chance_both_teams_to_score",
     "double_chance_over_under_2_5",
-    "handicap_hcp_0_1",
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "handicap_hcp_0_4",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "ou25",
     "ou35",
     "over_under_2_5",
     "over_under_3_5",
@@ -193,7 +163,6 @@
     "over_under_6_5",
     "over_under_both_teams_to_score_2_5",
     "pb_cor_1x2",
-    "pb_cor_ou_10_25",
     "pb_cor_ou_9_75",
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t1_6_5",
@@ -221,6 +190,31 @@
    "stored_ft": "1-4"
   },
   {
+   "id": 902871523,
+   "home": "Ethiopia Nigd Bank",
+   "away": "Hadiya Hossana",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 15:30",
+   "kickoff_utc": "2026-12-19 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_tsg_t1"
+   ]
+  },
+  {
    "id": 902800979,
    "home": "Sevilla",
    "away": "Racing Santander",
@@ -234,7 +228,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
@@ -244,7 +237,6 @@
     "1x2",
     "3_way",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
@@ -254,7 +246,6 @@
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
     "over_under_6_5",
@@ -264,7 +255,6 @@
     "pb_cor_ou_t2_3",
     "pb_cor_ou_t2_4",
     "pbx_1x2_15m",
-    "pbx_fls_ou_26_5",
     "pbx_fls_ou_h1_10_5"
    ],
    "stored_ft": "4-0"
@@ -285,10 +275,7 @@
    "markets": [
     "1st_half_over_under_0_5",
     "1x2",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "pbx_weh"
+    "dc"
    ],
    "stored_ft": "1-1"
   },
@@ -361,29 +348,6 @@
    ]
   },
   {
-   "id": 902715773,
-   "home": "Benevento",
-   "away": "Pisa",
-   "league": "Serie B",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 17:00",
-   "kickoff_utc": "2026-12-19 14:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_competitor2_over_under_0_5",
-    "btts",
-    "dc",
-    "over_under_0_5",
-    "over_under_1_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "4-1"
-  },
-  {
    "id": 902800988,
    "home": "Sassuolo",
    "away": "Parma",
@@ -397,8 +361,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_1x2_both_teams_to_score",
-    "1st_half_3_way",
     "1st_half_both_teams_to_score",
     "1st_half_competitor2_over_under_0_5",
     "1st_half_double_chance",
@@ -410,16 +372,12 @@
     "1x2",
     "2nd_half_over_under_0_5",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_0_2",
     "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
-    "ou15",
     "ou25",
     "over_under_0_5",
     "over_under_1_5",
@@ -462,6 +420,29 @@
    "stored_ft": "2-0"
   },
   {
+   "id": 902715773,
+   "home": "Benevento",
+   "away": "Pisa",
+   "league": "Serie B",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 17:00",
+   "kickoff_utc": "2026-12-19 14:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_competitor2_over_under_0_5",
+    "btts",
+    "dc",
+    "over_under_0_5",
+    "over_under_1_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "4-1"
+  },
+  {
    "id": 902715774,
    "home": "Carrarese",
    "away": "Avellino",
@@ -476,7 +457,6 @@
    ],
    "markets": [
     "1st_half_over_under_2",
-    "1x2",
     "dc",
     "over_under_1_5"
    ],
@@ -525,7 +505,6 @@
     "1st_half_over_under_1_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_over_under_2_5",
     "3_way",
     "both_teams_to_score",
     "btts",
@@ -537,12 +516,10 @@
     "competitor2_total_1_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
     "double_chance_over_under_4_5",
     "handicap_hcp_0_3",
     "handicap_hcp_0_4",
     "handicap_hcp_1_0",
-    "highest_scoring_half",
     "mb_shots_on_target_ft_1",
     "over_under_2_5",
     "over_under_3_5",
@@ -558,7 +535,6 @@
     "pb_cor_ou_t2_h2_1_5",
     "pb_y_1x2",
     "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
     "pb_y_ou_3_5",
     "pb_y_ou_4_5",
     "pb_y_ou_h2_2_5",
@@ -592,7 +568,6 @@
     "1st_half_handicap_hcp_0_2",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
-    "1st_half_over_under_2",
     "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_over_under_0_5",
@@ -640,7 +615,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_1x2_both_teams_to_score",
     "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
@@ -648,7 +622,6 @@
     "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_over_under_0_5",
-    "2nd_half_over_under_2",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
@@ -657,11 +630,8 @@
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
     "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
     "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
     "mb_shots_on_target_ft_17",
     "ou25",
     "over_under_2_5",
@@ -676,7 +646,6 @@
     "pb_y_iou_t1_1_5",
     "pbx_1x2_10m",
     "pbx_fls_ou_24_5",
-    "pbx_oe_e_cor_oe_e",
     "pbx_weh",
     "pbx_y_1x2_h1"
    ],
@@ -725,7 +694,6 @@
     "handicap_hcp_2_0",
     "over_under_1_5",
     "over_under_2_5",
-    "pbx_dc_h2",
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "0-1"
@@ -747,7 +715,6 @@
     "1st_half_3_way",
     "1st_half_both_teams_to_score",
     "1st_half_competitor2_over_under_0_5",
-    "1st_half_correct_score",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_0_2",
@@ -775,12 +742,10 @@
     "double_chance_over_under_1_5",
     "double_chance_over_under_4_5",
     "draw_no_bet",
-    "handicap_hcp_0_1",
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "handicap_hcp_0_4",
     "handicap_hcp_1_0",
-    "ou25",
     "ou35",
     "over_under_2_5",
     "over_under_3_5",
@@ -799,7 +764,6 @@
     "pb_cor_ou_t1_h2_3_5",
     "pb_cor_ou_t2_2_5",
     "pb_y_1x2",
-    "pb_y_dc",
     "pb_y_iou_t2_1_5",
     "pb_y_ou_2_5",
     "pb_y_ou_3",
@@ -818,7 +782,6 @@
     "pbx_gm_75_90",
     "pbx_iou_t1_h1_0_5",
     "pbx_iou_t1_h2_0_5",
-    "pbx_oe_o_cor_oe_o",
     "pbx_ou_0_10_0_5",
     "pbx_weh",
     "pbx_y_dc_h1"
@@ -865,7 +828,6 @@
     "1x2",
     "both_teams_to_score",
     "btts",
-    "competitor1_over_under_0_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
@@ -894,11 +856,8 @@
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_2_5",
     "1x2",
-    "btts",
     "competitor1_over_under_0_5",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_1x2"
+    "dc"
    ],
    "stored_ft": "1-0"
   },
@@ -917,8 +876,6 @@
    ],
    "markets": [
     "1st_half_over_under_2_5",
-    "both_teams_to_score",
-    "btts",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
@@ -1003,26 +960,20 @@
     "1st_half_over_under_1_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_over_under_2",
-    "3_way",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "over_under_0_5",
     "over_under_1_5",
     "over_under_3_5",
     "over_under_4_5",
     "over_under_5_5",
-    "pb_cor_dc",
     "pb_cor_ou_9_25",
     "pb_cor_ou_9_5",
     "pb_cor_ou_t1_h1_1_5",
@@ -1031,7 +982,6 @@
     "pb_y_iou_t1_1_5",
     "pbx_1x2_15m",
     "pbx_fls_ou_24_5",
-    "pbx_fls_ou_26_5",
     "pbx_fls_ou_h1_11_5",
     "pbx_gm_60_75",
     "pbx_y_dc_h2"
@@ -1185,23 +1135,6 @@
    ]
   },
   {
-   "id": 902854450,
-   "home": "Coruxo",
-   "away": "Basconia",
-   "league": "Segunda Division RFEF. Group 1",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 19:00",
-   "kickoff_utc": "2026-12-19 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
    "id": 902840727,
    "home": "Cercle Brugge",
    "away": "Zulte Waregem",
@@ -1226,14 +1159,10 @@
     "competitor1_over_under_0_5",
     "competitor2_total_0_5",
     "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
     "handicap_hcp_2_0",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
-    "pb_cor_ou_3w_12",
-    "pb_y_iou_t2_1_5",
     "pbx_1x2_10m",
     "pbx_iou_t2_h2_0_5",
     "pbx_ou_0_15_0_5"
@@ -1256,17 +1185,13 @@
    "markets": [
     "1st_half_double_chance",
     "1x2",
-    "3_way",
     "both_teams_to_score",
-    "btts",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
     "double_chance",
     "handicap_hcp_0_1",
     "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
-    "highest_scoring_half",
     "pbx_1x2_10m",
     "pbx_weh_t2"
    ],
@@ -1291,7 +1216,6 @@
     "btts",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
     "over_under_2_5"
    ],
    "stored_ft": "3-1"
@@ -1310,7 +1234,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_1x2_both_teams_to_score",
     "1st_half_3_way",
     "1st_half_both_teams_to_score",
     "1st_half_double_chance",
@@ -1320,7 +1243,6 @@
     "1st_half_over_under_1_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_over_under_2",
     "2nd_half_over_under_3",
     "3_way_both_teams_to_score",
     "both_halves_over_total_1_5",
@@ -1337,12 +1259,10 @@
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "mb_ft_2",
-    "over_under_0_5",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
     "pb_cor_1x2",
-    "pb_cor_dc",
     "pb_cor_ou_10_25",
     "pb_cor_ou_9_75",
     "pb_cor_ou_t1_4",
@@ -1350,11 +1270,7 @@
     "pb_cor_ou_t1_5",
     "pb_cor_ou_t2_4_5",
     "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
     "pbx_1x2_10m",
-    "pbx_dc_15m",
-    "pbx_fls_ou_26_5",
-    "pbx_fls_ou_27_5",
     "pbx_fls_ou_28_5",
     "pbx_fls_ou_h1_11_5",
     "pbx_gm_0_15",
@@ -1389,7 +1305,6 @@
     "1x2",
     "2nd_half_handicap_hcp_0_2",
     "2nd_half_over_under_0_5",
-    "3_way",
     "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
@@ -1412,7 +1327,6 @@
     "handicap_hcp_0_4",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "highest_scoring_half",
     "mb_shots_on_target_ft_1",
     "ou25",
     "ou35",
@@ -1440,7 +1354,6 @@
     "pb_cor_ou_t2_h2_2_5",
     "pb_y_iou_t1_1_5",
     "pb_y_iou_t1_2_5",
-    "pb_y_iou_t2_2",
     "pb_y_iou_t2_2_5",
     "pb_y_iou_t2_3",
     "pb_y_ou_3_5",
@@ -1448,9 +1361,6 @@
     "pbx_1x2_10m",
     "pbx_btst1d_h1",
     "pbx_ch_1_cor_1",
-    "pbx_fls_ou_24_5",
-    "pbx_fls_ou_26_5",
-    "pbx_fls_ou_27_5",
     "pbx_fls_ou_t2_10_5",
     "pbx_fls_ou_t2_11_5",
     "pbx_gm_0_15",
@@ -1482,7 +1392,6 @@
     "1st_half_over_under_1_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_over_under_2",
     "2nd_half_over_under_2_5",
     "both_teams_to_score",
     "btts",
@@ -1495,12 +1404,9 @@
     "handicap_hcp_2_0",
     "over_under_2_5",
     "over_under_3_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_t1_3_5",
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t2_4_5",
-    "pb_y_iou_t1_1_5",
     "pbx_1x2_10m",
     "pbx_iou_t2_h1_0_5"
    ],
@@ -1526,7 +1432,6 @@
     "1st_half_over_under_2_5",
     "1x2",
     "both_teams_to_score",
-    "competitor2_total_2_5",
     "dc",
     "handicap_hcp_0_2",
     "handicap_hcp_2_0",
@@ -1536,34 +1441,10 @@
     "over_under_4_5",
     "over_under_5_5",
     "pb_cor_ou_8_75",
-    "pb_cor_ou_t2_h2_0_5",
-    "pb_y_iou_t2_1_5",
     "pbx_1x2_10m",
     "pbx_ou_0_15_0_5"
    ],
    "stored_ft": "0-1"
-  },
-  {
-   "id": 902875565,
-   "home": "St Patrick",
-   "away": "Gudja United",
-   "league": "Malta. FA Trophy",
-   "country": "Malta",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 21:00",
-   "kickoff_utc": "2026-12-19 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
   },
   {
    "id": 902799230,
@@ -1603,7 +1484,6 @@
     "corners"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "dc",
     "double_chance",
@@ -1629,12 +1509,56 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
     "over_under_3_5",
     "pb_cor_1x2",
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "0-2"
+  },
+  {
+   "id": 902846033,
+   "home": "Basel",
+   "away": "FC Zurich",
+   "league": "Super League",
+   "country": "Switzerland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 22:30",
+   "kickoff_utc": "2026-12-19 19:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "highest_scoring_half",
+    "over_under_2_5",
+    "pb_cor_1x2_h2",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_11_5",
+    "pb_cor_ou_h1_5_5",
+    "pb_cor_ou_t1_6_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_cor_ou_t2_h2_2_5",
+    "pb_y_iou_t1_1_5",
+    "pbx_iou_t1_h1_0_5",
+    "pbx_ou_0_15_0_5"
+   ],
+   "stored_ft": "1-0"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 14:34",
- "count": 11,
+ "updated_utc": "2026-12-19 14:49",
+ "count": 10,
  "matches": [
   {
    "id": 5779927869,
@@ -186,42 +186,6 @@
     "pb_cor_ou_t1_4_5"
    ],
    "stored_ft": "1-1"
-  },
-  {
-   "id": 902837890,
-   "home": "St. Pauli",
-   "away": "Hertha BSC",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 15:00",
-   "kickoff_utc": "2026-12-19 12:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_3_5",
-    "competitor2_to_win_either_half",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "over_under_2_5",
-    "pb_cor_ou_10",
-    "pbx_1x2_10m",
-    "pbx_ou_0_15_0_5"
-   ],
-   "stored_ft": "1-4"
   },
   {
    "id": 902837891,

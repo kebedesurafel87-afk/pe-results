@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 20:20",
- "count": 50,
+ "updated_utc": "2026-12-19 20:35",
+ "count": 54,
  "matches": [
   {
    "id": 5779927869,
@@ -254,7 +254,6 @@
     "dc",
     "double_chance",
     "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
     "over_under_1_5",
@@ -688,7 +687,6 @@
     "pbx_1x2_10m",
     "pbx_fls_ou_24_5",
     "pbx_oe_e_cor_oe_e",
-    "pbx_ou_0_10_0_5",
     "pbx_weh",
     "pbx_y_1x2_h1"
    ],
@@ -824,7 +822,6 @@
     "pbx_fls_ou_24_5",
     "pbx_fls_ou_25_5",
     "pbx_fls_ou_h1_10_5",
-    "pbx_fls_ou_h1_12_5",
     "pbx_fls_ou_t2_10_5",
     "pbx_fls_ou_t2_12_5",
     "pbx_fls_ou_t2_h1_5_5",
@@ -1016,7 +1013,6 @@
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
-    "1st_half_over_under_2",
     "1st_half_over_under_2_5",
     "1x2",
     "2nd_half_over_under_2",
@@ -1149,25 +1145,6 @@
    "stored_ft": "2-0"
   },
   {
-   "id": 902879002,
-   "home": "Cantoria 2017",
-   "away": "UD San Pedro",
-   "league": "Tercera Div. RFEF Group 9",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 19:00",
-   "kickoff_utc": "2026-12-19 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
    "id": 902856883,
    "home": "AmaZulu",
    "away": "Kruger United",
@@ -1188,10 +1165,10 @@
    ]
   },
   {
-   "id": 902854450,
-   "home": "Coruxo",
-   "away": "Basconia",
-   "league": "Segunda Division RFEF. Group 1",
+   "id": 902879002,
+   "home": "Cantoria 2017",
+   "away": "UD San Pedro",
+   "league": "Tercera Div. RFEF Group 9",
    "country": "Spain",
    "sport": "football",
    "kickoff_eat": "2026-12-19 19:00",
@@ -1201,8 +1178,7 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "btts"
+    "over_under_1_5"
    ]
   },
   {
@@ -1237,6 +1213,23 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 902854450,
+   "home": "Coruxo",
+   "away": "Basconia",
+   "league": "Segunda Division RFEF. Group 1",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 19:00",
+   "kickoff_utc": "2026-12-19 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score"
    ]
   },
   {
@@ -1311,7 +1304,6 @@
     "over_under_2_5",
     "pbx_1x2_10m",
     "pbx_rbts",
-    "pbx_weh",
     "pbx_weh_t2"
    ],
    "stored_ft": "1-2"
@@ -1333,7 +1325,6 @@
     "1st_half_over_under_2_5",
     "both_teams_to_score",
     "btts",
-    "competitor1_over_under_1_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
@@ -1432,7 +1423,6 @@
     "pbx_fls_ou_24_5",
     "pbx_fls_ou_26_5",
     "pbx_fls_ou_27_5",
-    "pbx_fls_ou_h1_13_5",
     "pbx_fls_ou_t2_10_5",
     "pbx_fls_ou_t2_11_5",
     "pbx_gm_0_15",
@@ -1490,7 +1480,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
-    "over_under_5_5",
     "pb_cor_1x2",
     "pb_cor_dc",
     "pb_cor_ou_10_25",
@@ -1537,7 +1526,6 @@
     "dc",
     "double_chance",
     "handicap_hcp_0_1",
-    "over_under_1_5",
     "over_under_4_5",
     "pbx_1x2_10m",
     "pbx_rbts"
@@ -1579,7 +1567,6 @@
     "over_under_3_5",
     "over_under_both_teams_to_score_2_5",
     "pb_cor_ou_10_5",
-    "pb_cor_ou_3w_11",
     "pb_cor_ou_t1_3_5",
     "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t2_4_5",
@@ -1588,6 +1575,112 @@
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "1-2"
+  },
+  {
+   "id": 902845976,
+   "home": "FC Alverca",
+   "away": "Gil Vicente",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 21:00",
+   "kickoff_utc": "2026-12-19 18:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_cor_ou_8_75",
+    "pb_cor_ou_t2_h2_0_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_oe",
+    "pbx_1x2_10m",
+    "pbx_ou_0_15_0_5"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902875565,
+   "home": "St Patrick",
+   "away": "Gudja United",
+   "league": "Malta. FA Trophy",
+   "country": "Malta",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 21:00",
+   "kickoff_utc": "2026-12-19 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "dc"
+   ]
+  },
+  {
+   "id": 902879683,
+   "home": "Fluminense RJ U20",
+   "away": "Cerro Porteno U20",
+   "league": "Copa Xerem U20",
+   "country": "Brazil",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 21:00",
+   "kickoff_utc": "2026-12-19 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902799230,
+   "home": "AE Kifisias",
+   "away": "Atromitos Athinon",
+   "league": "Superleague",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 21:00",
+   "kickoff_utc": "2026-12-19 18:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "over_under_2_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 18:35",
- "count": 54,
+ "updated_utc": "2026-12-19 18:50",
+ "count": 49,
  "matches": [
   {
    "id": 5779927869,
@@ -76,23 +76,6 @@
    ]
   },
   {
-   "id": 902873488,
-   "home": "Luyando Foundation (w)",
-   "away": "National Assembly FC (W)",
-   "league": "Zambia League Women",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 13:00",
-   "kickoff_utc": "2026-12-19 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902873969,
    "home": "Nakhon Si United",
    "away": "Phetchaburi",
@@ -133,58 +116,6 @@
    ]
   },
   {
-   "id": 902837892,
-   "home": "Wolfsburg",
-   "away": "Arminia Bielefeld",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 15:00",
-   "kickoff_utc": "2026-12-19 12:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "dc",
-    "double_chance",
-    "ou25"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902837891,
-   "home": "Karlsruher SC",
-   "away": "Dynamo Dresden",
-   "league": "2 Bundesliga",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 15:00",
-   "kickoff_utc": "2026-12-19 12:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "handicap_hcp_2_0",
-    "ou25",
-    "over_under_2_5"
-   ],
-   "stored_ft": "3-4"
-  },
-  {
    "id": 902793965,
    "home": "Brentford",
    "away": "Newcastle",
@@ -204,7 +135,6 @@
     "1st_half_competitor2_over_under_0_5",
     "1st_half_correct_score",
     "1st_half_double_chance",
-    "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1st_half_over_under_2",
@@ -249,7 +179,6 @@
     "over_under_6_5",
     "over_under_both_teams_to_score_2_5",
     "pb_cor_1x2",
-    "pb_cor_1x2_h1",
     "pb_cor_ou_10",
     "pb_cor_ou_10_25",
     "pb_cor_ou_9_75",
@@ -338,7 +267,6 @@
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
@@ -401,7 +329,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
     "competitor1_over_under_0_5",
@@ -413,32 +340,6 @@
     "pbx_weh"
    ],
    "stored_ft": "1-1"
-  },
-  {
-   "id": 902842806,
-   "home": "CE Sabadell",
-   "away": "Las Palmas",
-   "league": "Segunda Division",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 16:00",
-   "kickoff_utc": "2026-12-19 13:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_ou_t2_2_5",
-    "pbx_ou_0_15_0_5"
-   ],
-   "stored_ft": "2-1"
   },
   {
    "id": 902877592,
@@ -665,7 +566,6 @@
     "1st_half_over_under_2",
     "1x2",
     "both_teams_to_score",
-    "competitor2_total_0_5",
     "dc",
     "over_under_1_5",
     "pb_y_iou_t1_1_5"
@@ -1172,30 +1072,6 @@
    "stored_ft": "2-2"
   },
   {
-   "id": 902792770,
-   "home": "Motherwell",
-   "away": "Dundee",
-   "league": "Scotland Premiership",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance"
-   ],
-   "stored_ft": "2-0"
-  },
-  {
    "id": 902792673,
    "home": "Dundee United",
    "away": "Kilmarnock",
@@ -1209,7 +1085,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_2_5",
     "1x2",
@@ -1236,12 +1111,10 @@
     "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_handicap_hcp_0_2",
     "1st_half_over_under_2_5",
     "both_teams_to_score",
     "btts",
-    "competitor1_over_under_3_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
@@ -1373,7 +1246,6 @@
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
     "mb_shots_on_target_ft_1",
     "mb_shots_on_target_ft_17",
     "over_under_0_5",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 04:32",
- "count": 10,
+ "updated_utc": "2026-12-19 06:33",
+ "count": 11,
  "matches": [
   {
    "id": 5779927869,
@@ -200,6 +200,25 @@
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "3-1"
+  },
+  {
+   "id": 902759858,
+   "home": "Wellington Phoenix",
+   "away": "Auckland FC",
+   "league": "A-League",
+   "country": "Australia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 07:00",
+   "kickoff_utc": "2026-12-19 04:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "pb_cor_ou_10_5"
+   ]
   }
  ]
 }

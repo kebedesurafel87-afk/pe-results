@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19 22:35",
+ "updated_utc": "2026-12-19 22:51",
  "count": 48,
  "matches": [
   {
@@ -160,7 +160,6 @@
     "pb_cor_1x2",
     "pb_cor_ou_9_75",
     "pb_cor_ou_t1_6_5",
-    "pb_cor_ou_t1_h2_1_5",
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_4_5",
     "pb_y_iou_t1_1_5",
@@ -169,7 +168,6 @@
     "pb_y_ou_h1_1_5",
     "pbx_dc_h2",
     "pbx_fls_ou_23_5",
-    "pbx_fls_ou_h2_10_5",
     "pbx_fls_ou_t2_10_5",
     "pbx_gm_0_15",
     "pbx_ou_0_15_0_5",
@@ -219,7 +217,6 @@
    "markets": [
     "1st_half_both_teams_to_score",
     "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
     "1st_half_handicap_hcp_0_2",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
@@ -344,11 +341,9 @@
     "double_chance",
     "over_under_0_5",
     "over_under_1_5",
-    "pb_cor_1x2_h1",
     "pb_cor_ou_t1_5",
     "pb_cor_ou_t1_h2_1_5",
     "pb_y_iou_t1_1_5",
-    "pb_y_ou_3_5",
     "pb_y_ou_4_5",
     "pbx_fls_ou_t2_h1_5_5",
     "pbx_gm_0_15",
@@ -469,14 +464,12 @@
     "competitor1_over_under_3_5",
     "competitor1_over_under_4_5",
     "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "double_chance_over_under_4_5",
     "handicap_hcp_0_3",
     "handicap_hcp_0_4",
     "handicap_hcp_1_0",
-    "mb_shots_on_target_ft_1",
     "over_under_3_5",
     "over_under_4_5",
     "over_under_5_5",
@@ -488,12 +481,10 @@
     "pb_cor_ou_t2_4",
     "pb_cor_ou_t2_4_5",
     "pb_cor_ou_t2_h2_1_5",
-    "pb_y_1x2",
     "pb_y_iou_t1_1_5",
     "pb_y_ou_4_5",
     "pb_y_ou_h2_2_5",
     "pbx_ch_2_cor_o_10_5",
-    "pbx_fls_ou_t2_9_5",
     "pbx_fls_ou_t2_h1_4_5",
     "pbx_rbts",
     "pbx_y_iou_t1_h2_1_5"
@@ -525,13 +516,11 @@
     "2nd_half_over_under_0_5",
     "both_teams_to_score",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
     "competitor1_over_under_3_5",
     "competitor1_over_under_4_5",
     "dc",
     "double_chance",
     "handicap_hcp_2_0",
-    "mb_shots_on_target_ft_17",
     "ou25",
     "over_under_1_5",
     "over_under_2_5",
@@ -539,7 +528,6 @@
     "over_under_5_5",
     "pb_cor_1x2",
     "pb_cor_ou_9_75",
-    "pb_cor_ou_t1_5",
     "pbx_y_iou_t1_h2_1_5"
    ],
    "stored_ft": "3-2"
@@ -574,9 +562,7 @@
     "double_chance",
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
-    "mb_shots_on_target_ft_17",
     "over_under_3_5",
-    "pb_cor_1x2_h2",
     "pb_cor_ou_t1_h2_1_5",
     "pb_cor_ou_t2_3_5",
     "pb_y_iou_t1_1_5",
@@ -656,28 +642,23 @@
     "pb_cor_ou_10_25",
     "pb_cor_ou_9_5",
     "pb_cor_ou_9_75",
-    "pb_cor_ou_t1_5_5",
     "pb_cor_ou_t1_7_5",
     "pb_cor_ou_t1_h1_3_5",
     "pb_cor_ou_t2_2_5",
-    "pb_y_1x2",
     "pb_y_iou_t2_1_5",
     "pb_y_ou_2_5",
-    "pb_y_ou_3",
     "pb_y_ou_3_25",
     "pb_y_ou_3_5",
     "pb_y_ou_h1_1_5",
     "pbx_1x2_10m",
     "pbx_ch_1_cor_1",
-    "pbx_fls_ou_t2_10_5",
     "pbx_fls_ou_t2_12_5",
     "pbx_fls_ou_t2_h1_5_5",
     "pbx_gm_0_15",
     "pbx_gm_75_90",
     "pbx_iou_t1_h2_0_5",
     "pbx_ou_0_10_0_5",
-    "pbx_weh",
-    "pbx_y_dc_h1"
+    "pbx_weh"
    ],
    "stored_ft": "1-1"
   },
@@ -878,14 +859,11 @@
     "over_under_3_5",
     "over_under_4_5",
     "over_under_5_5",
-    "pb_cor_ou_9_5",
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_4",
     "pb_y_iou_t1_1_5",
     "pbx_1x2_15m",
-    "pbx_fls_ou_24_5",
-    "pbx_gm_60_75",
-    "pbx_y_dc_h2"
+    "pbx_gm_60_75"
    ],
    "stored_ft": "0-2"
   },
@@ -1052,7 +1030,6 @@
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "both_teams_to_score",
-    "btts",
     "dc",
     "handicap_hcp_2_0",
     "over_under_2_5",
@@ -1062,26 +1039,6 @@
     "pbx_ou_0_15_0_5"
    ],
    "stored_ft": "3-3"
-  },
-  {
-   "id": 902852989,
-   "home": "Maccabi Netanya",
-   "away": "Beitar Jerusalem",
-   "league": "Premier League",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 20:30",
-   "kickoff_utc": "2026-12-19 17:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_2_5",
-    "both_teams_to_score",
-    "btts"
-   ],
-   "stored_ft": "3-1"
   },
   {
    "id": 902800981,
@@ -1125,7 +1082,6 @@
     "pb_cor_1x2",
     "pb_cor_ou_10_25",
     "pb_cor_ou_t1_4",
-    "pb_cor_ou_t1_4_5",
     "pb_cor_ou_t2_4_5",
     "pb_y_iou_t1_1_5",
     "pbx_1x2_10m",
@@ -1189,7 +1145,6 @@
     "over_under_5_5",
     "over_under_6_5",
     "pb_cor_1x2",
-    "pb_cor_1x2_h2",
     "pb_cor_ou_10",
     "pb_cor_ou_10_5",
     "pb_cor_ou_3w_10",
@@ -1200,13 +1155,10 @@
     "pb_cor_ou_t2_4",
     "pb_cor_ou_t2_4_5",
     "pb_cor_ou_t2_h1_2_5",
-    "pb_cor_ou_t2_h2_1_5",
     "pb_cor_ou_t2_h2_2_5",
-    "pb_y_iou_t1_2_5",
     "pb_y_iou_t2_2_5",
     "pb_y_iou_t2_3",
     "pb_y_ou_3_5",
-    "pb_y_ou_4",
     "pbx_1x2_10m",
     "pbx_btst1d_h1",
     "pbx_fls_ou_t2_10_5",
@@ -1217,6 +1169,25 @@
     "pbx_y_iou_t1_h2_2_5"
    ],
    "stored_ft": "2-1"
+  },
+  {
+   "id": 902852989,
+   "home": "Maccabi Netanya",
+   "away": "Beitar Jerusalem",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 20:30",
+   "kickoff_utc": "2026-12-19 17:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_2_5",
+    "btts"
+   ],
+   "stored_ft": "3-1"
   },
   {
    "id": 902803556,
@@ -1275,7 +1246,6 @@
     "dc",
     "handicap_hcp_0_2",
     "handicap_hcp_2_0",
-    "ou25",
     "over_under_1_5",
     "over_under_3_5",
     "over_under_4_5",
@@ -1335,13 +1305,10 @@
     "dc",
     "double_chance",
     "over_under_2_5",
-    "pb_cor_1x2_h2",
-    "pb_cor_ou_10_5",
     "pb_cor_ou_11_5",
     "pb_cor_ou_h1_5_5",
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_h2_2_5",
-    "pb_y_iou_t1_1_5",
     "pbx_iou_t1_h1_0_5",
     "pbx_ou_0_15_0_5"
    ],

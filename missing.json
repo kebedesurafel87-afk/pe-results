@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 08:48",
- "count": 2,
+ "updated_utc": "2026-12-19 09:33",
+ "count": 3,
  "matches": [
   {
    "id": 5779927869,
@@ -38,7 +38,28 @@
     "handicap_hcp_4_0",
     "pb_cor_ou_t1_3_5"
    ],
-   "stored_ft": "2-3"
+   "stored_ft": "3-4"
+  },
+  {
+   "id": 902872548,
+   "home": "Ethiopia Nigd Bank (W)",
+   "away": "Tirunesh Dibaba Sports Academy (W)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 10:00",
+   "kickoff_utc": "2026-12-19 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "over_under_3_5",
+    "pbx_ou_h2_2_5"
+   ]
   }
  ]
 }

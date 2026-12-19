@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 15:34",
- "count": 19,
+ "updated_utc": "2026-12-19 15:49",
+ "count": 18,
  "matches": [
   {
    "id": 5779927869,
@@ -179,7 +179,6 @@
     "double_chance",
     "double_chance_both_teams_to_score",
     "ou25",
-    "over_under_2_5",
     "over_under_3_5",
     "pb_cor_ou_t1_4_5"
    ],
@@ -314,7 +313,6 @@
     "pbx_1x2_10m",
     "pbx_1x2_15m",
     "pbx_btst1",
-    "pbx_btst1d",
     "pbx_dc_h2",
     "pbx_fls_1x2_h2",
     "pbx_fls_oe",
@@ -504,43 +502,6 @@
     "double_chance",
     "over_under_2_5",
     "pbx_weh"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902763172,
-   "home": "İstanbul Basaksehir F.K.",
-   "away": "BB Erzurumspor",
-   "league": "Super Lig",
-   "country": "Turkey",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 16:00",
-   "kickoff_utc": "2026-12-19 13:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_1x2",
-    "pb_cor_dc",
-    "pb_cor_ou_t1_4_5",
-    "pb_rcard",
-    "pb_y_iou_t2_1_5",
-    "pbx_dc_75m",
-    "pbx_dc_h2"
    ],
    "stored_ft": "1-1"
   },

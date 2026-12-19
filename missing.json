@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 13:34",
- "count": 12,
+ "updated_utc": "2026-12-19 13:49",
+ "count": 8,
  "matches": [
   {
    "id": 5779927869,
@@ -123,62 +123,6 @@
    ]
   },
   {
-   "id": 902860495,
-   "home": "Soneja",
-   "away": "Levante II",
-   "league": "Tercera Div. RFEF Group 6",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 14:00",
-   "kickoff_utc": "2026-12-19 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou25"
-   ]
-  },
-  {
-   "id": 902873908,
-   "home": "Levante UD (W)",
-   "away": "Villarreal (W)",
-   "league": "Primera Federacion Women",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 14:00",
-   "kickoff_utc": "2026-12-19 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902874855,
-   "home": "1. FC Koln (W)",
-   "away": "VfB Stuttgart (W)",
-   "league": "Bundesliga Women",
-   "country": "Germany",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 14:00",
-   "kickoff_utc": "2026-12-19 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902873969,
    "home": "Nakhon Si United",
    "away": "Phetchaburi",
@@ -194,45 +138,24 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "dc",
     "handicap_hcp_0_2"
    ]
   },
   {
-   "id": 902873924,
-   "home": "Can Tho",
-   "away": "Hue FC",
-   "league": "V-League 2",
-   "country": "Vietnam",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 14:00",
-   "kickoff_utc": "2026-12-19 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902873910,
-   "home": "Athletic Bilbao B (W)",
-   "away": "Cacereno (W)",
-   "league": "Primera Federacion Women",
+   "id": 902860522,
+   "home": "Silva SD",
+   "away": "Montaneros",
+   "league": "Tercera Div. RFEF Group 1",
    "country": "Spain",
    "sport": "football",
-   "kickoff_eat": "2026-12-19 14:00",
-   "kickoff_utc": "2026-12-19 11:00",
+   "kickoff_eat": "2026-12-19 14:15",
+   "kickoff_utc": "2026-12-19 11:15",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "1x2",
-    "both_teams_to_score"
+    "1x2"
    ]
   }
  ]

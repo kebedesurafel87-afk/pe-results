@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 18:05",
- "count": 51,
+ "updated_utc": "2026-12-19 18:20",
+ "count": 48,
  "matches": [
   {
    "id": 5779927869,
@@ -131,23 +131,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902860522,
-   "home": "Silva SD",
-   "away": "Montaneros",
-   "league": "Tercera Div. RFEF Group 1",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 14:15",
-   "kickoff_utc": "2026-12-19 11:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -535,23 +518,6 @@
    ],
    "markets": [
     "dc"
-   ]
-  },
-  {
-   "id": 902874820,
-   "home": "Cremonese U20",
-   "away": "Reggiana 1919 U19",
-   "league": "Primavera 2",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 16:30",
-   "kickoff_utc": "2026-12-19 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -1311,30 +1277,6 @@
    "stored_ft": "3-1"
   },
   {
-   "id": 902845163,
-   "home": "Debreceni VSC",
-   "away": "Paksi SE",
-   "league": "NB I",
-   "country": "Hungary",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_5_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "2-3"
-  },
-  {
    "id": 902792768,
    "home": "St Mirren",
    "away": "Falkirk",
@@ -1384,6 +1326,30 @@
     "over_under_0_5"
    ],
    "stored_ft": "0-5"
+  },
+  {
+   "id": 902845163,
+   "home": "Debreceni VSC",
+   "away": "Paksi SE",
+   "league": "NB I",
+   "country": "Hungary",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 18:00",
+   "kickoff_utc": "2026-12-19 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "over_under_5_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "2-3"
   },
   {
    "id": 902861254,
@@ -1529,7 +1495,6 @@
     "corners_h1"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
     "1st_half_competitor2_over_under_0_5",
     "1st_half_double_chance",
     "1st_half_handicap_hcp_0_1",
@@ -1567,7 +1532,6 @@
     "pb_cor_1x2",
     "pb_cor_1x2_h2",
     "pb_cor_ah_2_5",
-    "pb_cor_dc",
     "pb_cor_ou_9_25",
     "pb_cor_ou_9_5",
     "pb_cor_ou_t1_2_5",
@@ -1666,23 +1630,6 @@
    "markets": [
     "both_teams_to_score",
     "handicap_hcp_2_0"
-   ]
-  },
-  {
-   "id": 902874877,
-   "home": "Agboville",
-   "away": "Societe Omnisports",
-   "league": "League 1",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:30",
-   "kickoff_utc": "2026-12-19 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   }
  ]

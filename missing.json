@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-18 23:17",
- "count": 11,
+ "updated_utc": "2026-12-19 00:17",
+ "count": 10,
  "matches": [
   {
    "id": 5779927869,
@@ -202,28 +202,6 @@
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "3-1"
-  },
-  {
-   "id": 902860612,
-   "home": "Berkhamsted Town",
-   "away": "Malvern Town",
-   "league": "Southern Premier League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-18 22:45",
-   "kickoff_utc": "2026-12-18 19:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "btts",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_2_5"
-   ]
   }
  ]
 }

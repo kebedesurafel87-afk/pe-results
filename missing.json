@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 17:04",
- "count": 32,
+ "updated_utc": "2026-12-19 17:20",
+ "count": 33,
  "matches": [
   {
    "id": 5779927869,
@@ -35,7 +35,6 @@
    "markets": [
     "1x2",
     "3_way_over_under_1_5",
-    "handicap_hcp_4_0",
     "pb_cor_ou_t1_3_5"
    ],
    "stored_ft": "3-4"
@@ -176,7 +175,6 @@
     "competitor1_over_under_2_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
     "ou25",
     "pb_cor_ou_t1_4_5"
    ],
@@ -541,7 +539,6 @@
     "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc"
    ],
    "stored_ft": "3-1"
@@ -1139,6 +1136,23 @@
     "pbx_y_iou_t1_h2_1_5"
    ],
    "stored_ft": "3-2"
+  },
+  {
+   "id": 902878827,
+   "home": "Cultural Guarnizo",
+   "away": "CD Barquereno",
+   "league": "Tercera Div. RFEF Group 3",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 17:45",
+   "kickoff_utc": "2026-12-19 14:45",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
   }
  ]
 }

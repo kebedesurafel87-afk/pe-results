@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 19:20",
- "count": 49,
+ "updated_utc": "2026-12-19 19:35",
+ "count": 48,
  "matches": [
   {
    "id": 5779927869,
@@ -147,13 +147,11 @@
     "2nd_half_over_under_1_5",
     "2nd_half_over_under_2",
     "2nd_half_over_under_2_5",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
-    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "competitor2_total_2_5",
@@ -161,7 +159,6 @@
     "double_chance",
     "double_chance_both_teams_to_score",
     "double_chance_match_1st_half_both_teams_score",
-    "double_chance_over_under_1_5",
     "double_chance_over_under_2_5",
     "handicap_hcp_0_1",
     "handicap_hcp_0_2",
@@ -215,8 +212,7 @@
     "pbx_ou_0_15_0_5",
     "pbx_rbts",
     "pbx_tgbts_2_5",
-    "pbx_weh",
-    "pbx_weh_t1"
+    "pbx_weh"
    ],
    "stored_ft": "1-4"
   },
@@ -279,7 +275,6 @@
     "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
     "competitor1_over_under_3_5",
-    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
     "dc",
@@ -336,7 +331,6 @@
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "over_under_2_5",
     "pbx_weh"
    ],
    "stored_ft": "1-1"
@@ -479,7 +473,6 @@
     "2nd_half_over_under_0_5",
     "2nd_half_over_under_1_5",
     "3_way",
-    "3_way_over_under_1_5",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
@@ -523,9 +516,7 @@
     "pbx_fls_ou_t2_h1_5_5",
     "pbx_gm_0_15",
     "pbx_ou_0_15_0_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh",
-    "pbx_weh_t2"
+    "pbx_weh"
    ],
    "stored_ft": "4-1"
   },
@@ -588,7 +579,6 @@
     "1x2",
     "both_teams_to_score",
     "competitor2_total_0_5",
-    "dc",
     "double_chance"
    ],
    "stored_ft": "2-2"
@@ -631,7 +621,6 @@
     "competitor1_over_under_4_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
-    "competitor2_total_2_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
@@ -642,7 +631,6 @@
     "handicap_hcp_1_0",
     "highest_scoring_half",
     "mb_shots_on_target_ft_1",
-    "odd_even",
     "over_under_2_5",
     "over_under_3_5",
     "over_under_4_5",
@@ -660,7 +648,6 @@
     "pb_cor_ou_t2_3_5",
     "pb_cor_ou_t2_4",
     "pb_cor_ou_t2_4_5",
-    "pb_cor_ou_t2_h1_0_5",
     "pb_cor_ou_t2_h2_1_5",
     "pb_y_1x2",
     "pb_y_iou_t1_1_5",
@@ -740,7 +727,6 @@
     "pb_cor_ou_t2_4",
     "pb_cor_ou_t2_h2_1_5",
     "pb_y_iou_t1_1_5",
-    "pb_y_iou_t2_1_5",
     "pb_y_ou_h1_0_5",
     "pbx_1x2_10m",
     "pbx_ch_1_cor_o_10_5",
@@ -790,7 +776,6 @@
     "competitor1_over_under_4_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
-    "competitor2_total_2_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
@@ -873,7 +858,6 @@
     "2nd_half_over_under_1_5",
     "3_way",
     "3_way_both_teams_to_score",
-    "both_halves_over_total_1_5",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
@@ -882,7 +866,6 @@
     "competitor1_over_under_3_5",
     "competitor1_to_win_both_halves",
     "competitor1_to_win_either_half",
-    "competitor2_to_win_either_half",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
@@ -895,7 +878,6 @@
     "handicap_hcp_0_4",
     "handicap_hcp_0_5",
     "handicap_hcp_1_0",
-    "odd_even",
     "ou25",
     "ou35",
     "over_under_2_5",
@@ -917,7 +899,6 @@
     "pb_cor_ou_t1_h2_3_5",
     "pb_cor_ou_t2_2_5",
     "pb_cor_ou_t2_3_5",
-    "pb_cor_ou_t2_4_5",
     "pb_y_1x2",
     "pb_y_dc",
     "pb_y_iou_t2_1_5",
@@ -948,7 +929,6 @@
     "pbx_oe_o_cor_oe_o",
     "pbx_ou_0_10_0_5",
     "pbx_rbts",
-    "pbx_tgbts_2_5",
     "pbx_weh",
     "pbx_y_dc_h1"
    ],
@@ -983,7 +963,6 @@
     "handicap_hcp_2_0",
     "over_under_1_5",
     "over_under_3_5",
-    "over_under_4_5",
     "pb_cor_ou_h1_5_25",
     "pb_cor_ou_t1_4_5",
     "pbx_dc_15m",
@@ -1017,31 +996,9 @@
     "handicap_hcp_2_0",
     "over_under_1_5",
     "over_under_2_5",
-    "pbx_bts_h2",
     "pbx_dc_h2",
     "pbx_iou_t1_h1_0_5",
     "pbx_iou_t2_h1_0_5"
-   ],
-   "stored_ft": "0-1"
-  },
-  {
-   "id": 902838575,
-   "home": "Airdrieonians",
-   "away": "Ross County",
-   "league": "League One",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "dc",
-    "over_under_2_5"
    ],
    "stored_ft": "0-1"
   },
@@ -1067,32 +1024,6 @@
     "double_chance"
    ],
    "stored_ft": "2-2"
-  },
-  {
-   "id": 902792673,
-   "home": "Dundee United",
-   "away": "Kilmarnock",
-   "league": "Scotland Premiership",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "over_under_2_5",
-    "pb_cor_1x2"
-   ],
-   "stored_ft": "1-0"
   },
   {
    "id": 902792768,
@@ -1123,6 +1054,32 @@
    "stored_ft": "2-2"
   },
   {
+   "id": 902792673,
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "league": "Scotland Premiership",
+   "country": "Scotland",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 18:00",
+   "kickoff_utc": "2026-12-19 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "over_under_2_5",
+    "pb_cor_1x2"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
    "id": 902838570,
    "home": "Kelty Hearts",
    "away": "Clyde",
@@ -1143,29 +1100,6 @@
    "stored_ft": "0-5"
   },
   {
-   "id": 902845163,
-   "home": "Debreceni VSC",
-   "away": "Paksi SE",
-   "league": "NB I",
-   "country": "Hungary",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_5_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "2-3"
-  },
-  {
    "id": 902852987,
    "home": "FCV Dender EH",
    "away": "AS Eupen",
@@ -1183,6 +1117,28 @@
     "both_teams_to_score"
    ],
    "stored_ft": "3-1"
+  },
+  {
+   "id": 902845163,
+   "home": "Debreceni VSC",
+   "away": "Paksi SE",
+   "league": "NB I",
+   "country": "Hungary",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 18:00",
+   "kickoff_utc": "2026-12-19 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "dc",
+    "over_under_5_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "2-3"
   },
   {
    "id": 902861254,
@@ -1231,14 +1187,11 @@
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
-    "competitor1_over_under_3_5",
     "competitor2_total_0_5",
     "competitor2_total_1_5",
-    "competitor2_total_2_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
-    "double_chance_over_under_1_5",
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
@@ -1288,8 +1241,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc"
+    "1x2"
    ]
   },
   {
@@ -1364,28 +1316,9 @@
    ],
    "markets": [
     "1st_half_double_chance",
-    "1st_half_over_under_1_5",
     "1x2"
    ],
    "stored_ft": "2-0"
-  },
-  {
-   "id": 902877590,
-   "home": "Saint-Etienne U19",
-   "away": "Beziers U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:30",
-   "kickoff_utc": "2026-12-19 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "handicap_hcp_2_0"
-   ]
   },
   {
    "id": 902879002,
@@ -1499,20 +1432,39 @@
    ]
   },
   {
-   "id": 902879727,
-   "home": "CD Derio",
-   "away": "SD Erandio",
+   "id": 902879728,
+   "home": "Eibar III",
+   "away": "Amurrio",
    "league": "Tercera Div. RFEF Group 4",
    "country": "Spain",
    "sport": "football",
-   "kickoff_eat": "2026-12-19 19:30",
-   "kickoff_utc": "2026-12-19 16:30",
+   "kickoff_eat": "2026-12-19 20:00",
+   "kickoff_utc": "2026-12-19 17:00",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "1x2"
+    "1x2",
+    "dc",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902879726,
+   "home": "Alcudia",
+   "away": "CE Andratx",
+   "league": "Tercera Div. RFEF Group 11",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 20:00",
+   "kickoff_utc": "2026-12-19 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "btts"
    ]
   }
  ]

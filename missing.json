@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 18:50",
- "count": 49,
+ "updated_utc": "2026-12-19 19:05",
+ "count": 50,
  "matches": [
   {
    "id": 5779927869,
@@ -447,7 +447,6 @@
     "dc",
     "over_under_0_5",
     "over_under_1_5",
-    "pb_y_iou_t1_1_5",
     "pbx_weh"
    ],
    "stored_ft": "4-1"
@@ -567,8 +566,7 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "over_under_1_5",
-    "pb_y_iou_t1_1_5"
+    "over_under_1_5"
    ],
    "stored_ft": "1-1"
   },
@@ -1517,6 +1515,23 @@
    "markets": [
     "both_teams_to_score",
     "btts"
+   ]
+  },
+  {
+   "id": 902879727,
+   "home": "CD Derio",
+   "away": "SD Erandio",
+   "league": "Tercera Div. RFEF Group 4",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 19:30",
+   "kickoff_utc": "2026-12-19 16:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

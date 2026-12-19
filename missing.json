@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 07:33",
- "count": 3,
+ "updated_utc": "2026-12-19 07:48",
+ "count": 2,
  "matches": [
   {
    "id": 5779927869,
@@ -39,27 +39,6 @@
     "pb_cor_ou_t1_3_5"
    ],
    "stored_ft": "2-3"
-  },
-  {
-   "id": 902842765,
-   "home": "Nagoya Grampus",
-   "away": "Sanfrecce Hiroshima",
-   "league": "J1 League",
-   "country": "Japan",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 08:00",
-   "kickoff_utc": "2026-12-19 05:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "pb_cor_ou_9_5"
-   ],
-   "stored_ft": "0-4"
   }
  ]
 }

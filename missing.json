@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 11:18",
- "count": 5,
+ "updated_utc": "2026-12-19 12:34",
+ "count": 7,
  "matches": [
   {
    "id": 5779927869,
@@ -95,6 +95,42 @@
     "ft"
    ],
    "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 902877591,
+   "home": "Lyon U19",
+   "away": "Metz U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 13:00",
+   "kickoff_utc": "2026-12-19 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902873488,
+   "home": "Luyando Foundation (w)",
+   "away": "National Assembly FC (W)",
+   "league": "Zambia League Women",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 13:00",
+   "kickoff_utc": "2026-12-19 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
     "dc"
    ]
   }

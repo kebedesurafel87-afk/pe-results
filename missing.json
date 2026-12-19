@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 15:49",
- "count": 18,
+ "updated_utc": "2026-12-19 16:04",
+ "count": 25,
  "matches": [
   {
    "id": 5779927869,
@@ -574,6 +574,129 @@
    "markets": [
     "dc",
     "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902877589,
+   "home": "Dijon U19",
+   "away": "Pontarlier U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902874820,
+   "home": "Cremonese U20",
+   "away": "Reggiana 1919 U19",
+   "league": "Primavera 2",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "ou25",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902877595,
+   "home": "Guingamp U19",
+   "away": "Stade Poitevin U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902869110,
+   "home": "Bari U19",
+   "away": "Frosinone U20",
+   "league": "Primavera 2",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902877592,
+   "home": "Stade Laval U19",
+   "away": "Beaucouze U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902877593,
+   "home": "Versailles U19",
+   "away": "USL Dunkerque U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 902877594,
+   "home": "Stade de Reims U19",
+   "away": "Paris U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-19 16:30",
+   "kickoff_utc": "2026-12-19 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 19:05",
- "count": 50,
+ "updated_utc": "2026-12-19 19:20",
+ "count": 49,
  "matches": [
   {
    "id": 5779927869,
@@ -795,7 +795,6 @@
     "double_chance",
     "double_chance_both_teams_to_score",
     "draw_no_bet",
-    "handicap_hcp_0_4",
     "handicap_hcp_2_0",
     "mb_shots_on_target_ft_17",
     "ou25",
@@ -1460,7 +1459,6 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
     "pbx_oe_t2"
    ]
   },
@@ -1480,23 +1478,6 @@
    "markets": [
     "1x2",
     "pbx_oe_t1"
-   ]
-  },
-  {
-   "id": 902878958,
-   "home": "Santanyi",
-   "away": "Inter Ibiza",
-   "league": "Tercera Div. RFEF Group 11",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 19:00",
-   "kickoff_utc": "2026-12-19 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
    ]
   },
   {

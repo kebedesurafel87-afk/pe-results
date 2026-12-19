@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 06:48",
- "count": 6,
+ "updated_utc": "2026-12-19 07:03",
+ "count": 5,
  "matches": [
   {
    "id": 5779927869,
@@ -18,24 +18,6 @@
    "markets": [
     "dc"
    ]
-  },
-  {
-   "id": 902855531,
-   "home": "Atromitos (W)",
-   "away": "Asteras Tripolis (W)",
-   "league": "Greece Cup Women",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 19:00",
-   "kickoff_utc": "2026-12-16 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way"
-   ],
-   "stored_ft": "1-5"
   },
   {
    "id": 902859482,

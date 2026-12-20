@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 13:37",
- "count": 13,
+ "updated_utc": "2026-12-20 13:52",
+ "count": 10,
  "matches": [
   {
    "id": 902871525,
@@ -69,7 +69,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "double_chance",
     "over_under_1_5"
    ]
   },
@@ -130,25 +129,6 @@
    ]
   },
   {
-   "id": 902854433,
-   "home": "RSD Alcala",
-   "away": "Real Valladolid II",
-   "league": "Segunda Division RFEF. Group 5",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:00",
-   "kickoff_utc": "2026-12-20 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
    "id": 902860552,
    "home": "Cayon",
    "away": "Naval Reinosa",
@@ -167,23 +147,6 @@
    ]
   },
   {
-   "id": 902881969,
-   "home": "Huesca B",
-   "away": "Real Zaragoza II",
-   "league": "Tercera Div. RFEF Group 17",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:00",
-   "kickoff_utc": "2026-12-20 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902860556,
    "home": "Burgos Promesas",
    "away": "Unionistas de Salamanca CF B",
@@ -199,23 +162,6 @@
    "markets": [
     "1x2",
     "double_chance"
-   ]
-  },
-  {
-   "id": 902881472,
-   "home": "Mar Menor CF",
-   "away": "Cotillas CD",
-   "league": "Tercera Div. RFEF Group 13",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:00",
-   "kickoff_utc": "2026-12-20 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -238,22 +184,69 @@
    ]
   },
   {
-   "id": 902881427,
-   "home": "Kallithea U19",
-   "away": "Hellas Syrou U19",
-   "league": "Super League 2 U19",
-   "country": "Greece",
+   "id": 902803557,
+   "home": "NEC",
+   "away": "ADO Den Haag",
+   "league": "Eredivisie",
+   "country": "Netherlands",
    "sport": "football",
-   "kickoff_eat": "2026-12-20 14:00",
-   "kickoff_utc": "2026-12-20 11:00",
+   "kickoff_eat": "2026-12-20 14:15",
+   "kickoff_utc": "2026-12-20 11:15",
    "status": "no_result",
    "needs": [
-    "ft"
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
    ],
    "markets": [
+    "1st_half_1x2_over_under_1_5",
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_competitor1_over_under_0_5",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
-    "over_under_2_5"
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "double_chance_over_under_1_5",
+    "double_chance_over_under_2_5",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "over_under_3_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ah_3_5",
+    "pb_cor_ou_10",
+    "pb_cor_ou_10_25",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_7_5",
+    "pb_cor_ou_t1_h2_2_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_3_5",
+    "pbx_1x2_10m",
+    "pbx_dc_h2",
+    "pbx_ou_0_10_0_5",
+    "pbx_rtgnlo_t1_2_5",
+    "pbx_rtgnlu_t2_4_5",
+    "pbx_weh"
    ]
   }
  ]

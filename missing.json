@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 07:36",
- "count": 18,
+ "updated_utc": "2026-12-20 07:51",
+ "count": 10,
  "matches": [
   {
    "id": 902871525,
@@ -45,40 +45,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "pbx_tsg_t1"
-   ]
-  },
-  {
-   "id": 902877593,
-   "home": "Versailles U19",
-   "away": "USL Dunkerque U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 16:30",
-   "kickoff_utc": "2026-12-19 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
-   "id": 902877594,
-   "home": "Stade de Reims U19",
-   "away": "Paris U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 16:30",
-   "kickoff_utc": "2026-12-19 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   },
   {
@@ -178,131 +144,6 @@
     "1st_half_double_chance"
    ],
    "stored_ft": "3-1"
-  },
-  {
-   "id": 902855421,
-   "home": "Alcorcon AD",
-   "away": "Rayo Majadahonda",
-   "league": "Primera Division RFEF Group 2",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:30",
-   "kickoff_utc": "2026-12-19 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1x2",
-    "dc"
-   ],
-   "stored_ft": "4-0"
-  },
-  {
-   "id": 902875569,
-   "home": "Fgura United",
-   "away": "Kercem Ajax",
-   "league": "Malta. FA Trophy",
-   "country": "Malta",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:30",
-   "kickoff_utc": "2026-12-19 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance"
-   ],
-   "stored_ft": "1-4"
-  },
-  {
-   "id": 902874923,
-   "home": "Al Wakrah",
-   "away": "Al Khor",
-   "league": "Stars Cup",
-   "country": "Qatar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:30",
-   "kickoff_utc": "2026-12-19 15:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance"
-   ],
-   "stored_ft": "2-0"
-  },
-  {
-   "id": 902856883,
-   "home": "AmaZulu",
-   "away": "Kruger United",
-   "league": "Premier League",
-   "country": "South Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 19:00",
-   "kickoff_utc": "2026-12-19 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance"
-   ]
-  },
-  {
-   "id": 902852989,
-   "home": "Maccabi Netanya",
-   "away": "Beitar Jerusalem",
-   "league": "Premier League",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 20:30",
-   "kickoff_utc": "2026-12-19 17:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_2_5",
-    "btts"
-   ],
-   "stored_ft": "3-1"
-  },
-  {
-   "id": 902803556,
-   "home": "Fortuna Sittard",
-   "away": "Sparta Rotterdam",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 20:45",
-   "kickoff_utc": "2026-12-19 17:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "pb_cor_ou_t1_3_5",
-    "pbx_1x2_10m",
-    "pbx_iou_t2_h1_0_5"
-   ],
-   "stored_ft": "1-2"
   },
   {
    "id": 902846033,

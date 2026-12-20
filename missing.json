@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 11:07",
- "count": 6,
+ "updated_utc": "2026-12-20 11:37",
+ "count": 5,
  "matches": [
   {
    "id": 902871525,
@@ -96,23 +96,6 @@
     "both_teams_to_score",
     "double_chance",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902881437,
-   "home": "Chonburi Sports School (W)",
-   "away": "Chonburi FA (W)",
-   "league": "League Women",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 11:30",
-   "kickoff_utc": "2026-12-20 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 11:37",
- "count": 5,
+ "updated_utc": "2026-12-20 12:37",
+ "count": 8,
  "matches": [
   {
    "id": 902871525,
@@ -20,31 +20,6 @@
     "both_teams_to_score",
     "dc",
     "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902871523,
-   "home": "Ethiopia Nigd Bank",
-   "away": "Hadiya Hossana",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 15:30",
-   "kickoff_utc": "2026-12-19 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_tsg_t1"
    ]
   },
   {
@@ -112,6 +87,84 @@
     "ft"
    ],
    "markets": [
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902880545,
+   "home": "Krua-Napat Ubon",
+   "away": "Customs United",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 13:00",
+   "kickoff_utc": "2026-12-20 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902881375,
+   "home": "Luyando Foundation (w)",
+   "away": "National Assembly FC (W)",
+   "league": "Zambia League Women",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 13:00",
+   "kickoff_utc": "2026-12-20 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902881428,
+   "home": "AE Larissa U19",
+   "away": "Nestos Chrisoupolis U19",
+   "league": "Super League 2 U19",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 13:00",
+   "kickoff_utc": "2026-12-20 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902882051,
+   "home": "Villarreal B (W)",
+   "away": "Rojales (W)",
+   "league": "Tercera Federacion Women",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 13:00",
+   "kickoff_utc": "2026-12-20 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
     "over_under_2_5"
    ]
   }

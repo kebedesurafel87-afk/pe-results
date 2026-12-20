@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-19 23:21",
- "count": 48,
+ "updated_utc": "2026-12-20 00:06",
+ "count": 41,
  "matches": [
   {
    "id": 5779927869,
@@ -54,25 +54,6 @@
    "markets": [
     "over_under_3_5",
     "pbx_ou_h2_2_5"
-   ]
-  },
-  {
-   "id": 902873923,
-   "home": "DT.Long An",
-   "away": "B.Binh Duong",
-   "league": "V-League 2",
-   "country": "Vietnam",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 11:30",
-   "kickoff_utc": "2026-12-19 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "halftime_fulltime"
    ]
   },
   {
@@ -565,23 +546,6 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902878827,
-   "home": "Cultural Guarnizo",
-   "away": "CD Barquereno",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 17:45",
-   "kickoff_utc": "2026-12-19 14:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902793962,
    "home": "Bournemouth",
    "away": "Coventry City",
@@ -806,23 +770,6 @@
    "stored_ft": "2-2"
   },
   {
-   "id": 902861254,
-   "home": "Workington",
-   "away": "Curzon Ashton",
-   "league": "Northern Premier League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902800980,
    "home": "Valencia CF",
    "away": "RCD Espanyol",
@@ -855,40 +802,6 @@
     "pbx_gm_60_75"
    ],
    "stored_ft": "0-2"
-  },
-  {
-   "id": 902878961,
-   "home": "Selaya",
-   "away": "Solares",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:15",
-   "kickoff_utc": "2026-12-19 15:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902878960,
-   "home": "Torina",
-   "away": "Tropezon",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:15",
-   "kickoff_utc": "2026-12-19 15:15",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
   },
   {
    "id": 902855421,
@@ -964,40 +877,6 @@
    ],
    "markets": [
     "1st_half_double_chance"
-   ]
-  },
-  {
-   "id": 902874826,
-   "home": "Laredo",
-   "away": "SD Revilla",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 19:00",
-   "kickoff_utc": "2026-12-19 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902860551,
-   "home": "Bezana",
-   "away": "Castro",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 19:00",
-   "kickoff_utc": "2026-12-19 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {

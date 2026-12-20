@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 20:23",
- "count": 14,
+ "updated_utc": "2026-12-20 20:38",
+ "count": 16,
  "matches": [
   {
    "id": 902871525,
@@ -356,6 +356,63 @@
     "pbx_y_iou_t2_h2_0_5"
    ],
    "stored_ft": "2-2"
+  },
+  {
+   "id": 902845997,
+   "home": "Estrela Amadora",
+   "away": "CS Maritimo",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 21:00",
+   "kickoff_utc": "2026-12-20 18:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_2_0",
+    "ou35",
+    "over_under_1_5",
+    "over_under_3_5",
+    "pb_cor_ou_8_75",
+    "pb_cor_ou_t1_4",
+    "pb_cor_ou_t1_4_5",
+    "pb_y_iou_t2_2_5",
+    "pbx_weh",
+    "pbx_y_iou_t1_h2_0_5"
+   ],
+   "stored_ft": "1-1"
+  },
+  {
+   "id": 902880555,
+   "home": "Leader",
+   "away": "CO Bouafle",
+   "league": "League 2",
+   "country": "Ivory Coast",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 21:00",
+   "kickoff_utc": "2026-12-20 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou25",
+    "over_under_1_5"
+   ]
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 08:21",
- "count": 3,
+ "updated_utc": "2026-12-20 09:36",
+ "count": 4,
  "matches": [
   {
    "id": 902871525,
@@ -77,6 +77,25 @@
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "1-0"
+  },
+  {
+   "id": 902879695,
+   "home": "Ethio Electric (W)",
+   "away": "Lideta Sub City (w)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 10:00",
+   "kickoff_utc": "2026-12-20 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "over_under_3_5"
+   ]
   }
  ]
 }

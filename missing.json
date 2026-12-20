@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 07:51",
- "count": 10,
+ "updated_utc": "2026-12-20 08:06",
+ "count": 4,
  "matches": [
   {
    "id": 902871525,
@@ -48,104 +48,6 @@
    ]
   },
   {
-   "id": 902877595,
-   "home": "Guingamp U19",
-   "away": "Stade Poitevin U19",
-   "league": "League U19",
-   "country": "France",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 16:30",
-   "kickoff_utc": "2026-12-19 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902845987,
-   "home": "SK Beveren",
-   "away": "KV Mechelen",
-   "league": "First Division A",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "dc",
-    "handicap_hcp_2_0",
-    "over_under_1_5",
-    "pb_cor_ou_h1_5_25"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902792673,
-   "home": "Dundee United",
-   "away": "Kilmarnock",
-   "league": "Scotland Premiership",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "dc"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902792768,
-   "home": "St Mirren",
-   "away": "Falkirk",
-   "league": "Scotland Premiership",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_2_5",
-    "pbx_ou_0_15_0_5"
-   ],
-   "stored_ft": "2-2"
-  },
-  {
-   "id": 902852987,
-   "home": "FCV Dender EH",
-   "away": "AS Eupen",
-   "league": "First Division B",
-   "country": "Belgium",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 18:00",
-   "kickoff_utc": "2026-12-19 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance"
-   ],
-   "stored_ft": "3-1"
-  },
-  {
    "id": 902846033,
    "home": "Basel",
    "away": "FC Zurich",
@@ -172,8 +74,7 @@
     "over_under_2_5",
     "pb_cor_ou_11_5",
     "pb_cor_ou_h1_5_5",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_ou_0_15_0_5"
+    "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "1-0"
   },
@@ -192,23 +93,6 @@
    ],
    "markets": [
     "ou35"
-   ]
-  },
-  {
-   "id": 902879693,
-   "home": "Rangdajied United U21",
-   "away": "Classic Football Academy U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 08:00",
-   "kickoff_utc": "2026-12-20 05:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
    ]
   }
  ]

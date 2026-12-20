@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 00:06",
- "count": 41,
+ "updated_utc": "2026-12-20 01:06",
+ "count": 42,
  "matches": [
   {
    "id": 5779927869,
@@ -1172,6 +1172,25 @@
     "pbx_ou_0_15_0_5"
    ],
    "stored_ft": "1-0"
+  },
+  {
+   "id": 902844455,
+   "home": "Belgrano",
+   "away": "River Plate",
+   "league": "Super Cup",
+   "country": "Argentina",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 01:30",
+   "kickoff_utc": "2026-12-19 22:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_2_5"
+   ]
   }
  ]
 }

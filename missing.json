@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 15:53",
- "count": 15,
+ "updated_utc": "2026-12-20 16:08",
+ "count": 22,
  "matches": [
   {
    "id": 902871525,
@@ -241,7 +241,6 @@
     "pbx_dc_h2",
     "pbx_ou_0_10_0_5",
     "pbx_rtgnlo_t1_2_5",
-    "pbx_rtgnlu_t2_4_5",
     "pbx_weh"
    ],
    "stored_ft": "3-0"
@@ -275,11 +274,9 @@
    "kickoff_utc": "2026-12-20 12:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2"
    ]
   },
@@ -335,7 +332,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "over_under_1_5",
     "over_under_2_5"
    ]
   },
@@ -362,6 +358,251 @@
     "over_under_2_5"
    ],
    "stored_ft": "2-0"
+  },
+  {
+   "id": 902803590,
+   "home": "Feyenoord",
+   "away": "Twente",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_double_chance_both_teams_to_score",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_handicap_hcp_1_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_double_chance",
+    "2nd_half_handicap_hcp_1_0",
+    "2nd_half_over_under_0_5",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "double_chance_match_2nd_half_both_teams_score",
+    "double_chance_over_under_1_5",
+    "double_chance_over_under_2_5",
+    "double_chance_over_under_4_5",
+    "draw_no_bet",
+    "halftime_fulltime",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_10",
+    "pb_cor_ou_3w_11",
+    "pb_cor_ou_3w_9",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_9_75",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t1_h2_1_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pb_cor_ou_t2_h2_2_5",
+    "pb_rcard",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_3",
+    "pbx_1x2_10m",
+    "pbx_dc_60m",
+    "pbx_iou_t2_h2_1_5",
+    "pbx_rbts",
+    "pbx_rtgnlo_t1_2_5",
+    "pbx_rtgnlo_t2_3_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh",
+    "pbx_y_1x2_h1",
+    "pbx_y_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "1-4"
+  },
+  {
+   "id": 902803558,
+   "home": "Cambuur Leeuwarden",
+   "away": "Groningen",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "both_halves_over_total_1_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "competitor2_total_3_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_h2_4_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t1_h1_1_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_dc_15m",
+    "pbx_ou_0_10_0_5",
+    "pbx_rbts",
+    "pbx_rtgnlo_t1_h1_1_5",
+    "pbx_tgbts_2_5",
+    "pbx_y_1x2_h1"
+   ],
+   "stored_ft": "1-2"
+  },
+  {
+   "id": 902856888,
+   "home": "Stellenbosch FC",
+   "away": "Mamelodi Sundowns",
+   "league": "Premier League",
+   "country": "South Africa",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "3_way_over_under_4_5",
+    "competitor2_total_0_5",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902881383,
+   "home": "Parma (W)",
+   "away": "AC Milan (W)",
+   "league": "Italy Cup Women",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902861392,
+   "home": "Las Palmas III",
+   "away": "Marino",
+   "league": "Tercera Div. RFEF Group 12",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902868696,
+   "home": "Termoli Calcio",
+   "away": "San Nicolo",
+   "league": "Serie D",
+   "country": "Italy",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 902879691,
+   "home": "US Cap d'Ail U19",
+   "away": "Olympique Marseille U19",
+   "league": "League U19",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2026-12-20 16:30",
+   "kickoff_utc": "2026-12-20 13:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_2_5"
+   ]
   }
  ]
 }

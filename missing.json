@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 04:36",
- "count": 43,
+ "updated_utc": "2026-12-20 05:36",
+ "count": 42,
  "matches": [
   {
    "id": 5779927869,
@@ -37,24 +37,6 @@
     "pb_cor_ou_t1_3_5"
    ],
    "stored_ft": "3-4"
-  },
-  {
-   "id": 902872548,
-   "home": "Ethiopia Nigd Bank (W)",
-   "away": "Tirunesh Dibaba Sports Academy (W)",
-   "league": "Premier League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 10:00",
-   "kickoff_utc": "2026-12-19 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_3_5",
-    "pbx_ou_h2_2_5"
-   ]
   },
   {
    "id": 902871525,
@@ -459,7 +441,6 @@
     "pb_cor_ou_t2_h2_1_5",
     "pb_y_ou_4_5",
     "pb_y_ou_h2_2_5",
-    "pbx_ch_2_cor_o_10_5",
     "pbx_fls_ou_t2_h1_4_5",
     "pbx_rbts",
     "pbx_y_iou_t1_h2_1_5"
@@ -610,9 +591,7 @@
     "pbx_fls_ou_t2_12_5",
     "pbx_fls_ou_t2_h1_5_5",
     "pbx_gm_0_15",
-    "pbx_gm_75_90",
     "pbx_iou_t1_h2_0_5",
-    "pbx_ou_0_10_0_5",
     "pbx_weh"
    ],
    "stored_ft": "1-1"
@@ -950,7 +929,6 @@
     "handicap_hcp_0_3",
     "handicap_hcp_1_0",
     "handicap_hcp_2_0",
-    "mb_shots_on_target_ft_1",
     "ou25",
     "over_under_1_5",
     "over_under_2_5",

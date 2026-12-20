@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-20 05:36",
- "count": 42,
+ "updated_utc": "2026-12-20 06:06",
+ "count": 41,
  "matches": [
-  {
-   "id": 5779927869,
-   "home": "Semien Shewa Debre Birhan",
-   "away": "Melka Nono Kefleketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-16 09:00",
-   "kickoff_utc": "2026-12-16 06:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
   {
    "id": 902853016,
    "home": "Excelsior 31",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-20 23:24",
- "count": 16,
+ "updated_utc": "2026-12-21 00:09",
+ "count": 13,
  "matches": [
   {
    "id": 902871525,
@@ -86,24 +86,6 @@
    ]
   },
   {
-   "id": 902860552,
-   "home": "Cayon",
-   "away": "Naval Reinosa",
-   "league": "Tercera Div. RFEF Group 3",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:00",
-   "kickoff_utc": "2026-12-20 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
    "id": 902880546,
    "home": "Phichit United",
    "away": "FC Korat",
@@ -158,23 +140,6 @@
     "pb_cor_ou_t2_2_5"
    ],
    "stored_ft": "3-0"
-  },
-  {
-   "id": 902860503,
-   "home": "Constancia",
-   "away": "Formentera",
-   "league": "Tercera Div. RFEF Group 11",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:45",
-   "kickoff_utc": "2026-12-20 11:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
   },
   {
    "id": 902881433,
@@ -239,28 +204,6 @@
     "1x2",
     "both_teams_to_score",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902856888,
-   "home": "Stellenbosch FC",
-   "away": "Mamelodi Sundowns",
-   "league": "Premier League",
-   "country": "South Africa",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 16:30",
-   "kickoff_utc": "2026-12-20 13:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "competitor2_total_0_5",
-    "dc",
-    "over_under_1_5"
    ]
   },
   {

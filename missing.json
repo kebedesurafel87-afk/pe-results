@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 22:26",
- "count": 14,
+ "updated_utc": "2026-12-21 22:41",
+ "count": 13,
  "matches": [
   {
    "id": 902871525,
@@ -37,8 +37,6 @@
     "1st_half_double_chance",
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
     "pb_cor_ou_h1_5_5",
     "pbx_iou_t1_h1_0_5"
    ],
@@ -178,7 +176,6 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "odd_even",
     "over_under_2_5"
    ]
   },
@@ -197,75 +194,30 @@
     "corners_h1"
    ],
    "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
     "1st_half_over_under_1",
     "1x2",
     "2nd_half_over_under_2_5",
-    "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor2_total_0_5",
-    "competitor2_total_1_5",
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
     "handicap_hcp_0_1",
     "handicap_hcp_2_0",
-    "handicap_hcp_3_0",
     "ou15",
     "over_under_0_5",
     "over_under_1_5",
-    "over_under_2_5",
     "over_under_3_5",
     "over_under_4_5",
     "pb_cor_1x2",
-    "pb_cor_ou_9",
     "pb_cor_ou_9_5",
     "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_5",
-    "pb_cor_ou_t2_h1_2_5",
-    "pbx_weh"
+    "pb_cor_ou_t2_h1_2_5"
    ],
    "stored_ft": "1-1"
-  },
-  {
-   "id": 902798629,
-   "home": "CS U Craiova",
-   "away": "FC Otelul Galati",
-   "league": "Liga I",
-   "country": "Romania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-21 21:00",
-   "kickoff_utc": "2026-12-21 18:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "3_way_over_under_1_5",
-    "3_way_over_under_2_5",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
-    "mb_h1_15",
-    "ou15",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_rcard",
-    "pbx_rtg_2_5"
-   ],
-   "stored_ft": "6-0"
   },
   {
    "id": 902887933,
@@ -282,57 +234,13 @@
     "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
     "3_way",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
-    "over_under_1_5",
     "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902887281,
-   "home": "Newcastle United U21",
-   "away": "Bournemouth U21",
-   "league": "Premier League II",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-21 22:00",
-   "kickoff_utc": "2026-12-21 19:00",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "corners_h1",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "3_way_both_teams_to_score",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "ou35",
-    "over_under_3_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_dc",
-    "pb_cor_ou_t1_5_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh_t1"
    ]
   },
   {
@@ -347,7 +255,6 @@
    "status": "no_result",
    "needs": [
     "corners",
-    "corners_h1",
     "ft",
     "ht"
    ],
@@ -365,16 +272,48 @@
     "dc",
     "double_chance",
     "double_chance_both_teams_to_score",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
     "ou35",
     "over_under_3_5",
     "pb_cor_dc",
     "pb_cor_ou_10_5",
-    "pb_cor_ou_h1_4_5",
-    "pb_cor_ou_t2_5",
-    "pbx_rtgwu_t1_5_5",
     "pbx_tgbts_2_5"
+   ]
+  },
+  {
+   "id": 902887281,
+   "home": "Newcastle United U21",
+   "away": "Bournemouth U21",
+   "league": "Premier League II",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 22:00",
+   "kickoff_utc": "2026-12-21 19:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou35",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_dc",
+    "pbx_tgbts_2_5",
+    "pbx_weh_t1"
    ]
   }
  ]

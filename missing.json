@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21 15:10",
+ "updated_utc": "2026-12-21 15:25",
  "count": 11,
  "matches": [
   {
@@ -138,8 +138,7 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "over_under_3_5",
-    "pbx_iou_t2_h2_0_5"
+    "over_under_3_5"
    ]
   },
   {
@@ -164,40 +163,6 @@
     "ou35",
     "over_under_4_5"
    ]
-  },
-  {
-   "id": 902885302,
-   "home": "Ethiopia Nigd Bank",
-   "away": "Hadiya Hossana",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-21 15:30",
-   "kickoff_utc": "2026-12-21 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_odd_even",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "correct_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_1_0",
-    "over_under_1_5",
-    "pb_cor_ou_7_5",
-    "pbx_rtg_1_5",
-    "pbx_weh_t1",
-    "pbx_weh_t2"
-   ],
-   "stored_ft": "0-0"
   },
   {
    "id": 902886943,
@@ -250,6 +215,34 @@
     "over_under_1_5",
     "pbx_ou_h2_1_5"
    ]
+  },
+  {
+   "id": 902887908,
+   "home": "Sohar Club",
+   "away": "Al Nasr",
+   "league": "Professional League",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 15:50",
+   "kickoff_utc": "2026-12-21 12:50",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "pb_cor_ou_8_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "0-1"
   }
  ]
 }

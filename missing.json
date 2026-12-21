@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 14:55",
- "count": 9,
+ "updated_utc": "2026-12-21 15:10",
+ "count": 11,
  "matches": [
   {
    "id": 902871525,
@@ -17,7 +17,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "dc",
     "over_under_1_5"
    ]
@@ -100,8 +99,7 @@
     "ft"
    ],
    "markets": [
-    "dc",
-    "over_under_2_5"
+    "dc"
    ]
   },
   {
@@ -140,7 +138,6 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "over_under_2_5",
     "over_under_3_5",
     "pbx_iou_t2_h2_0_5"
    ]
@@ -160,7 +157,6 @@
    ],
    "markets": [
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "correct_score",
@@ -170,37 +166,89 @@
    ]
   },
   {
-   "id": 902887326,
-   "home": "Al Orouba",
-   "away": "Al Wehda Mecca",
-   "league": "1st Division",
-   "country": "Saudi Arabia",
+   "id": 902885302,
+   "home": "Ethiopia Nigd Bank",
+   "away": "Hadiya Hossana",
+   "league": "Premier League",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-21 15:25",
-   "kickoff_utc": "2026-12-21 12:25",
+   "kickoff_eat": "2026-12-21 15:30",
+   "kickoff_utc": "2026-12-21 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_odd_even",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "correct_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "pb_cor_ou_7_5",
+    "pbx_rtg_1_5",
+    "pbx_weh_t1",
+    "pbx_weh_t2"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902886943,
+   "home": "Lideta Sub City",
+   "away": "Mekelle 70 Enderta FC",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 15:30",
+   "kickoff_utc": "2026-12-21 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "correct_score",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_2_5"
+   ],
+   "stored_ft": "0-3"
+  },
+  {
+   "id": 902889613,
+   "home": "Batu Ketema",
+   "away": "Arba Minch",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 15:30",
+   "kickoff_utc": "2026-12-21 12:30",
    "status": "no_result",
    "needs": [
     "ft",
     "ht"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
+    "1st_half_3_way",
     "1x2",
-    "2nd_half_over_under_1_5",
+    "3_way",
     "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
-    "ou15",
-    "ou35",
+    "ou25",
     "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "over_under_both_teams_to_score_2_5"
+    "pbx_ou_h2_1_5"
    ]
   }
  ]

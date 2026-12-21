@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 15:25",
- "count": 11,
+ "updated_utc": "2026-12-21 15:40",
+ "count": 12,
  "matches": [
   {
    "id": 902871525,
@@ -86,23 +86,6 @@
    ]
   },
   {
-   "id": 902888064,
-   "home": "FC Madras U21",
-   "away": "Sreenidi Deccan U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-21 05:00",
-   "kickoff_utc": "2026-12-21 02:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902887085,
    "home": "Kirkos FC (W)",
    "away": "Ethiopian Sports Academy (W)",
@@ -116,8 +99,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc"
+    "1x2"
    ]
   },
   {
@@ -137,7 +119,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
     "over_under_3_5"
    ]
   },
@@ -157,7 +138,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "btts",
     "correct_score",
     "dc",
     "ou35",
@@ -185,7 +165,6 @@
     "correct_score",
     "dc",
     "double_chance",
-    "ou25",
     "over_under_2_5"
    ],
    "stored_ft": "0-3"
@@ -211,20 +190,86 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "ou25",
     "over_under_1_5",
     "pbx_ou_h2_1_5"
    ]
   },
   {
-   "id": 902887908,
-   "home": "Sohar Club",
-   "away": "Al Nasr",
-   "league": "Professional League",
-   "country": "Oman",
+   "id": 902871518,
+   "home": "Negelle Arsi",
+   "away": "Welwalo Adigrat",
+   "league": "Premier League",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-21 15:50",
-   "kickoff_utc": "2026-12-21 12:50",
+   "kickoff_eat": "2026-12-21 16:00",
+   "kickoff_utc": "2026-12-21 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_7_5",
+    "pbx_rtg_1_5",
+    "pbx_tsg_t1",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902888178,
+   "home": "Umm salal",
+   "away": "Al Shamal",
+   "league": "Stars Cup",
+   "country": "Qatar",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 16:00",
+   "kickoff_utc": "2026-12-21 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pbx_rtg_2_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902849220,
+   "home": "Pyrgos AFC",
+   "away": "Panthrakikos",
+   "league": "SuperLeague 2",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 16:00",
+   "kickoff_utc": "2026-12-21 13:00",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners"
@@ -234,15 +279,14 @@
     "1x2",
     "both_teams_to_score",
     "btts",
-    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
+    "handicap_hcp_0_2",
     "over_under_1_5",
-    "pb_cor_ou_8_5",
-    "pbx_weh"
+    "pb_cor_ou_8_5"
    ],
-   "stored_ft": "0-1"
+   "stored_ft": "1-1"
   }
  ]
 }

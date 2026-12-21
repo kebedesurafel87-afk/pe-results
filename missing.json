@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 17:25",
- "count": 8,
+ "updated_utc": "2026-12-21 17:40",
+ "count": 12,
  "matches": [
   {
    "id": 902871525,
@@ -167,6 +167,120 @@
     "over_under_2_5"
    ],
    "stored_ft": "0-3"
+  },
+  {
+   "id": 902887087,
+   "home": "Dormaa Unity SC",
+   "away": "Wamanafo Mighty Royals",
+   "league": "1st Division",
+   "country": "Ghana",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 18:00",
+   "kickoff_utc": "2026-12-21 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "ou15",
+    "over_under_1_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902889612,
+   "home": "Melka Nono",
+   "away": "Menge Belashangul",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 18:00",
+   "kickoff_utc": "2026-12-21 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "odd_even",
+    "over_under_2_5",
+    "pbx_ah_h1_0_5",
+    "pbx_dc_h2"
+   ]
+  },
+  {
+   "id": 902887878,
+   "home": "Fanja",
+   "away": "Sur",
+   "league": "Professional League",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 18:10",
+   "kickoff_utc": "2026-12-21 15:10",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_9",
+    "pbx_iou_t1_h1_0_5"
+   ]
+  },
+  {
+   "id": 902887909,
+   "home": "Al Shabab Sib",
+   "away": "Saham",
+   "league": "Professional League",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 18:10",
+   "kickoff_utc": "2026-12-21 15:10",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_ou_8",
+    "pb_cor_ou_8_5",
+    "pbx_weh"
+   ]
   }
  ]
 }

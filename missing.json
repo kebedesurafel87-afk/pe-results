@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 19:55",
- "count": 10,
+ "updated_utc": "2026-12-21 20:40",
+ "count": 11,
  "matches": [
   {
    "id": 902871525,
@@ -241,6 +241,49 @@
     "pbx_weh"
    ],
    "stored_ft": "1-1"
+  },
+  {
+   "id": 902798629,
+   "home": "CS U Craiova",
+   "away": "FC Otelul Galati",
+   "league": "Liga I",
+   "country": "Romania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 21:00",
+   "kickoff_utc": "2026-12-21 18:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_1_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "3_way_over_under_2_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "mb_h1_15",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_rcard",
+    "pbx_1x2_10m",
+    "pbx_dc_h2",
+    "pbx_rtg_2_5",
+    "pbx_rtgnlo_t1_1_5",
+    "pbx_rtgwo_t1_1_5"
+   ],
+   "stored_ft": "6-0"
   }
  ]
 }

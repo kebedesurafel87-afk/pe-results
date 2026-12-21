@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 21:56",
- "count": 14,
+ "updated_utc": "2026-12-21 22:11",
+ "count": 15,
  "matches": [
   {
    "id": 902871525,
@@ -332,7 +332,6 @@
     "handicap_hcp_0_1",
     "handicap_hcp_0_2",
     "handicap_hcp_2_0",
-    "odd_even",
     "ou35",
     "over_under_3_5",
     "over_under_4_5",
@@ -376,7 +375,6 @@
     "double_chance",
     "handicap_hcp_0_2",
     "handicap_hcp_2_0",
-    "odd_even",
     "ou35",
     "over_under_3_5",
     "over_under_both_teams_to_score_2_5",
@@ -386,6 +384,53 @@
     "pbx_tgbts_2_5",
     "pbx_weh_t1"
    ]
+  },
+  {
+   "id": 902848001,
+   "home": "Celta De Vigo B",
+   "away": "Eldense",
+   "league": "Segunda Division",
+   "country": "Spain",
+   "sport": "football",
+   "kickoff_eat": "2026-12-21 22:30",
+   "kickoff_utc": "2026-12-21 19:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_1_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_dc",
+    "pb_cor_ou_9_25",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_h1_4_5",
+    "pb_cor_ou_t1_4",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t2_4_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_y_iou_t2_3_5",
+    "pbx_dc_15m",
+    "pbx_y_1x2_h2",
+    "pbx_y_iou_t1_h1_0_5"
+   ],
+   "stored_ft": "1-3"
   }
  ]
 }

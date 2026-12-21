@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21 15:55",
+ "updated_utc": "2026-12-21 16:40",
  "count": 9,
  "matches": [
   {
@@ -186,7 +186,6 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "dc",
     "double_chance",

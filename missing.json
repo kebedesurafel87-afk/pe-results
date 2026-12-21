@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-21 04:39",
- "count": 14,
+ "updated_utc": "2026-12-21 06:39",
+ "count": 9,
  "matches": [
   {
    "id": 902871525,
@@ -47,116 +47,6 @@
     "pbx_iou_t1_h1_0_5"
    ],
    "stored_ft": "1-0"
-  },
-  {
-   "id": 902881436,
-   "home": "Royal Navy",
-   "away": "Roi Et United",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 11:30",
-   "kickoff_utc": "2026-12-20 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902880545,
-   "home": "Krua-Napat Ubon",
-   "away": "Customs United",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 13:00",
-   "kickoff_utc": "2026-12-20 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_2_5",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902880546,
-   "home": "Phichit United",
-   "away": "FC Korat",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:00",
-   "kickoff_utc": "2026-12-20 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902803557,
-   "home": "NEC",
-   "away": "ADO Den Haag",
-   "league": "Eredivisie",
-   "country": "Netherlands",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 14:15",
-   "kickoff_utc": "2026-12-20 11:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_competitor1_over_under_0_5",
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "2nd_half_competitor1_over_under_0_5",
-    "2nd_half_over_under_0_5",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "dc",
-    "double_chance",
-    "over_under_3_5",
-    "pb_cor_ah_3_5",
-    "pb_cor_ou_10",
-    "pb_cor_ou_t1_7_5",
-    "pb_cor_ou_t2_2_5"
-   ],
-   "stored_ft": "3-0"
-  },
-  {
-   "id": 902881433,
-   "home": "Queens Park (W)",
-   "away": "Renfrew (W)",
-   "league": "Premier League Women 2",
-   "country": "Scotland",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 15:00",
-   "kickoff_utc": "2026-12-20 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
   },
   {
    "id": 902871520,
@@ -276,7 +166,6 @@
     "corners"
    ],
    "markets": [
-    "1st_half_competitor1_over_under_0_5",
     "1x2",
     "dc",
     "pb_cor_ou_t2_3_5",

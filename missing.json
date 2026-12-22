@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 22:43",
- "count": 14,
+ "updated_utc": "2026-12-22 23:28",
+ "count": 15,
  "matches": [
   {
    "id": 902871525,
@@ -311,6 +311,66 @@
     "over_under_2_5",
     "over_under_3_5",
     "pbx_iou_t1_h1_0_5"
+   ]
+  },
+  {
+   "id": 902849007,
+   "home": "Sporting Lisbon",
+   "away": "Estoril Praia",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 23:45",
+   "kickoff_utc": "2026-12-22 20:45",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_correct_score",
+    "1st_half_draw_no_bet",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "2nd_half_over_under_1_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "3_way_over_under_2_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_4_5",
+    "competitor2_total_0_5",
+    "dc",
+    "halftime_fulltime",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "highest_scoring_half",
+    "ou25",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ah_4_5",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_t1_6_5",
+    "pb_cor_ou_t2_2_5",
+    "pb_cor_ou_t2_h1_0_5",
+    "pb_y_1x2",
+    "pbx_1x2_10m",
+    "pbx_dc_30m",
+    "pbx_fls_ou_22_5",
+    "pbx_fls_ou_t2_11_5",
+    "pbx_tgbts_2_5"
    ]
   }
  ]

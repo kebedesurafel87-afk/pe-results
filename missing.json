@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 00:11",
- "count": 11,
+ "updated_utc": "2026-12-22 00:26",
+ "count": 10,
  "matches": [
   {
    "id": 902871525,
@@ -98,26 +98,6 @@
    ]
   },
   {
-   "id": 902888062,
-   "home": "Bengaluru U21",
-   "away": "PFC Kerala U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-21 13:00",
-   "kickoff_utc": "2026-12-21 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "correct_score",
-    "ou35",
-    "over_under_4_5"
-   ]
-  },
-  {
    "id": 902887875,
    "home": "MO Bejaia U20",
    "away": "MC Alger U20",
@@ -132,9 +112,7 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_3_5"
+    "both_teams_to_score"
    ]
   },
   {
@@ -173,7 +151,6 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "dc",
     "double_chance",
     "over_under_2_5"
@@ -196,10 +173,8 @@
     "1x2",
     "both_teams_to_score",
     "btts",
-    "competitor1_over_under_0_5",
     "competitor2_total_0_5",
     "dc",
-    "double_chance_both_teams_to_score",
     "handicap_hcp_0_1",
     "handicap_hcp_2_0",
     "over_under_1_5",
@@ -219,9 +194,8 @@
    "sport": "football",
    "kickoff_eat": "2026-12-21 22:00",
    "kickoff_utc": "2026-12-21 19:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
@@ -231,7 +205,8 @@
     "dc",
     "double_chance",
     "over_under_2_5"
-   ]
+   ],
+   "stored_ft": "2-0"
   }
  ]
 }

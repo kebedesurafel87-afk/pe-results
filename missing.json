@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22 22:28",
+ "updated_utc": "2026-12-22 22:43",
  "count": 14,
  "matches": [
   {
@@ -108,8 +108,7 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ],
    "stored_ft": "1-1"
   },
@@ -193,7 +192,6 @@
     "dc",
     "double_chance",
     "over_under_2_5",
-    "pb_cor_ou_9_5",
     "pbx_bts_h2",
     "pbx_iou_t2_h1_0_5"
    ],
@@ -305,7 +303,6 @@
     "btts",
     "dc",
     "double_chance",
-    "handicap_hcp_0_1",
     "mb_ft_11412",
     "mb_h1_8",
     "mb_h2_17",

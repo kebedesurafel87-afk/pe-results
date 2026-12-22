@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 14:42",
- "count": 9,
+ "updated_utc": "2026-12-22 15:12",
+ "count": 10,
  "matches": [
   {
    "id": 902871525,
@@ -183,6 +183,28 @@
    "markets": [
     "1x2",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 5781455798,
+   "home": "Dessie Ketema",
+   "away": "Burayu",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 15:30",
+   "kickoff_utc": "2026-12-22 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou15",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5"
    ]
   }
  ]

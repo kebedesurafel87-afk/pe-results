@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 21:43",
- "count": 13,
+ "updated_utc": "2026-12-22 22:28",
+ "count": 14,
  "matches": [
   {
    "id": 902871525,
@@ -124,11 +124,9 @@
    "kickoff_utc": "2026-12-22 08:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -192,7 +190,6 @@
     "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "over_under_2_5",
@@ -221,7 +218,6 @@
     "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
     "mb_h1_17"
    ],
    "stored_ft": "3-2"
@@ -271,7 +267,6 @@
    ],
    "markets": [
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "dc",
@@ -280,15 +275,45 @@
     "handicap_hcp_2_0",
     "ou15",
     "ou25",
-    "ou35",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
     "pbx_1x2_10m",
-    "pbx_dc_15m",
-    "pbx_iou_t2_h2_0_5",
     "pbx_ou_h2_2_5",
     "pbx_tgbts_2_5"
+   ]
+  },
+  {
+   "id": 902892950,
+   "home": "Cheshunt",
+   "away": "Wingate & Finchley",
+   "league": "Isthmian League Cup",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 22:45",
+   "kickoff_utc": "2026-12-22 19:45",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "mb_ft_11412",
+    "mb_h1_8",
+    "mb_h2_17",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_iou_t1_h1_0_5"
    ]
   }
  ]

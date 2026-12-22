@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 07:56",
- "count": 5,
+ "updated_utc": "2026-12-22 10:42",
+ "count": 6,
  "matches": [
   {
    "id": 902871525,
@@ -97,6 +97,30 @@
     "1x2",
     "both_teams_to_score"
    ]
+  },
+  {
+   "id": 902892983,
+   "home": "Fasil Kenema (w)",
+   "away": "Addis Ababa Ketema (W)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 11:00",
+   "kickoff_utc": "2026-12-22 08:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "odd_even",
+    "over_under_1_5",
+    "over_under_2_5"
+   ],
+   "stored_ft": "1-1"
   }
  ]
 }

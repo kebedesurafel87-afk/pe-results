@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22 17:42",
+ "updated_utc": "2026-12-22 18:12",
  "count": 14,
  "matches": [
   {
@@ -182,32 +182,6 @@
    ]
   },
   {
-   "id": 902879736,
-   "home": "Tigres",
-   "away": "Indios Juarez",
-   "league": "Club Friendlies",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 17:00",
-   "kickoff_utc": "2026-12-22 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "mb_h1_17",
-    "over_under_3_5",
-    "pbx_dc_h2"
-   ]
-  },
-  {
    "id": 902890858,
    "home": "Santa Clara U23",
    "away": "Rio Ave U23",
@@ -233,10 +207,33 @@
     "over_under_3_5",
     "pb_cor_ou_9_5",
     "pbx_bts_h2",
-    "pbx_dc_h2",
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "1-0"
+  },
+  {
+   "id": 902879736,
+   "home": "Tigres",
+   "away": "Indios Juarez",
+   "league": "Club Friendlies",
+   "country": "World",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 17:00",
+   "kickoff_utc": "2026-12-22 14:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "mb_h1_17"
+   ]
   },
   {
    "id": 902890861,
@@ -247,18 +244,14 @@
    "sport": "football",
    "kickoff_eat": "2026-12-22 18:00",
    "kickoff_utc": "2026-12-22 15:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1x2",
-    "2nd_half_over_under_0_5",
     "both_teams_to_score",
     "btts",
     "dc",
@@ -266,14 +259,13 @@
     "draw_no_bet",
     "handicap_hcp_0_2",
     "handicap_hcp_1_0",
-    "handicap_hcp_2_0",
     "ou25",
     "over_under_2_5",
-    "over_under_3_5",
     "pb_cor_ou_9_5",
     "pbx_hsh",
     "pbx_iou_t2_h1_0_5"
-   ]
+   ],
+   "stored_ft": "4-3"
   },
   {
    "id": 902892222,
@@ -317,8 +309,7 @@
    ],
    "markets": [
     "1x2",
-    "dc",
-    "ou15"
+    "dc"
    ]
   }
  ]

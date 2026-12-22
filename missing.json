@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 17:12",
- "count": 11,
+ "updated_utc": "2026-12-22 17:42",
+ "count": 14,
  "matches": [
   {
    "id": 902871525,
@@ -114,7 +114,6 @@
    "markets": [
     "1st_half_3_way",
     "both_teams_to_score",
-    "dc",
     "over_under_1_5",
     "over_under_2_5"
    ],
@@ -199,7 +198,6 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "dc",
@@ -224,7 +222,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_over_under_0_5",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -235,12 +232,94 @@
     "over_under_2_5",
     "over_under_3_5",
     "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_h1_2",
     "pbx_bts_h2",
     "pbx_dc_h2",
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "1-0"
+  },
+  {
+   "id": 902890861,
+   "home": "Felgueiras 1932 U23",
+   "away": "Sporting Lisbon U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 18:00",
+   "kickoff_utc": "2026-12-22 15:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pbx_hsh",
+    "pbx_iou_t2_h1_0_5"
+   ]
+  },
+  {
+   "id": 902892222,
+   "home": "Yeka",
+   "away": "Yirga Chefe Bunna",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 18:00",
+   "kickoff_utc": "2026-12-22 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "pbx_dc_h2"
+   ]
+  },
+  {
+   "id": 5781453685,
+   "home": "Yeka",
+   "away": "Yirga Chefe Bunna",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 18:00",
+   "kickoff_utc": "2026-12-22 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "ou15"
+   ]
   }
  ]
 }

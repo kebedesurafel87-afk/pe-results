@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 20:13",
- "count": 12,
+ "updated_utc": "2026-12-22 20:43",
+ "count": 13,
  "matches": [
   {
    "id": 902871525,
@@ -201,7 +201,6 @@
     "btts",
     "dc",
     "double_chance",
-    "ou25",
     "over_under_2_5",
     "over_under_3_5",
     "pb_cor_ou_9_5",
@@ -265,6 +264,43 @@
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "4-3"
+  },
+  {
+   "id": 902854463,
+   "home": "Uniao Leiria",
+   "away": "Felgueiras 1932",
+   "league": "Segunda Division",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 21:00",
+   "kickoff_utc": "2026-12-22 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_2_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "handicap_hcp_2_0",
+    "ou15",
+    "ou25",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_1x2_10m",
+    "pbx_dc_15m",
+    "pbx_iou_t2_h2_0_5",
+    "pbx_ou_h2_2_5",
+    "pbx_tgbts_2_5"
+   ]
   }
  ]
 }

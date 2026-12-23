@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 20:01",
- "count": 25,
+ "updated_utc": "2026-12-23 20:16",
+ "count": 24,
  "matches": [
   {
    "id": 902879697,
@@ -414,7 +414,6 @@
     "1st_half_3_way",
     "1st_half_competitor2_over_under_0_5",
     "1st_half_double_chance",
-    "1st_half_over_under_0_5",
     "1x2",
     "3_way_both_teams_to_score",
     "both_teams_to_score",
@@ -424,9 +423,6 @@
     "competitor2_total_1_5",
     "dc",
     "double_chance",
-    "handicap_hcp_0_2",
-    "mb_fouls_ft_17",
-    "mb_h1_11412",
     "mb_shots_on_target_ft_17",
     "ou15",
     "over_under_0_5",
@@ -486,11 +482,9 @@
    "sport": "football",
    "kickoff_eat": "2026-12-23 20:30",
    "kickoff_utc": "2026-12-23 17:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "cards",
-    "ft",
-    "ht"
+    "cards"
    ],
    "markets": [
     "1st_half_3_way",
@@ -508,61 +502,21 @@
     "3_way_over_under_2_5",
     "both_teams_to_score",
     "btts",
-    "dc",
     "double_chance",
     "halftime_fulltime",
-    "halftime_fulltime_over_under_4_5",
     "handicap_hcp_0_1",
     "handicap_hcp_0_2",
-    "handicap_hcp_0_4",
     "mb_fouls_ft_17",
-    "mb_h1_11412",
     "mb_offsides_ft_17",
     "mb_shots_on_target_ft_17",
     "ou25",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "over_under_6_5",
     "pb_rcard",
     "pbx_dc_h2"
-   ]
-  },
-  {
-   "id": 902892158,
-   "home": "Vllaznia Shkoder",
-   "away": "Vora FK",
-   "league": "Kategoria Superiore",
-   "country": "Albania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 20:30",
-   "kickoff_utc": "2026-12-23 17:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
    ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_over_under_0_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "correct_score",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "handicap_hcp_0_2",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
+   "stored_ft": "7-0"
   },
   {
    "id": 902856882,

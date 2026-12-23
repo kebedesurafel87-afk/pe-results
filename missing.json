@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 14:45",
- "count": 22,
+ "updated_utc": "2026-12-23 15:00",
+ "count": 33,
  "matches": [
   {
    "id": 902846033,
@@ -484,6 +484,292 @@
     "over_under_3_5",
     "over_under_5_5",
     "pbx_tsg_t2_h2"
+   ]
+  },
+  {
+   "id": 902892951,
+   "home": "Al Najma",
+   "away": "Al Saqer",
+   "league": "1st Division",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:20",
+   "kickoff_utc": "2026-12-23 12:20",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_2_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902892952,
+   "home": "Al Jabalain",
+   "away": "Al Adala",
+   "league": "1st Division",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:25",
+   "kickoff_utc": "2026-12-23 12:25",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902898472,
+   "home": "Trikala",
+   "away": "Artaki",
+   "league": "Regional Cup",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902898474,
+   "home": "AS Sarakinos",
+   "away": "AO Karystos",
+   "league": "Regional Cup",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902898475,
+   "home": "Rethymniakos",
+   "away": "Panakrotiriakos",
+   "league": "Regional Cup",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902892203,
+   "home": "Crownity North District U22",
+   "away": "Lee Man U22",
+   "league": "Premier League U22",
+   "country": "Hong Kong",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902892154,
+   "home": "Partizani Tirana",
+   "away": "AF Elbasani",
+   "league": "Kategoria Superiore",
+   "country": "Albania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902875617,
+   "home": "Korabi Peshkopi",
+   "away": "Kukesi",
+   "league": "First Division",
+   "country": "Albania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902898471,
+   "home": "Preveza",
+   "away": "Ethnikos Neou Keramidiou",
+   "league": "Regional Cup",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902892157,
+   "home": "KF Laci",
+   "away": "Skenderbeu",
+   "league": "Kategoria Superiore",
+   "country": "Albania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "dnb",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902899949,
+   "home": "BEA Mountain II",
+   "away": "Susa",
+   "league": "Second Division",
+   "country": "Liberia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:30",
+   "kickoff_utc": "2026-12-23 12:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_2_5"
    ]
   }
  ]

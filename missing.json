@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 19:31",
- "count": 23,
+ "updated_utc": "2026-12-23 19:46",
+ "count": 22,
  "matches": [
   {
    "id": 902879697,
@@ -425,7 +425,6 @@
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
-    "highest_scoring_half",
     "mb_fouls_ft_17",
     "mb_h1_11412",
     "mb_shots_on_target_ft_17",
@@ -451,11 +450,9 @@
    "kickoff_utc": "2026-12-23 15:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_correct_score",
     "1x2",
     "both_teams_to_score",
     "dc",
@@ -478,52 +475,6 @@
    ],
    "markets": [
     "dc"
-   ]
-  },
-  {
-   "id": 902784581,
-   "home": "PAOK Salonika",
-   "away": "Larissa",
-   "league": "Greece Cup",
-   "country": "Greece",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 20:00",
-   "kickoff_utc": "2026-12-23 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_competitor1_over_under_1_5",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_double_chance",
-    "2nd_half_over_under_0_5",
-    "2nd_half_over_under_1_5",
-    "3_way_over_under_1_5",
-    "3_way_over_under_2_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "halftime_fulltime_1st_half_over_under_0_5",
-    "halftime_fulltime_over_under_2_5",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_3",
-    "handicap_hcp_0_4",
-    "highest_scoring_half",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_6_5",
-    "pbx_dc_h2"
    ]
   }
  ]

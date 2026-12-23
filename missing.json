@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 12:14",
- "count": 17,
+ "updated_utc": "2026-12-23 12:44",
+ "count": 18,
  "matches": [
   {
    "id": 902846033,
@@ -229,7 +229,6 @@
     "1x2",
     "dc",
     "double_chance",
-    "mb_ft_2",
     "ou35"
    ]
   },
@@ -255,7 +254,6 @@
     "mb_h1_19",
     "mb_h2_17",
     "odd_even",
-    "ou25",
     "over_under_2_5",
     "over_under_3_5"
    ]
@@ -278,10 +276,8 @@
     "both_teams_to_score",
     "btts",
     "dc",
-    "ou25",
     "over_under_2_5",
-    "over_under_3_5",
-    "pbx_oe_h1"
+    "over_under_3_5"
    ]
   },
   {
@@ -325,7 +321,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "mb_ft_7961",
@@ -345,16 +340,13 @@
    "kickoff_utc": "2026-12-23 09:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
     "ou25",
     "over_under_2_5",
-    "pbx_oe_h1",
     "pbx_sbh_t1"
    ]
   },
@@ -380,6 +372,29 @@
     "dc",
     "mb_ft_7961",
     "ou25",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902896876,
+   "home": "Kerala United U21",
+   "away": "Sreenidi Deccan U21",
+   "league": "RFDL U21",
+   "country": "India",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 13:00",
+   "kickoff_utc": "2026-12-23 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
     "over_under_2_5",
     "over_under_3_5"
    ]

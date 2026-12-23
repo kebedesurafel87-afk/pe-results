@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 13:44",
- "count": 20,
+ "updated_utc": "2026-12-23 13:59",
+ "count": 19,
  "matches": [
   {
    "id": 902846033,
@@ -348,31 +348,6 @@
     "ou25",
     "over_under_2_5",
     "pbx_sbh_t1"
-   ]
-  },
-  {
-   "id": 902896481,
-   "home": "Indian Air Force",
-   "away": "Garwhal Diamond FC",
-   "league": "Delhi Senior Division",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 12:30",
-   "kickoff_utc": "2026-12-23 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "mb_ft_7961",
-    "ou25",
-    "over_under_2_5",
-    "over_under_3_5"
    ]
   },
   {

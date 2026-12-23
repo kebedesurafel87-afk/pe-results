@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-23 04:43",
- "count": 13,
+ "updated_utc": "2026-12-23 05:28",
+ "count": 12,
  "matches": [
-  {
-   "id": 902871525,
-   "home": "Mechal FC (w)",
-   "away": "Adama Ketema (W)",
-   "league": "Premier League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-19 14:00",
-   "kickoff_utc": "2026-12-19 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
   {
    "id": 902846033,
    "home": "Basel",

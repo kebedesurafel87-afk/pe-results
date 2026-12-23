@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-22 23:28",
- "count": 15,
+ "updated_utc": "2026-12-23 00:13",
+ "count": 11,
  "matches": [
   {
    "id": 902871525,
@@ -113,91 +113,6 @@
    "stored_ft": "1-1"
   },
   {
-   "id": 902892967,
-   "home": "Chonburi U21",
-   "away": "Port U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 11:30",
-   "kickoff_utc": "2026-12-22 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_1_0",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902892968,
-   "home": "Kasem Bundit University U21",
-   "away": "Kanchanaburi Power U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 11:30",
-   "kickoff_utc": "2026-12-22 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902892966,
-   "home": "Young Lionesses (w)",
-   "away": "Ayeyawady United (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 12:00",
-   "kickoff_utc": "2026-12-22 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
-   "id": 902890858,
-   "home": "Santa Clara U23",
-   "away": "Rio Ave U23",
-   "league": "League U23",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 17:00",
-   "kickoff_utc": "2026-12-22 14:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_2_5",
-    "pbx_bts_h2",
-    "pbx_iou_t2_h1_0_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
    "id": 902879736,
    "home": "Tigres",
    "away": "Indios Juarez",
@@ -221,6 +136,30 @@
    "stored_ft": "3-2"
   },
   {
+   "id": 902890858,
+   "home": "Santa Clara U23",
+   "away": "Rio Ave U23",
+   "league": "League U23",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-22 17:00",
+   "kickoff_utc": "2026-12-22 14:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "pbx_bts_h2",
+    "pbx_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
    "id": 902890861,
    "home": "Felgueiras 1932 U23",
    "away": "Sporting Lisbon U23",
@@ -241,7 +180,6 @@
     "btts",
     "dc",
     "double_chance",
-    "draw_no_bet",
     "handicap_hcp_0_2",
     "ou25",
     "over_under_2_5",
@@ -249,37 +187,6 @@
     "pbx_iou_t2_h1_0_5"
    ],
    "stored_ft": "4-3"
-  },
-  {
-   "id": 902854463,
-   "home": "Uniao Leiria",
-   "away": "Felgueiras 1932",
-   "league": "Segunda Division",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 21:00",
-   "kickoff_utc": "2026-12-22 18:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_1x2_10m",
-    "pbx_ou_h2_2_5",
-    "pbx_tgbts_2_5"
-   ]
   },
   {
    "id": 902892950,
@@ -290,19 +197,16 @@
    "sport": "football",
    "kickoff_eat": "2026-12-22 22:45",
    "kickoff_utc": "2026-12-22 19:45",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
     "mb_ft_11412",
     "mb_h1_8",
     "mb_h2_17",
@@ -311,7 +215,8 @@
     "over_under_2_5",
     "over_under_3_5",
     "pbx_iou_t1_h1_0_5"
-   ]
+   ],
+   "stored_ft": "2-2"
   },
   {
    "id": 902849007,

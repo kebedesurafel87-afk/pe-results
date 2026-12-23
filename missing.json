@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23 22:01",
+ "updated_utc": "2026-12-23 22:16",
  "count": 23,
  "matches": [
   {
@@ -248,7 +248,6 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "mb_h1_19",
     "mb_h2_17",
     "over_under_3_5"
    ]
@@ -369,8 +368,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_competitor2_over_under_0_5",
-    "1st_half_double_chance",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -381,7 +378,6 @@
     "mb_shots_on_target_ft_17",
     "over_under_0_5",
     "over_under_1_5",
-    "over_under_2_5",
     "over_under_4_5",
     "pbx_dc_h2"
    ],
@@ -478,34 +474,33 @@
    ]
   },
   {
-   "id": 902867802,
-   "home": "Arbroath",
-   "away": "Inverness Caledonian Thistle",
+   "id": 902874022,
+   "home": "Ayr United",
+   "away": "Greenock Morton",
    "league": "Championship",
    "country": "Scotland",
    "sport": "football",
-   "kickoff_eat": "2026-12-23 22:30",
-   "kickoff_utc": "2026-12-23 19:30",
+   "kickoff_eat": "2026-12-23 22:45",
+   "kickoff_utc": "2026-12-23 19:45",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1x2",
+    "3_way_both_teams_to_score",
     "both_teams_to_score",
+    "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
     "competitor2_total_0_5",
-    "competitor2_total_2_5",
+    "correct_score",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
+    "handicap_hcp_0_2",
     "over_under_2_5",
-    "pb_cor_ou_9",
-    "pbx_1x2_10m"
+    "pb_cor_ou_t1_5_5"
    ],
-   "stored_ft": "0-1"
+   "stored_ft": "1-0"
   }
  ]
 }

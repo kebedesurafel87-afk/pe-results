@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23 20:46",
+ "updated_utc": "2026-12-23 21:01",
  "count": 22,
  "matches": [
   {
@@ -443,48 +443,40 @@
    ]
   },
   {
-   "id": 902801019,
-   "home": "Olympiakos Piraeus",
-   "away": "AEK Athens",
-   "league": "Superleague",
-   "country": "Greece",
+   "id": 902898476,
+   "home": "Botafogo PB",
+   "away": "Quinho FC",
+   "league": "Club Friendlies",
+   "country": "World",
    "sport": "football",
-   "kickoff_eat": "2026-12-23 21:00",
-   "kickoff_utc": "2026-12-23 18:00",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-23 21:30",
+   "kickoff_utc": "2026-12-23 18:30",
+   "status": "no_result",
    "needs": [
-    "cards",
-    "corners"
+    "ft",
+    "ht"
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_over_under_1_5",
+    "1st_half_over_under_0_5",
     "1x2",
+    "2nd_half_over_under_0_5",
     "2nd_half_over_under_2_5",
     "3_way",
+    "3_way_over_under_2_5",
     "both_teams_to_score",
     "btts",
-    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
     "competitor2_total_0_5",
-    "correct_score",
     "dc",
     "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "mb_offsides_ft_17",
-    "mb_shots_on_target_ft_17",
+    "odd_even",
+    "ou25",
+    "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t2_2_5",
-    "pb_cor_ou_t2_3_5",
-    "pb_y_iou_t2_1_5",
-    "pb_y_iou_t2_2_5",
-    "pbx_1x2_10m",
-    "pbx_1x2_30m",
-    "pbx_rtg_2_5"
-   ],
-   "stored_ft": "1-1"
+    "over_under_3_5",
+    "pbx_bts_h2"
+   ]
   }
  ]
 }

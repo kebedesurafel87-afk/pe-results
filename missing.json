@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 07:59",
- "count": 11,
+ "updated_utc": "2026-12-23 09:14",
+ "count": 12,
  "matches": [
   {
    "id": 902846033,
@@ -230,6 +230,25 @@
     "dc",
     "double_chance",
     "mb_ft_2",
+    "ou35"
+   ]
+  },
+  {
+   "id": 902896480,
+   "home": "Juba Sangha",
+   "away": "Friends United",
+   "league": "Delhi Senior Division",
+   "country": "India",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 09:30",
+   "kickoff_utc": "2026-12-23 06:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "handicap_hcp_2_0",
     "ou35"
    ]
   }

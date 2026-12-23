@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-23 15:15",
- "count": 25,
+ "updated_utc": "2026-12-23 15:30",
+ "count": 39,
  "matches": [
   {
    "id": 902846033,
@@ -516,14 +516,88 @@
    ]
   },
   {
-   "id": 902892204,
-   "home": "Kitchee U22",
-   "away": "Kowloon City U22",
-   "league": "Premier League U22",
-   "country": "Hong Kong",
+   "id": 902862072,
+   "home": "Al Ittihad Kalba",
+   "away": "Baniyas",
+   "league": "Premier League",
+   "country": "United Arab Emirates",
    "sport": "football",
-   "kickoff_eat": "2026-12-23 15:45",
-   "kickoff_utc": "2026-12-23 12:45",
+   "kickoff_eat": "2026-12-23 15:50",
+   "kickoff_utc": "2026-12-23 12:50",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_2_0",
+    "highest_scoring_half",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_9_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902862073,
+   "home": "Hatta",
+   "away": "Dubai United",
+   "league": "Premier League",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 15:50",
+   "kickoff_utc": "2026-12-23 12:50",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_9_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ]
+  },
+  {
+   "id": 902898891,
+   "home": "Al Hilal Omdurman",
+   "away": "Gicumbi",
+   "league": "National League",
+   "country": "Rwanda",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
    "status": "no_result",
    "needs": [
     "ft",
@@ -534,10 +608,380 @@
     "1x2",
     "both_teams_to_score",
     "dc",
+    "handicap_hcp_0_2",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5",
+    "over_under_5_5"
+   ]
+  },
+  {
+   "id": 902897871,
+   "home": "BB Erzurumspor",
+   "away": "Antalyaspor",
+   "league": "Turkish Cup",
+   "country": "Turkey",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_competitor2_over_under_0_5",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_total_0_5",
+    "dc",
     "double_chance",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "highest_scoring_half",
+    "odd_even",
+    "ou25",
+    "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "pbx_iou_t1_h2_0_5"
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_rcard",
+    "pbx_1x2_10m",
+    "pbx_rbts",
+    "pbx_tgbts_2_5"
+   ]
+  },
+  {
+   "id": 902896514,
+   "home": "Sidama Bunna",
+   "away": "Ethiopian Insurance FC",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "correct_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_1_0",
+    "mb_ft_20",
+    "mb_h1_8",
+    "mb_h2_15",
+    "odd_even",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_3w_8",
+    "pb_cor_ou_8_25",
+    "pb_cor_ou_t1_4",
+    "pbx_dc_h2",
+    "pbx_ou_h2_0_5",
+    "pbx_rtg_1_5",
+    "pbx_rtgwo_t1_1_5",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902892684,
+   "home": "Lugazi Municipal",
+   "away": "Kataka FC",
+   "league": "Premier League",
+   "country": "Uganda",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902892225,
+   "home": "AL Salt",
+   "away": "Doqarah FC",
+   "league": "Premier League",
+   "country": "Jordan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor2_over_under_0_5",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902784580,
+   "home": "Aris Saloniki",
+   "away": "Niki Volou",
+   "league": "Greece Cup",
+   "country": "Greece",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_1x2_over_under_1_5",
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_double_chance",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "3_way_over_under_2_5",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "halftime_fulltime_over_under_2_5",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "highest_scoring_half",
+    "mb_fouls_ft_17",
+    "mb_shots_on_target_ft_17",
+    "odd_even",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_rcard",
+    "pbx_tgbts_2_5",
+    "pbx_tsg_t2"
+   ]
+  },
+  {
+   "id": 902892236,
+   "home": "Terengganu",
+   "away": "Kuching FA",
+   "league": "Super League",
+   "country": "Malaysia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_both_teams_to_score_3_5"
+   ]
+  },
+  {
+   "id": 902892195,
+   "home": "Nkana",
+   "away": "Konkola Blades",
+   "league": "Super League",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "dnb",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "pbx_dc_h2"
+   ]
+  },
+  {
+   "id": 902899196,
+   "home": "AS Marsa",
+   "away": "Club Africain",
+   "league": "Ligue 1",
+   "country": "Tunisia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902877695,
+   "home": "Ntugasaze FC",
+   "away": "UPDF",
+   "league": "Premier League",
+   "country": "Uganda",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou15",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902877696,
+   "home": "Kigezi Homeboys FC",
+   "away": "Blacks Power FC",
+   "league": "Premier League",
+   "country": "Uganda",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902898526,
+   "home": "Nifas Silk Lafto (w)",
+   "away": "Lemi Kura (W)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "mb_ft_2851",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902892194,
+   "home": "Red Arrows",
+   "away": "Roan United",
+   "league": "Super League",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-23 16:00",
+   "kickoff_utc": "2026-12-23 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
    ]
   }
  ]

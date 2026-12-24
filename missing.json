@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 17:04",
- "count": 25,
+ "updated_utc": "2026-12-24 17:34",
+ "count": 26,
  "matches": [
   {
    "id": 902887875,
@@ -552,6 +552,45 @@
     "pbx_dc_h2"
    ],
    "stored_ft": "1-1"
+  },
+  {
+   "id": 902869131,
+   "home": "Al Ittihad Al Sakandary",
+   "away": "ZED FC",
+   "league": "Premier League",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 18:00",
+   "kickoff_utc": "2026-12-24 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou15",
+    "ou25",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pbx_dc_h2",
+    "pbx_hsh",
+    "pbx_iou_t2_h1_0_5",
+    "pbx_ou_h2_0_5",
+    "pbx_rtgnlo_t2_h1_1_5"
+   ]
   }
  ]
 }

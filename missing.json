@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 15:04",
- "count": 31,
+ "updated_utc": "2026-12-24 15:19",
+ "count": 28,
  "matches": [
   {
    "id": 902887875,
@@ -367,11 +367,9 @@
    ],
    "markets": [
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "dc",
-    "handicap_hcp_2_0",
     "over_under_2_5",
     "pbx_bts_h2"
    ]
@@ -399,7 +397,6 @@
     "over_under_3_5",
     "pbx_bts_h2",
     "pbx_dc_h2",
-    "pbx_iou_t2_h1_0_5",
     "pbx_oe_h2"
    ]
   },
@@ -414,16 +411,13 @@
    "kickoff_utc": "2026-12-24 10:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_correct_score",
     "1x2",
     "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
     "over_under_2_5",
     "over_under_3_5",
     "pbx_bts_h2"
@@ -451,7 +445,6 @@
     "dc",
     "double_chance",
     "mb_h1_8",
-    "mb_h2_7961",
     "ou25",
     "over_under_1_5",
     "over_under_2_5",
@@ -479,15 +472,13 @@
     "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
     "odd_even",
     "ou15",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
     "pbx_bts_h2",
-    "pbx_oe_t2",
-    "pbx_tsg_t1"
+    "pbx_oe_t2"
    ]
   },
   {
@@ -510,7 +501,6 @@
     "btts",
     "dc",
     "double_chance",
-    "mb_h1_19",
     "mb_h1_8",
     "ou15",
     "over_under_1_5",
@@ -518,33 +508,6 @@
     "over_under_4_5",
     "pbx_oe_h1"
    ]
-  },
-  {
-   "id": 902904437,
-   "home": "Yasa (w)",
-   "away": "Green Eagles (W)",
-   "league": "Zambia League Women",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 14:00",
-   "kickoff_utc": "2026-12-24 11:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "mb_h1_8",
-    "over_under_2_5",
-    "pbx_oe_h1",
-    "pbx_ou_h2_0_5"
-   ],
-   "stored_ft": "1-2"
   },
   {
    "id": 902902567,
@@ -565,7 +528,6 @@
     "mb_h1_8",
     "over_under_1_5",
     "over_under_2_5",
-    "over_under_3_5",
     "over_under_4_5",
     "pbx_bts_h2",
     "pbx_oe_h1",
@@ -592,7 +554,6 @@
     "1x2",
     "3_way",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "handicap_hcp_0_1",
@@ -602,117 +563,8 @@
     "over_under_2_5",
     "pb_cor_ou_8_5",
     "pbx_dc_h2",
-    "pbx_iou_t1_h2_0_5",
     "pbx_ou_h2_1_5"
    ]
-  },
-  {
-   "id": 902899740,
-   "home": "Haras El Hedood",
-   "away": "Maleyet Kafr El Zayiat",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 15:30",
-   "kickoff_utc": "2026-12-24 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "draw_no_bet",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "ou15",
-    "over_under_1_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_h1_3_5",
-    "pb_cor_ou_t1_4_5",
-    "pbx_dc_h2",
-    "pbx_hsh",
-    "pbx_iou_t1_h2_0_5",
-    "pbx_iou_t2_h1_0_5"
-   ],
-   "stored_ft": "0-1"
-  },
-  {
-   "id": 902899853,
-   "home": "Tanta",
-   "away": "Kahraba Ismailia",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 15:30",
-   "kickoff_utc": "2026-12-24 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_correct_score",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_h1_3_5"
-   ],
-   "stored_ft": "1-2"
-  },
-  {
-   "id": 902899855,
-   "home": "La Viena FC",
-   "away": "Baladeyet Al-Mahalla",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 15:30",
-   "kickoff_utc": "2026-12-24 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_h1_3_5",
-    "pb_cor_ou_h1_4_5",
-    "pbx_iou_t2_h1_0_5",
-    "pbx_iou_t2_h2_0_5"
-   ],
-   "stored_ft": "0-0"
   },
   {
    "id": 902899854,
@@ -731,50 +583,75 @@
     "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
-    "ou15",
-    "ou25",
     "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_8_5",
     "pb_cor_ou_t2_4",
     "pbx_dc_h2"
    ],
    "stored_ft": "1-1"
   },
   {
-   "id": 902899739,
-   "home": "El Entag El Harby",
-   "away": "FC Masar",
-   "league": "2nd Division A",
-   "country": "Egypt",
+   "id": 902890886,
+   "home": "Shenavar Sazi Qeshm",
+   "away": "Ario Eslamshahr",
+   "league": "Azadegan League",
+   "country": "Iran",
    "sport": "football",
-   "kickoff_eat": "2026-12-24 15:30",
-   "kickoff_utc": "2026-12-24 12:30",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-24 15:45",
+   "kickoff_utc": "2026-12-24 12:45",
+   "status": "no_result",
    "needs": [
-    "corners"
+    "ft",
+    "ht"
    ],
    "markets": [
     "1st_half_3_way",
     "1x2",
     "3_way",
     "both_teams_to_score",
-    "btts",
+    "competitor1_over_under_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
+    "draw_no_bet",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "mb_h1_8",
+    "ou15",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_ou_h2_1_5"
+   ]
+  },
+  {
+   "id": 902904438,
+   "home": "Suwaiq",
+   "away": "Al Mudhaibi SC",
+   "league": "1st Division",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 15:45",
+   "kickoff_utc": "2026-12-24 12:45",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
     "ou15",
     "ou25",
     "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pb_cor_ou_t2_4_5",
-    "pbx_iou_t2_h2_0_5"
-   ],
-   "stored_ft": "1-0"
+    "pbx_dc_h2"
+   ]
   }
  ]
 }

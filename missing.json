@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 13:03",
- "count": 21,
+ "updated_utc": "2026-12-24 13:33",
+ "count": 26,
  "matches": [
   {
    "id": 902882816,
@@ -445,6 +445,152 @@
     "over_under_2_5",
     "over_under_3_5",
     "pbx_bts_h2",
+    "pbx_oe_h2"
+   ]
+  },
+  {
+   "id": 902903380,
+   "home": "Kadhimiya SC U21",
+   "away": "Karbalaa FC U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 14:00",
+   "kickoff_utc": "2026-12-24 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "mb_h1_8",
+    "mb_h2_7961",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_bts_h2",
+    "pbx_dc_h2",
+    "pbx_oe_h2"
+   ]
+  },
+  {
+   "id": 902902568,
+   "home": "Al Quwa Al Jawiya U21",
+   "away": "Amanat Baghdad U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 14:00",
+   "kickoff_utc": "2026-12-24 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "odd_even",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5",
+    "pbx_bts_h2",
+    "pbx_oe_h2",
+    "pbx_oe_t2",
+    "pbx_tsg_t1"
+   ]
+  },
+  {
+   "id": 902903381,
+   "home": "Al Karma U21",
+   "away": "Samarra U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 14:00",
+   "kickoff_utc": "2026-12-24 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "mb_h1_19",
+    "mb_h1_8",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5",
+    "pbx_oe_h1",
+    "pbx_oe_h2"
+   ]
+  },
+  {
+   "id": 902904437,
+   "home": "Yasa (w)",
+   "away": "Green Eagles (W)",
+   "league": "Zambia League Women",
+   "country": "Zambia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 14:00",
+   "kickoff_utc": "2026-12-24 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_correct_score",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "mb_h1_8",
+    "over_under_2_5",
+    "pbx_oe_h1",
+    "pbx_oe_h2",
+    "pbx_ou_h2_0_5"
+   ],
+   "stored_ft": "1-2"
+  },
+  {
+   "id": 902902567,
+   "home": "Al Zawra'a U21",
+   "away": "Al Naft SC U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 14:00",
+   "kickoff_utc": "2026-12-24 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "3_way",
+    "both_teams_to_score",
+    "mb_h1_8",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pbx_bts_h2",
+    "pbx_oe_h1",
     "pbx_oe_h2"
    ]
   }

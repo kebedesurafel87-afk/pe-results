@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 20:05",
- "count": 29,
+ "updated_utc": "2026-12-24 20:20",
+ "count": 27,
  "matches": [
   {
    "id": 902887875,
@@ -506,7 +506,6 @@
     "ft"
    ],
    "markets": [
-    "3_way",
     "both_teams_to_score",
     "mb_h1_8",
     "over_under_1_5",
@@ -558,7 +557,6 @@
     "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
     "over_under_1_5",
     "pbx_dc_h2"
    ],
@@ -573,9 +571,8 @@
    "sport": "football",
    "kickoff_eat": "2026-12-24 20:30",
    "kickoff_utc": "2026-12-24 17:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
@@ -591,84 +588,8 @@
     "over_under_2_5",
     "pbx_dc_h2",
     "pbx_ou_h2_0_5"
-   ]
-  },
-  {
-   "id": 902892156,
-   "home": "Teuta Durres",
-   "away": "FK Egnatia",
-   "league": "Kategoria Superiore",
-   "country": "Albania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 20:30",
-   "kickoff_utc": "2026-12-24 17:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
    ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor2_odd_even",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "double_chance_over_under_4_5",
-    "handicap_hcp_0_2",
-    "highest_scoring_half",
-    "odd_even",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_1x2",
-    "pb_cor_dc",
-    "pb_cor_ou_t2_3",
-    "pbx_weh_t1"
-   ],
-   "stored_ft": "3-0"
-  },
-  {
-   "id": 902892155,
-   "home": "Dinamo Tirana",
-   "away": "FC Tirana",
-   "league": "Kategoria Superiore",
-   "country": "Albania",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 20:30",
-   "kickoff_utc": "2026-12-24 17:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "2nd_half_odd_even",
-    "2nd_half_over_under_0_5",
-    "3_way_both_teams_to_score",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "highest_scoring_half",
-    "odd_even",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_dc",
-    "pbx_dc_h2",
-    "pbx_hsh",
-    "pbx_rtg_1_5",
-    "pbx_weh_t1"
-   ],
-   "stored_ft": "1-0"
+   "stored_ft": "1-1"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 19:49",
- "count": 26,
+ "updated_utc": "2026-12-24 20:05",
+ "count": 29,
  "matches": [
   {
    "id": 902887875,
@@ -533,8 +533,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
     "over_under_1_5",
     "pb_cor_ou_8_5",
     "pbx_dc_h2"
@@ -561,11 +559,116 @@
     "btts",
     "dc",
     "double_chance",
-    "handicap_hcp_1_0",
     "over_under_1_5",
     "pbx_dc_h2"
    ],
    "stored_ft": "0-1"
+  },
+  {
+   "id": 902904854,
+   "home": "Douanes (SEN)",
+   "away": "Ouakam",
+   "league": "League Cup",
+   "country": "Senegal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 20:30",
+   "kickoff_utc": "2026-12-24 17:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "mb_ft_11412",
+    "odd_even",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_dc_h2",
+    "pbx_ou_h2_0_5"
+   ]
+  },
+  {
+   "id": 902892156,
+   "home": "Teuta Durres",
+   "away": "FK Egnatia",
+   "league": "Kategoria Superiore",
+   "country": "Albania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 20:30",
+   "kickoff_utc": "2026-12-24 17:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor2_odd_even",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_4_5",
+    "handicap_hcp_0_2",
+    "highest_scoring_half",
+    "odd_even",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pb_cor_dc",
+    "pb_cor_ou_t2_3",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "3-0"
+  },
+  {
+   "id": 902892155,
+   "home": "Dinamo Tirana",
+   "away": "FC Tirana",
+   "league": "Kategoria Superiore",
+   "country": "Albania",
+   "sport": "football",
+   "kickoff_eat": "2026-12-24 20:30",
+   "kickoff_utc": "2026-12-24 17:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_odd_even",
+    "2nd_half_over_under_0_5",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "highest_scoring_half",
+    "odd_even",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_dc",
+    "pbx_dc_h2",
+    "pbx_hsh",
+    "pbx_rtg_1_5",
+    "pbx_weh_t1"
+   ],
+   "stored_ft": "1-0"
   }
  ]
 }

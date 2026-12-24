@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-24 13:48",
- "count": 26,
+ "updated_utc": "2026-12-24 14:03",
+ "count": 25,
  "matches": [
-  {
-   "id": 902882816,
-   "home": "Cheltenham Town (W)",
-   "away": "Bournemouth (W)",
-   "league": "FA League Cup Women",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-20 17:00",
-   "kickoff_utc": "2026-12-20 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
   {
    "id": 902887875,
    "home": "MO Bejaia U20",
@@ -443,8 +426,7 @@
     "double_chance",
     "over_under_2_5",
     "over_under_3_5",
-    "pbx_bts_h2",
-    "pbx_oe_h2"
+    "pbx_bts_h2"
    ]
   },
   {
@@ -504,7 +486,6 @@
     "over_under_2_5",
     "over_under_4_5",
     "pbx_bts_h2",
-    "pbx_oe_h2",
     "pbx_oe_t2",
     "pbx_tsg_t1"
    ]
@@ -535,8 +516,7 @@
     "over_under_1_5",
     "over_under_2_5",
     "over_under_4_5",
-    "pbx_oe_h1",
-    "pbx_oe_h2"
+    "pbx_oe_h1"
    ]
   },
   {
@@ -562,7 +542,6 @@
     "mb_h1_8",
     "over_under_2_5",
     "pbx_oe_h1",
-    "pbx_oe_h2",
     "pbx_ou_h2_0_5"
    ],
    "stored_ft": "1-2"

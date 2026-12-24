@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 15:34",
- "count": 29,
+ "updated_utc": "2026-12-24 15:49",
+ "count": 27,
  "matches": [
   {
    "id": 902887875,
@@ -440,7 +440,6 @@
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "dc",
     "double_chance",
@@ -496,11 +495,9 @@
    ],
    "markets": [
     "1x2",
-    "3_way",
     "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
     "mb_h1_8",
     "ou15",
     "over_under_1_5",
@@ -543,37 +540,6 @@
    "sport": "football",
    "kickoff_eat": "2026-12-24 15:30",
    "kickoff_utc": "2026-12-24 12:30",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pbx_dc_h2",
-    "pbx_ou_h2_1_5"
-   ]
-  },
-  {
-   "id": 902899854,
-   "home": "Ismaily",
-   "away": "Team FC Cairo",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 15:30",
-   "kickoff_utc": "2026-12-24 12:30",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners"
@@ -584,10 +550,13 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
+    "handicap_hcp_0_1",
+    "ou15",
     "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_t2_4",
-    "pbx_dc_h2"
+    "pb_cor_ou_8_5",
+    "pbx_dc_h2",
+    "pbx_ou_h2_1_5"
    ],
    "stored_ft": "1-1"
   },
@@ -619,53 +588,6 @@
    ]
   },
   {
-   "id": 902868606,
-   "home": "Al Nasr Dubai",
-   "away": "Khor Fakkan",
-   "league": "Premier League",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 15:50",
-   "kickoff_utc": "2026-12-24 12:50",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_2nd_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "3_way",
-    "3_way_over_under_4_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor1_to_win_either_half",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "draw_no_bet",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_2_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_10",
-    "pb_cor_ou_3w_10",
-    "pb_cor_ou_h1_5",
-    "pb_y_ou_2_5",
-    "pbx_rbts",
-    "pbx_weh_t1"
-   ],
-   "stored_ft": "3-1"
-  },
-  {
    "id": 902892197,
    "home": "Kahrabaa",
    "away": "Mosul",
@@ -683,12 +605,10 @@
     "2nd_half_double_chance",
     "2nd_half_over_under_1_5",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "draw_no_bet",
     "highest_scoring_half",
-    "ou25",
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",

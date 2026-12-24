@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-24 20:20",
+ "updated_utc": "2026-12-24 20:35",
  "count": 27,
  "matches": [
   {
@@ -464,7 +464,6 @@
     "both_teams_to_score",
     "dc",
     "odd_even",
-    "over_under_1_5",
     "pbx_bts_h2",
     "pbx_oe_t2"
    ]
@@ -488,7 +487,6 @@
     "btts",
     "dc",
     "mb_h1_8",
-    "over_under_1_5",
     "pbx_oe_h1"
    ]
   },
@@ -532,7 +530,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "over_under_1_5",
     "pb_cor_ou_8_5",
     "pbx_dc_h2"
    ],
@@ -553,11 +550,8 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
     "btts",
     "dc",
-    "over_under_1_5",
     "pbx_dc_h2"
    ],
    "stored_ft": "0-1"
@@ -577,15 +571,7 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "mb_ft_11412",
-    "odd_even",
     "over_under_1_5",
-    "over_under_2_5",
     "pbx_dc_h2",
     "pbx_ou_h2_0_5"
    ],

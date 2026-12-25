@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 16:37",
- "count": 19,
+ "updated_utc": "2026-12-25 17:37",
+ "count": 21,
  "matches": [
   {
    "id": 902899194,
@@ -219,7 +219,6 @@
     "both_teams_to_score",
     "dc",
     "handicap_hcp_2_0",
-    "ou25",
     "over_under_1_5",
     "over_under_2_5",
     "pbx_oe_h1"
@@ -263,7 +262,6 @@
    "markets": [
     "1st_half_handicap_hcp_1_0",
     "1x2",
-    "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
     "dc",
@@ -327,7 +325,6 @@
     "dnb",
     "double_chance",
     "handicap_hcp_0_1",
-    "ou15",
     "over_under_1_5",
     "pb_cor_ou_9",
     "pbx_oe_t2"
@@ -350,12 +347,10 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_double_chance",
     "1st_half_handicap_hcp_1_0",
     "1x2",
     "both_teams_to_score",
     "btts",
-    "competitor2_total_0_5",
     "dc",
     "handicap_hcp_0_1",
     "handicap_hcp_1_0",
@@ -440,6 +435,61 @@
     "pbx_oe_h1"
    ],
    "stored_ft": "2-3"
+  },
+  {
+   "id": 902892198,
+   "home": "Minaa",
+   "away": "Al Jolan",
+   "league": "Stars League",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 18:00",
+   "kickoff_utc": "2026-12-25 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
+   "id": 902907611,
+   "home": "Northern City FC",
+   "away": "WA Power SC",
+   "league": "1st Division",
+   "country": "Ghana",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 18:00",
+   "kickoff_utc": "2026-12-25 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
   }
  ]
 }

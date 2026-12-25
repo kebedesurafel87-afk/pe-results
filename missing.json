@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 00:20",
- "count": 26,
+ "updated_utc": "2026-12-25 03:35",
+ "count": 25,
  "matches": [
   {
    "id": 902887875,
@@ -487,28 +487,6 @@
     "pbx_oe_h1",
     "pbx_oe_h2"
    ]
-  },
-  {
-   "id": 902899743,
-   "home": "Al Nasr Cairo",
-   "away": "Telecom Egypt",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 15:30",
-   "kickoff_utc": "2026-12-24 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "pb_cor_ou_8_5",
-    "pbx_dc_h2"
-   ],
-   "stored_ft": "1-1"
   },
   {
    "id": 902904855,

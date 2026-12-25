@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 10:06",
- "count": 10,
+ "updated_utc": "2026-12-25 13:36",
+ "count": 13,
  "matches": [
   {
    "id": 902899194,
@@ -132,7 +132,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
     "dc",
     "odd_even",
@@ -202,6 +201,94 @@
     "pbx_ou_h2_0_5"
    ],
    "stored_ft": "1-1"
+  },
+  {
+   "id": 902908050,
+   "home": "Mosul U21",
+   "away": "Zakho U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 14:00",
+   "kickoff_utc": "2026-12-25 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_oe_h1"
+   ]
+  },
+  {
+   "id": 902892201,
+   "home": "Al Shorta SC",
+   "away": "Al Quwa Al Jawiya",
+   "league": "Stars League",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 14:00",
+   "kickoff_utc": "2026-12-25 11:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_1_5",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_8_5",
+    "pbx_oe_h1",
+    "pbx_ou_h2_2_5"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902909618,
+   "home": "Peshmerga Sulaymaniya SC U21",
+   "away": "Al Sinaa SC U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 14:00",
+   "kickoff_utc": "2026-12-25 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_ou_h2_0_5"
+   ]
   }
  ]
 }

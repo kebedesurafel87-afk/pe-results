@@ -1,25 +1,7 @@
 {
- "updated_utc": "2026-12-25 09:36",
- "count": 11,
+ "updated_utc": "2026-12-25 10:06",
+ "count": 10,
  "matches": [
-  {
-   "id": 902887875,
-   "home": "MO Bejaia U20",
-   "away": "MC Alger U20",
-   "league": "Algeria U20 Cup",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2026-12-21 13:00",
-   "kickoff_utc": "2026-12-21 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
-   ]
-  },
   {
    "id": 902899194,
    "home": "Rayong FC U21",

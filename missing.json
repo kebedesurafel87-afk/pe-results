@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 09:21",
- "count": 12,
+ "updated_utc": "2026-12-25 09:36",
+ "count": 11,
  "matches": [
   {
    "id": 902887875,
@@ -35,26 +35,6 @@
    ],
    "markets": [
     "mb_ft_7961"
-   ]
-  },
-  {
-   "id": 902890889,
-   "home": "Kara Gostar",
-   "away": "Foolad Khuzestan B",
-   "league": "Azadegan League",
-   "country": "Iran",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 13:30",
-   "kickoff_utc": "2026-12-23 10:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_2_5"
    ]
   },
   {
@@ -174,8 +154,7 @@
     "both_teams_to_score",
     "dc",
     "odd_even",
-    "pbx_bts_h2",
-    "pbx_oe_t2"
+    "pbx_bts_h2"
    ]
   },
   {
@@ -197,7 +176,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "pbx_bts_h2",
-    "pbx_oe_h1",
     "pbx_oe_h2"
    ]
   },

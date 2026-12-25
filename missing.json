@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 15:37",
- "count": 18,
+ "updated_utc": "2026-12-25 16:07",
+ "count": 20,
  "matches": [
   {
    "id": 902899194,
@@ -302,11 +302,9 @@
     "dc",
     "dnb",
     "double_chance",
-    "ou15",
     "over_under_1_5",
     "over_under_2_5",
     "pb_cor_ou_h1_4_5",
-    "pbx_hsh",
     "pbx_oe_h2"
    ],
    "stored_ft": "2-2"
@@ -368,8 +366,7 @@
     "handicap_hcp_0_1",
     "handicap_hcp_1_0",
     "over_under_1_5",
-    "pb_cor_ou_7_5",
-    "pbx_hsh"
+    "pb_cor_ou_7_5"
    ],
    "stored_ft": "1-1"
   },
@@ -396,7 +393,6 @@
     "double_chance",
     "over_under_2_5",
     "pb_cor_ou_h1_4_5",
-    "pbx_hsh",
     "pbx_oe_t2"
    ],
    "stored_ft": "1-2"
@@ -428,6 +424,67 @@
     "over_under_4_5"
    ],
    "stored_ft": "1-0"
+  },
+  {
+   "id": 902892199,
+   "home": "Al Zawraa",
+   "away": "Al Karma",
+   "league": "Stars League",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 16:30",
+   "kickoff_utc": "2026-12-25 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_1_0",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_7_5",
+    "pbx_ou_h2_0_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902902506,
+   "home": "Hops FC (W)",
+   "away": "Kickstart Karnataka FC (W)",
+   "league": "League 2 Women",
+   "country": "India",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 16:30",
+   "kickoff_utc": "2026-12-25 13:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_oe_h1"
+   ],
+   "stored_ft": "2-3"
   }
  ]
 }

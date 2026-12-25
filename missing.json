@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 14:37",
- "count": 15,
+ "updated_utc": "2026-12-25 14:52",
+ "count": 13,
  "matches": [
   {
    "id": 902899194,
@@ -253,43 +253,6 @@
    ]
   },
   {
-   "id": 902904393,
-   "home": "SC Kiryat Yam",
-   "away": "Hapoel Ironi Kiryat Shmona",
-   "league": "Israel Cup",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-25 15:00",
-   "kickoff_utc": "2026-12-25 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_oe_h1",
-    "pbx_weh"
-   ]
-  },
-  {
    "id": 902904395,
    "home": "Hapoel Rishon Lezion",
    "away": "Hapoel Petach Tikva",
@@ -304,7 +267,6 @@
    ],
    "markets": [
     "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_1_5",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -322,43 +284,6 @@
     "pbx_weh"
    ],
    "stored_ft": "5-1"
-  },
-  {
-   "id": 902904397,
-   "home": "Hapoel Kfar Shalem",
-   "away": "Hapoel Afula",
-   "league": "Israel Cup",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-25 15:00",
-   "kickoff_utc": "2026-12-25 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_2_0",
-    "highest_scoring_half",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_iou_t1_h2_0_5",
-    "pbx_tgbts_2_5"
-   ]
   }
  ]
 }

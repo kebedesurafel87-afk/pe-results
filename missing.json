@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-24 20:35",
- "count": 27,
+ "updated_utc": "2026-12-25 00:20",
+ "count": 26,
  "matches": [
   {
    "id": 902887875,
@@ -365,11 +365,9 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
     "btts",
     "dc",
-    "over_under_2_5",
     "pbx_bts_h2"
    ]
   },
@@ -398,28 +396,6 @@
    ]
   },
   {
-   "id": 902902077,
-   "home": "Kasetsart U21",
-   "away": "Prachuap U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 13:00",
-   "kickoff_utc": "2026-12-24 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "over_under_2_5",
-    "pbx_bts_h2"
-   ]
-  },
-  {
    "id": 902903380,
    "home": "Kadhimiya SC U21",
    "away": "Karbalaa FC U21",
@@ -441,7 +417,6 @@
     "mb_h1_8",
     "ou25",
     "over_under_2_5",
-    "over_under_3_5",
     "pbx_bts_h2",
     "pbx_oe_h2"
    ]

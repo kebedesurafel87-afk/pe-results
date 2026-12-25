@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 15:07",
- "count": 18,
+ "updated_utc": "2026-12-25 15:22",
+ "count": 22,
  "matches": [
   {
    "id": 902899194,
@@ -293,8 +293,6 @@
    "kickoff_utc": "2026-12-25 12:30",
    "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "corners_h1",
     "ht"
    ],
    "markets": [
@@ -307,43 +305,11 @@
     "ou15",
     "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_8_5",
     "pb_cor_ou_h1_4_5",
     "pbx_hsh",
     "pbx_oe_h2"
    ],
    "stored_ft": "2-2"
-  },
-  {
-   "id": 902899744,
-   "home": "Dayrout",
-   "away": "Tersana",
-   "league": "2nd Division A",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-25 15:30",
-   "kickoff_utc": "2026-12-25 12:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "competitor2_total_1_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "mb_ft_91",
-    "mb_h1_27",
-    "ou15",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_h1_4_5"
-   ],
-   "stored_ft": "1-2"
   },
   {
    "id": 902899742,
@@ -356,7 +322,6 @@
    "kickoff_utc": "2026-12-25 12:30",
    "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
     "ht"
    ],
    "markets": [
@@ -421,8 +386,6 @@
    "kickoff_utc": "2026-12-25 12:30",
    "status": "result_saved_parts_missing",
    "needs": [
-    "corners",
-    "corners_h1",
     "ht"
    ],
    "markets": [
@@ -439,6 +402,175 @@
     "pbx_oe_t2"
    ],
    "stored_ft": "1-2"
+  },
+  {
+   "id": 902889921,
+   "home": "Persepolis",
+   "away": "Chadormalu SC",
+   "league": "Pro League",
+   "country": "Iran",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 15:45",
+   "kickoff_utc": "2026-12-25 12:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "2nd_half_3_way",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "dc",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "highest_scoring_half",
+    "ou15",
+    "over_under_1_5",
+    "over_under_4_5"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
+   "id": 902904407,
+   "home": "Al Shabab Sib",
+   "away": "Majees",
+   "league": "Sultan Cup",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 15:45",
+   "kickoff_utc": "2026-12-25 12:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "mb_ft_87",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_7_5",
+    "pb_cor_ou_8"
+   ],
+   "stored_ft": "2-0"
+  },
+  {
+   "id": 902892150,
+   "home": "Emirates",
+   "away": "Dibba Al Hisn",
+   "league": "1st Division",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 15:45",
+   "kickoff_utc": "2026-12-25 12:45",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "dnb",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "over_under_both_teams_to_score_2_5",
+    "pbx_tsg_t2_h1"
+   ]
+  },
+  {
+   "id": 902875609,
+   "home": "Al Jazira Abu Dhabi",
+   "away": "Dhafra",
+   "league": "Premier League",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 15:50",
+   "kickoff_utc": "2026-12-25 12:50",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "mb_h1_11412",
+    "ou25",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_2_5",
+    "pbx_dc_h2",
+    "pbx_iou_t1_h2_0_5",
+    "pbx_rbts"
+   ]
+  },
+  {
+   "id": 902892151,
+   "home": "Al Arabi",
+   "away": "Forte Virtus FC",
+   "league": "1st Division",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 15:50",
+   "kickoff_utc": "2026-12-25 12:50",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "dnb",
+    "double_chance",
+    "draw_no_bet",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_both_teams_to_score_2_5",
+    "pbx_tsg_t2_h1"
+   ]
   }
  ]
 }

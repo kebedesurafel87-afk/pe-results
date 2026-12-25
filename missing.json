@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 09:06",
- "count": 17,
+ "updated_utc": "2026-12-25 09:21",
+ "count": 12,
  "matches": [
   {
    "id": 902887875,
@@ -21,65 +21,6 @@
    ]
   },
   {
-   "id": 902892983,
-   "home": "Fasil Kenema (w)",
-   "away": "Addis Ababa Ketema (W)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-22 11:00",
-   "kickoff_utc": "2026-12-22 08:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "over_under_1_5"
-   ],
-   "stored_ft": "1-1"
-  },
-  {
-   "id": 902889614,
-   "home": "Yangon United (W)",
-   "away": "Myawady (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 12:00",
-   "kickoff_utc": "2026-12-23 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou25",
-    "over_under_2_5",
-    "pbx_sbh_t1"
-   ]
-  },
-  {
-   "id": 902899193,
-   "home": "Pattaya United U21",
-   "away": "Nong Bua Pitchaya U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 12:00",
-   "kickoff_utc": "2026-12-23 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance",
-    "mb_ft_7961",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902899194,
    "home": "Rayong FC U21",
    "away": "Bangkok United U21",
@@ -93,9 +34,7 @@
     "ft"
    ],
    "markets": [
-    "double_chance",
-    "mb_ft_7961",
-    "over_under_2_5"
+    "mb_ft_7961"
    ]
   },
   {
@@ -190,7 +129,6 @@
    ],
    "markets": [
     "both_teams_to_score",
-    "btts",
     "dc",
     "pbx_bts_h2"
    ]
@@ -210,37 +148,10 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "btts",
     "dc",
     "double_chance",
     "handicap_hcp_0_2",
-    "pbx_bts_h2",
-    "pbx_oe_h2"
-   ]
-  },
-  {
-   "id": 902903380,
-   "home": "Kadhimiya SC U21",
-   "away": "Karbalaa FC U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 14:00",
-   "kickoff_utc": "2026-12-24 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "double_chance",
-    "mb_h1_8",
-    "ou25",
-    "over_under_2_5",
     "pbx_bts_h2",
     "pbx_oe_h2"
    ]
@@ -265,28 +176,6 @@
     "odd_even",
     "pbx_bts_h2",
     "pbx_oe_t2"
-   ]
-  },
-  {
-   "id": 902903381,
-   "home": "Al Karma U21",
-   "away": "Samarra U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 14:00",
-   "kickoff_utc": "2026-12-24 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "mb_h1_8",
-    "pbx_oe_h1"
    ]
   },
   {

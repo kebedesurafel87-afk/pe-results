@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-25 19:37",
- "count": 20,
+ "updated_utc": "2026-12-25 20:52",
+ "count": 21,
  "matches": [
   {
    "id": 902899194,
@@ -218,7 +218,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "handicap_hcp_2_0",
     "over_under_1_5",
     "pbx_oe_h1"
    ]
@@ -333,7 +332,6 @@
    "markets": [
     "1st_half_3_way",
     "dc",
-    "double_chance",
     "over_under_2_5",
     "pb_cor_ou_h1_4_5",
     "pbx_oe_t2"
@@ -382,7 +380,6 @@
     "1x2",
     "2nd_half_3_way",
     "both_teams_to_score",
-    "competitor1_over_under_1_5",
     "dc",
     "handicap_hcp_0_3",
     "highest_scoring_half",
@@ -445,9 +442,32 @@
     "over_under_3_5",
     "pbx_dc_h2",
     "pbx_iou_t2_h1_0_5",
-    "pbx_iou_t2_h2_0_5",
-    "pbx_rbts"
+    "pbx_iou_t2_h2_0_5"
    ]
+  },
+  {
+   "id": 902909716,
+   "home": "AS Mande (W)",
+   "away": "AS Suudu Baaba (W)",
+   "league": "Mali League Women",
+   "country": "Mali",
+   "sport": "football",
+   "kickoff_eat": "2026-12-25 21:15",
+   "kickoff_utc": "2026-12-25 18:15",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "halftime_fulltime",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_iou_t1_h1_1_5"
+   ],
+   "stored_ft": "12-0"
   }
  ]
 }

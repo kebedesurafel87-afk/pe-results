@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 19:05",
- "count": 26,
+ "updated_utc": "2026-12-26 19:35",
+ "count": 27,
  "matches": [
   {
    "id": 902899194,
@@ -509,6 +509,25 @@
     "1x2",
     "dc",
     "double_chance"
+   ]
+  },
+  {
+   "id": 902885301,
+   "home": "Olympique Akbou",
+   "away": "CR Belouizdad",
+   "league": "1st Division",
+   "country": "Algeria",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 20:00",
+   "kickoff_utc": "2026-12-26 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 12:48",
- "count": 13,
+ "updated_utc": "2026-12-26 13:33",
+ "count": 17,
  "matches": [
   {
    "id": 902899194,
@@ -256,6 +256,83 @@
     "dc",
     "double_chance",
     "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902910748,
+   "home": "Maejo United",
+   "away": "Krua-Napat Ubon",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 14:00",
+   "kickoff_utc": "2026-12-26 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "dc",
+    "ou25",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902917475,
+   "home": "Kirkos FC (W)",
+   "away": "Wolaita Dicha (W)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 14:00",
+   "kickoff_utc": "2026-12-26 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902910750,
+   "home": "Roi Et United",
+   "away": "Padriew City",
+   "league": "League Cup 3rd",
+   "country": "Thailand",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 14:00",
+   "kickoff_utc": "2026-12-26 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 5782481986,
+   "home": "Kirkos Addis Ababa (Women)",
+   "away": "Wolaitta Dicha (Women)",
+   "league": "Higher League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 14:00",
+   "kickoff_utc": "2026-12-26 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "mb_ft_2"
    ]
   }
  ]

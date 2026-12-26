@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 18:49",
- "count": 27,
+ "updated_utc": "2026-12-26 19:05",
+ "count": 26,
  "matches": [
   {
    "id": 902899194,
@@ -510,44 +510,6 @@
     "dc",
     "double_chance"
    ]
-  },
-  {
-   "id": 902882811,
-   "home": "Avellino",
-   "away": "Juve Stabia",
-   "league": "Serie B",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 19:15",
-   "kickoff_utc": "2026-12-26 16:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "cards_h1",
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_3",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t2_h2_1_5",
-    "pb_y_ou_3_5",
-    "pb_y_ou_h2_2_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "6-0"
   }
  ]
 }

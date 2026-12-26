@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 18:19",
- "count": 27,
+ "updated_utc": "2026-12-26 18:34",
+ "count": 26,
  "matches": [
   {
    "id": 902899194,
@@ -473,26 +473,6 @@
    ]
   },
   {
-   "id": 902912695,
-   "home": "LYS Sassandra",
-   "away": "AGIR FC",
-   "league": "League 2",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 18:30",
-   "kickoff_utc": "2026-12-26 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "btts",
-    "dc",
-    "double_chance"
-   ]
-  },
-  {
    "id": 902912696,
    "home": "Williamsville",
    "away": "Deuxplateaux",
@@ -516,27 +496,21 @@
    ]
   },
   {
-   "id": 902904406,
-   "home": "Sohar Club",
-   "away": "Al Nahda",
-   "league": "Sultan Cup",
-   "country": "Oman",
+   "id": 902912695,
+   "home": "LYS Sassandra",
+   "away": "AGIR FC",
+   "league": "League 2",
+   "country": "Ivory Coast",
    "sport": "football",
-   "kickoff_eat": "2026-12-26 18:45",
-   "kickoff_utc": "2026-12-26 15:45",
+   "kickoff_eat": "2026-12-26 18:30",
+   "kickoff_utc": "2026-12-26 15:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_1_5",
     "1x2",
-    "2nd_half_over_under_2_5",
-    "3_way",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
+    "btts",
     "dc",
     "double_chance"
    ]

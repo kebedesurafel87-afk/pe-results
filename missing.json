@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 13:33",
- "count": 17,
+ "updated_utc": "2026-12-26 13:48",
+ "count": 16,
  "matches": [
   {
    "id": 902899194,
@@ -276,26 +276,6 @@
     "3_way",
     "dc",
     "ou25",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902917475,
-   "home": "Kirkos FC (W)",
-   "away": "Wolaita Dicha (W)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 14:00",
-   "kickoff_utc": "2026-12-26 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
     "over_under_2_5"
    ]
   },

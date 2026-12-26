@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 06:32",
- "count": 9,
+ "updated_utc": "2026-12-26 08:32",
+ "count": 14,
  "matches": [
   {
    "id": 902899194,
@@ -177,6 +177,101 @@
     "pbx_ou_h2_0_5"
    ],
    "stored_ft": "1-1"
+  },
+  {
+   "id": 902912116,
+   "home": "Yirga Chefe Bunna",
+   "away": "Melka Nono",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 09:00",
+   "kickoff_utc": "2026-12-26 06:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902912117,
+   "home": "Addis Ketema",
+   "away": "Shashemene Kenema FC",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 09:00",
+   "kickoff_utc": "2026-12-26 06:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "over_under_1_5",
+    "pb_cor_ou_h1_5"
+   ]
+  },
+  {
+   "id": 1030317974,
+   "home": "Yirga Chefe Bunna",
+   "away": "Melka Nono",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 09:00",
+   "kickoff_utc": "2026-12-26 06:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
+   "id": 1030317979,
+   "home": "Addis Ketema SC",
+   "away": "Shashemene Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 09:00",
+   "kickoff_utc": "2026-12-26 06:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 5782264435,
+   "home": "Yirga Chefe Bunna",
+   "away": "Melka Nono Kefleketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 09:00",
+   "kickoff_utc": "2026-12-26 06:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_2_5"
+   ]
   }
  ]
 }

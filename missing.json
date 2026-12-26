@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 06:02",
- "count": 20,
+ "updated_utc": "2026-12-26 06:17",
+ "count": 18,
  "matches": [
   {
    "id": 902899194,
@@ -93,29 +93,6 @@
     "both_teams_to_score",
     "dc",
     "pbx_bts_h2"
-   ]
-  },
-  {
-   "id": 902902061,
-   "home": "Garhwal Heroes FC",
-   "away": "Noida City",
-   "league": "Delhi Senior Division",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 12:30",
-   "kickoff_utc": "2026-12-24 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "pbx_bts_h2",
-    "pbx_oe_h2"
    ]
   },
   {
@@ -223,27 +200,6 @@
    ]
   },
   {
-   "id": 902909618,
-   "home": "Peshmerga Sulaymaniya SC U21",
-   "away": "Al Sinaa SC U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-25 14:00",
-   "kickoff_utc": "2026-12-25 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902904395,
    "home": "Hapoel Rishon Lezion",
    "away": "Hapoel Petach Tikva",
@@ -260,12 +216,8 @@
     "1st_half_handicap_hcp_1_0",
     "1x2",
     "dc",
-    "double_chance",
-    "handicap_hcp_3_0",
-    "over_under_0_5",
     "over_under_1_5",
-    "over_under_2_5",
-    "pbx_weh"
+    "over_under_2_5"
    ],
    "stored_ft": "5-1"
   },
@@ -309,7 +261,6 @@
     "1st_half_3_way",
     "1x2",
     "dc",
-    "handicap_hcp_0_1",
     "pb_cor_ou_9",
     "pbx_oe_t2"
    ],
@@ -380,8 +331,7 @@
     "both_teams_to_score",
     "dc",
     "handicap_hcp_0_3",
-    "highest_scoring_half",
-    "over_under_4_5"
+    "highest_scoring_half"
    ],
    "stored_ft": "1-0"
   },
@@ -403,8 +353,6 @@
     "1x2",
     "dc",
     "double_chance",
-    "ou25",
-    "over_under_2_5",
     "over_under_3_5",
     "pbx_oe_h1"
    ],

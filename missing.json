@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 20:35",
- "count": 27,
+ "updated_utc": "2026-12-26 22:20",
+ "count": 28,
  "matches": [
   {
    "id": 902899194,
@@ -479,8 +479,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "3_way"
+    "1x2"
    ]
   },
   {
@@ -503,29 +502,103 @@
    ]
   },
   {
-   "id": 902912694,
-   "home": "AS Tanda",
-   "away": "Leader",
-   "league": "League 2",
-   "country": "Ivory Coast",
+   "id": 902885675,
+   "home": "RAAL La Louviere",
+   "away": "SK Beveren",
+   "league": "First Division A",
+   "country": "Belgium",
    "sport": "football",
-   "kickoff_eat": "2026-12-26 21:00",
-   "kickoff_utc": "2026-12-26 18:00",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-26 22:45",
+   "kickoff_utc": "2026-12-26 19:45",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft"
+    "cards",
+    "corners"
    ],
    "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
     "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
     "both_teams_to_score",
     "btts",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "odd_even",
     "ou15",
+    "ou35",
+    "over_under_0_5",
     "over_under_1_5",
     "over_under_2_5",
-    "pbx_iou_t1_h1_0_5"
+    "over_under_3_5",
+    "pb_cor_ou_t1_5",
+    "pb_y_dc",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_2_5",
+    "pb_y_ou_3_75",
+    "pbx_gm_0_15"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902889951,
+   "home": "Standard Liege",
+   "away": "Union Saint-Gilloise",
+   "league": "First Division A",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 22:45",
+   "kickoff_utc": "2026-12-26 19:45",
+   "status": "no_result",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_1x2_both_teams_to_score",
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_2_5",
+    "3_way",
+    "3_way_over_under_1_5",
+    "both_teams_to_score",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_3_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_1_0",
+    "handicap_hcp_3_0",
+    "highest_scoring_half",
+    "ou25",
+    "over_under_2_5",
+    "over_under_4_5",
+    "over_under_6_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t1_4_5",
+    "pb_cor_ou_t2_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t1_2",
+    "pb_y_ou_3_25",
+    "pbx_1x2_15m",
+    "pbx_gm_0_15",
+    "pbx_rbts",
+    "pbx_tgbts_2_5"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 08:48",
- "count": 11,
+ "updated_utc": "2026-12-26 10:18",
+ "count": 10,
  "matches": [
   {
    "id": 902899194,
@@ -199,23 +199,6 @@
     "pb_cor_ou_h1_5"
    ],
    "stored_ft": "0-2"
-  },
-  {
-   "id": 5782264435,
-   "home": "Yirga Chefe Bunna",
-   "away": "Melka Nono Kefleketema",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 09:00",
-   "kickoff_utc": "2026-12-26 06:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
   }
  ]
 }

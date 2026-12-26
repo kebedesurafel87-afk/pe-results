@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26 11:18",
+ "updated_utc": "2026-12-26 11:33",
  "count": 15,
  "matches": [
   {
@@ -280,39 +280,26 @@
    ]
   },
   {
-   "id": 902843041,
-   "home": "Western Sydney Wanderers FC",
-   "away": "Newcastle Jets",
-   "league": "A-League",
-   "country": "Australia",
+   "id": 902912682,
+   "home": "USM Blida U20",
+   "away": "RC Arba U20",
+   "league": "Algeria U20 Cup",
+   "country": "Algeria",
    "sport": "football",
-   "kickoff_eat": "2026-12-26 11:40",
-   "kickoff_utc": "2026-12-26 08:40",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-26 12:00",
+   "kickoff_utc": "2026-12-26 09:00",
+   "status": "no_result",
    "needs": [
-    "corners",
-    "corners_h1"
+    "ft"
    ],
    "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_2_5",
     "1x2",
     "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
     "dc",
     "double_chance",
-    "double_chance_over_under_1_5",
-    "mb_offsides_ft_62",
-    "mb_shots_on_target_ft_17",
-    "mb_shots_on_target_ft_62",
     "over_under_2_5",
-    "over_under_4_5",
-    "pb_cor_ou_11_5",
-    "pb_cor_ou_h1_4_75",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "4-2"
+    "over_under_3_5"
+   ]
   }
  ]
 }

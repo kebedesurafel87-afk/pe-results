@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 18:04",
- "count": 26,
+ "updated_utc": "2026-12-26 18:19",
+ "count": 27,
  "matches": [
   {
    "id": 902899194,
@@ -394,24 +394,6 @@
    ]
   },
   {
-   "id": 902909609,
-   "home": "Shepshed Dynamo",
-   "away": "Loughborough Univesity",
-   "league": "NPL Division One North Midlands",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 18:00",
-   "kickoff_utc": "2026-12-26 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
-   ]
-  },
-  {
    "id": 902898465,
    "home": "Lancaster City",
    "away": "Bamber Bridge",
@@ -473,6 +455,24 @@
    ]
   },
   {
+   "id": 902909609,
+   "home": "Shepshed Dynamo",
+   "away": "Loughborough Univesity",
+   "league": "NPL Division One North Midlands",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 18:00",
+   "kickoff_utc": "2026-12-26 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score"
+   ]
+  },
+  {
    "id": 902912695,
    "home": "LYS Sassandra",
    "away": "AGIR FC",
@@ -513,6 +513,32 @@
     "double_chance",
     "handicap_hcp_0_2",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902904406,
+   "home": "Sohar Club",
+   "away": "Al Nahda",
+   "league": "Sultan Cup",
+   "country": "Oman",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 18:45",
+   "kickoff_utc": "2026-12-26 15:45",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "2nd_half_over_under_2_5",
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance"
    ]
   }
  ]

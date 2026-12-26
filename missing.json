@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26 15:19",
+ "updated_utc": "2026-12-26 15:34",
  "count": 21,
  "matches": [
   {
@@ -275,8 +275,7 @@
     "1x2",
     "3_way",
     "dc",
-    "ou25",
-    "over_under_2_5"
+    "ou25"
    ]
   },
   {
@@ -315,25 +314,6 @@
    ]
   },
   {
-   "id": 902910749,
-   "home": "Bangkok FC",
-   "away": "Phram Bangkok FC",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 14:30",
-   "kickoff_utc": "2026-12-26 11:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou15",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902907763,
    "home": "Mekelakeya",
    "away": "Hadiya Hossana",
@@ -366,9 +346,7 @@
     "over_under_2_5",
     "pb_cor_ou_7_5",
     "pb_cor_ou_h1_3_5",
-    "pbx_iou_t2_h2_0_5",
-    "pbx_oe_h1",
-    "pbx_rtgnlu_t2_2_5"
+    "pbx_oe_h1"
    ]
   },
   {
@@ -412,22 +390,49 @@
    ]
   },
   {
-   "id": 5782127330,
-   "home": "Defence Force Addis Ababa",
-   "away": "Hadiya Hossana",
-   "league": "Premier League",
-   "country": "Ethiopia",
+   "id": 902904400,
+   "home": "Hapoel Bnei Sakhnin",
+   "away": "Hapoel Beer Sheva",
+   "league": "Israel Cup",
+   "country": "Israel",
    "sport": "football",
-   "kickoff_eat": "2026-12-26 15:30",
-   "kickoff_utc": "2026-12-26 12:30",
+   "kickoff_eat": "2026-12-26 16:00",
+   "kickoff_utc": "2026-12-26 13:00",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
+    "1x2",
+    "both_teams_to_score",
     "dc",
-    "over_under_2_5",
-    "over_under_3_5"
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902917474,
+   "home": "Addis Ababa Ketema (W)",
+   "away": "Arba Minch (W)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 16:00",
+   "kickoff_utc": "2026-12-26 13:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "dc",
+    "handicap_hcp_1_0",
+    "over_under_1_5"
    ]
   }
  ]

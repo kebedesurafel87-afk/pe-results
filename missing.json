@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26 20:20",
+ "updated_utc": "2026-12-26 20:35",
  "count": 27,
  "matches": [
   {
@@ -503,51 +503,30 @@
    ]
   },
   {
-   "id": 902837885,
-   "home": "Kilmarnock",
-   "away": "Rangers (SCO)",
-   "league": "Scotland Premiership",
-   "country": "Scotland",
+   "id": 902912694,
+   "home": "AS Tanda",
+   "away": "Leader",
+   "league": "League 2",
+   "country": "Ivory Coast",
    "sport": "football",
-   "kickoff_eat": "2026-12-26 20:45",
-   "kickoff_utc": "2026-12-26 17:45",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-26 21:00",
+   "kickoff_utc": "2026-12-26 18:00",
+   "status": "no_result",
    "needs": [
-    "corners",
-    "corners_h1"
+    "ft"
    ],
    "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
     "1x2",
-    "3_way",
-    "3_way_over_under_1_5",
     "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "competitor2_total_3_5",
-    "competitor2_total_4_5",
+    "btts",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
-    "handicap_hcp_1_0",
-    "handicap_hcp_3_0",
-    "ou25",
+    "odd_even",
+    "ou15",
+    "over_under_1_5",
     "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_1x2",
-    "pb_cor_1x2_h1",
-    "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_6_5",
-    "pb_cor_ou_t2_7_5",
-    "pbx_rbts",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
-   ],
-   "stored_ft": "1-4"
+    "pbx_iou_t1_h1_0_5"
+   ]
   }
  ]
 }

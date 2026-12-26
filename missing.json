@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-26 17:49",
- "count": 27,
+ "updated_utc": "2026-12-26 18:04",
+ "count": 26,
  "matches": [
   {
    "id": 902899194,
@@ -39,23 +39,6 @@
    ]
   },
   {
-   "id": 902893150,
-   "home": "Al-Nassr Riyadh",
-   "away": "Al Ahli Jeddah",
-   "league": "Super Cup",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 19:00",
-   "kickoff_utc": "2026-12-23 16:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 902898476,
    "home": "Botafogo PB",
    "away": "Quinho FC",
@@ -71,7 +54,6 @@
    "markets": [
     "1x2",
     "2nd_half_over_under_2_5",
-    "dc",
     "over_under_1_5"
    ],
    "stored_ft": "1-2"
@@ -172,7 +154,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "over_under_1_5",
     "pbx_dc_h2",
     "pbx_ou_h2_0_5"
    ],
@@ -364,12 +345,10 @@
    "kickoff_utc": "2026-12-26 14:00",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
     "1x2",
-    "2nd_half_over_under_0_5",
     "3_way",
     "both_teams_to_score",
     "btts",
@@ -433,24 +412,6 @@
    ]
   },
   {
-   "id": 902898447,
-   "home": "Sholing",
-   "away": "Havant & Waterlooville",
-   "league": "Southern Premier League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2026-12-26 18:00",
-   "kickoff_utc": "2026-12-26 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "double_chance"
-   ]
-  },
-  {
    "id": 902898465,
    "home": "Lancaster City",
    "away": "Bamber Bridge",
@@ -464,13 +425,9 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "both_teams_to_score",
     "btts",
     "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ]
   },
   {
@@ -512,26 +469,50 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "dc",
     "double_chance"
    ]
   },
   {
-   "id": 902909611,
-   "home": "Mickleover Sports",
-   "away": "Belper Town",
-   "league": "NPL Division One North Midlands",
-   "country": "England",
+   "id": 902912695,
+   "home": "LYS Sassandra",
+   "away": "AGIR FC",
+   "league": "League 2",
+   "country": "Ivory Coast",
    "sport": "football",
-   "kickoff_eat": "2026-12-26 18:00",
-   "kickoff_utc": "2026-12-26 15:00",
+   "kickoff_eat": "2026-12-26 18:30",
+   "kickoff_utc": "2026-12-26 15:30",
    "status": "no_result",
    "needs": [
     "ft"
    ],
    "markets": [
-    "1x2"
+    "1x2",
+    "btts",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902912696,
+   "home": "Williamsville",
+   "away": "Deuxplateaux",
+   "league": "League 2",
+   "country": "Ivory Coast",
+   "sport": "football",
+   "kickoff_eat": "2026-12-26 18:30",
+   "kickoff_utc": "2026-12-26 15:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "over_under_1_5"
    ]
   }
  ]

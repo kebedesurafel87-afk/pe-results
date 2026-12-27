@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 12:07",
- "count": 6,
+ "updated_utc": "2026-12-27 12:37",
+ "count": 7,
  "matches": [
   {
    "id": 5782609585,
@@ -37,29 +37,6 @@
     "dc",
     "double_chance",
     "mb_ft_32",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902918158,
-   "home": "Royal Navy",
-   "away": "Phichit United",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 11:30",
-   "kickoff_utc": "2026-12-27 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_1_0",
-    "over_under_1_5",
     "over_under_3_5"
    ]
   },
@@ -124,6 +101,50 @@
     "ou25",
     "over_under_1_5",
     "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902920223,
+   "home": "Bengaluru U21",
+   "away": "South United Bangalore U21",
+   "league": "RFDL U21",
+   "country": "India",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 13:00",
+   "kickoff_utc": "2026-12-27 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "mb_ft_2",
+    "over_under_3_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902918693,
+   "home": "Racing Beirut U20",
+   "away": "Sagesse SC U20",
+   "league": "Lebanon U20 League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 13:00",
+   "kickoff_utc": "2026-12-27 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_3_5",
+    "pbx_dc_h2"
    ]
   }
  ]

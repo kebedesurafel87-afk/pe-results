@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 13:22",
- "count": 6,
+ "updated_utc": "2026-12-27 13:37",
+ "count": 8,
  "matches": [
   {
    "id": 5782609585,
@@ -36,7 +36,6 @@
     "1x2",
     "dc",
     "double_chance",
-    "mb_ft_32",
     "over_under_3_5"
    ]
   },
@@ -58,31 +57,6 @@
     "both_teams_to_score",
     "btts",
     "dc"
-   ]
-  },
-  {
-   "id": 902918333,
-   "home": "Customs United",
-   "away": "FC Korat",
-   "league": "League Cup 3rd",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 12:30",
-   "kickoff_utc": "2026-12-27 09:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "mb_h1_19",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_3_5"
    ]
   },
   {
@@ -127,6 +101,70 @@
     "double_chance",
     "over_under_3_5",
     "pbx_dc_h2"
+   ]
+  },
+  {
+   "id": 902918167,
+   "home": "Ethiopian Sports Academy (W)",
+   "away": "Kedus Giorgis (W)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 14:00",
+   "kickoff_utc": "2026-12-27 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902919400,
+   "home": "Gulele (w)",
+   "away": "Bole Sub City (W)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 14:00",
+   "kickoff_utc": "2026-12-27 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 5782607451,
+   "home": "Gulele (Women)",
+   "away": "Bole Sub City (Women)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 14:00",
+   "kickoff_utc": "2026-12-27 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
    ]
   }
  ]

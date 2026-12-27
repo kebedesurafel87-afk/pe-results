@@ -1,24 +1,7 @@
 {
- "updated_utc": "2026-12-27 20:23",
- "count": 11,
+ "updated_utc": "2026-12-27 20:38",
+ "count": 12,
  "matches": [
-  {
-   "id": 5782609585,
-   "home": "Lideta Kifle Ketema (Women)",
-   "away": "Mechal (Women)",
-   "league": "Premier League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 10:00",
-   "kickoff_utc": "2026-12-27 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
   {
    "id": 902904413,
    "home": "Phnom Penh City FC",
@@ -224,6 +207,58 @@
     "both_teams_to_score",
     "dc",
     "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902899704,
+   "home": "WAC Casablanca",
+   "away": "HUS Agadir",
+   "league": "GNF 1",
+   "country": "Morocco",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 21:00",
+   "kickoff_utc": "2026-12-27 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902918339,
+   "home": "Africa Sports",
+   "away": "Lanfiara",
+   "league": "League 2",
+   "country": "Ivory Coast",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 21:00",
+   "kickoff_utc": "2026-12-27 18:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pbx_hsh"
    ]
   }
  ]

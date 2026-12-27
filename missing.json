@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27 18:37",
+ "updated_utc": "2026-12-27 18:52",
  "count": 15,
  "matches": [
   {
@@ -207,7 +207,6 @@
     "pb_cor_ou_7_5",
     "pb_cor_ou_h1_3_5",
     "pbx_dc_h2",
-    "pbx_iou_t1_h2_0_5",
     "pbx_iou_t2_h2_0_5",
     "pbx_oe_h1",
     "pbx_rtg_1_5",
@@ -258,7 +257,6 @@
     "btts",
     "dc",
     "double_chance",
-    "ou15",
     "ou25",
     "over_under_1_5"
    ]
@@ -282,7 +280,6 @@
     "btts",
     "dc",
     "double_chance",
-    "ou15",
     "over_under_1_5",
     "over_under_2_5"
    ]
@@ -305,73 +302,58 @@
     "both_teams_to_score",
     "dc",
     "double_chance",
-    "ou15",
     "over_under_1_5"
    ]
   },
   {
-   "id": 902786170,
-   "home": "Al-Nassr Riyadh",
-   "away": "Al Wasl SC",
-   "league": "AFC Champions League",
-   "country": "ASIA",
+   "id": 902889911,
+   "home": "AC Cesena",
+   "away": "Pisa",
+   "league": "Serie B",
+   "country": "Italy",
    "sport": "football",
-   "kickoff_eat": "2026-12-27 19:00",
-   "kickoff_utc": "2026-12-27 16:00",
+   "kickoff_eat": "2026-12-27 19:15",
+   "kickoff_utc": "2026-12-27 16:15",
    "status": "result_saved_parts_missing",
    "needs": [
     "cards",
-    "corners"
+    "corners",
+    "corners_h1"
    ],
    "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
+    "1st_half_competitor1_over_under_0_5",
     "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1st_half_over_under_2_5",
     "1x2",
-    "2nd_half_over_under_1",
     "3_way",
-    "3_way_both_teams_to_score",
     "both_teams_to_score",
     "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
-    "competitor1_to_win_either_half",
-    "competitor2_total_2_5",
+    "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
     "handicap_hcp_2_0",
+    "handicap_hcp_3_0",
     "highest_scoring_half",
-    "mb_fouls_ft_1",
-    "mb_fouls_ft_17",
-    "mb_shots_on_target_ft_17",
-    "ou25",
-    "ou35",
+    "ou15",
+    "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
     "over_under_4_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_1x2",
     "pb_cor_dc",
-    "pb_cor_ou_10",
+    "pb_cor_ou_10_25",
     "pb_cor_ou_3w_11",
-    "pb_cor_ou_3w_9",
-    "pb_cor_ou_9_5",
     "pb_cor_ou_t1_3_5",
-    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_5_5",
+    "pb_cor_ou_t2_h2_1_5",
+    "pb_cor_ou_t2_h2_2_5",
+    "pb_y_iou_t1_1_5",
     "pb_y_iou_t2_1_5",
-    "pb_y_ou_2_5",
-    "pbx_ou_h2_0_5",
-    "pbx_tgbts_2_5",
-    "pbx_weh"
+    "pb_y_ou_3_75"
    ],
-   "stored_ft": "1-2"
+   "stored_ft": "2-0"
   }
  ]
 }

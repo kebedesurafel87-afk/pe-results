@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 00:20",
- "count": 18,
+ "updated_utc": "2026-12-27 04:35",
+ "count": 19,
  "matches": [
   {
    "id": 902899194,
@@ -360,6 +360,23 @@
     "pbx_tgbts_2_5"
    ],
    "stored_ft": "0-3"
+  },
+  {
+   "id": 902919928,
+   "home": "Nittaidai (W)",
+   "away": "Otemon Gakuin University (W)",
+   "league": "University Championship Women",
+   "country": "Japan",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 05:00",
+   "kickoff_utc": "2026-12-27 02:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
   }
  ]
 }

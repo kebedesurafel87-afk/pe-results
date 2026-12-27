@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 18:22",
- "count": 14,
+ "updated_utc": "2026-12-27 18:37",
+ "count": 15,
  "matches": [
   {
    "id": 5782609585,
@@ -56,26 +56,6 @@
    ]
   },
   {
-   "id": 902918693,
-   "home": "Racing Beirut U20",
-   "away": "Sagesse SC U20",
-   "league": "Lebanon U20 League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 13:00",
-   "kickoff_utc": "2026-12-27 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902920223,
    "home": "Bengaluru U21",
    "away": "South United Bangalore U21",
@@ -92,6 +72,26 @@
     "1x2",
     "both_teams_to_score",
     "dc",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902918693,
+   "home": "Racing Beirut U20",
+   "away": "Sagesse SC U20",
+   "league": "Lebanon U20 League",
+   "country": "Lebanon",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 13:00",
+   "kickoff_utc": "2026-12-27 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
     "over_under_3_5"
    ]
   },
@@ -153,9 +153,7 @@
    ],
    "markets": [
     "1x2",
-    "dc",
-    "double_chance",
-    "over_under_2_5"
+    "double_chance"
    ]
   },
   {
@@ -198,7 +196,6 @@
     "1x2",
     "3_way",
     "both_teams_to_score",
-    "btts",
     "dc",
     "double_chance",
     "handicap_hcp_0_1",
@@ -216,7 +213,6 @@
     "pbx_rtg_1_5",
     "pbx_rtgnlu_t1_2_5",
     "pbx_rtgwu_t1_2_5",
-    "pbx_tsg_t2",
     "pbx_weh_t1"
    ],
    "stored_ft": "0-0"
@@ -264,8 +260,7 @@
     "double_chance",
     "ou15",
     "ou25",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ]
   },
   {
@@ -313,6 +308,70 @@
     "ou15",
     "over_under_1_5"
    ]
+  },
+  {
+   "id": 902786170,
+   "home": "Al-Nassr Riyadh",
+   "away": "Al Wasl SC",
+   "league": "AFC Champions League",
+   "country": "ASIA",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 19:00",
+   "kickoff_utc": "2026-12-27 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_1",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_to_win_either_half",
+    "competitor2_total_2_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "highest_scoring_half",
+    "mb_fouls_ft_1",
+    "mb_fouls_ft_17",
+    "mb_shots_on_target_ft_17",
+    "ou25",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_both_teams_to_score_2_5",
+    "pb_cor_1x2",
+    "pb_cor_dc",
+    "pb_cor_ou_10",
+    "pb_cor_ou_3w_11",
+    "pb_cor_ou_3w_9",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_5",
+    "pbx_ou_h2_0_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "1-2"
   }
  ]
 }

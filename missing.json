@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 19:37",
- "count": 14,
+ "updated_utc": "2026-12-27 19:53",
+ "count": 11,
  "matches": [
   {
    "id": 5782609585,
@@ -209,71 +209,6 @@
    "stored_ft": "0-0"
   },
   {
-   "id": 902918340,
-   "home": "AS Denguele",
-   "away": "Sirroco San-Pedro",
-   "league": "League 2",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 18:30",
-   "kickoff_utc": "2026-12-27 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "btts",
-    "dc",
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902917463,
-   "home": "Etoile Filante",
-   "away": "Sahel FC Dori",
-   "league": "Burkina Faso League 2",
-   "country": "Burkina Faso",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 18:30",
-   "kickoff_utc": "2026-12-27 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902918225,
-   "home": "OSA FC",
-   "away": "Athletic Adjame",
-   "league": "League 2",
-   "country": "Ivory Coast",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 18:30",
-   "kickoff_utc": "2026-12-27 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902918728,
    "home": "AJEB FC",
    "away": "Royal Bobo-Dioulasso",
@@ -290,7 +225,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "double_chance",
     "over_under_1_5"
    ]
   }

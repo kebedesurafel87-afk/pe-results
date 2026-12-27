@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 05:36",
- "count": 6,
+ "updated_utc": "2026-12-27 05:51",
+ "count": 3,
  "matches": [
   {
    "id": 902899194,
@@ -39,67 +39,6 @@
    ]
   },
   {
-   "id": 902902076,
-   "home": "Rasi Salai United U21",
-   "away": "Suphanburi U21",
-   "league": "League U21",
-   "country": "Thailand",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 11:30",
-   "kickoff_utc": "2026-12-24 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc",
-    "pbx_bts_h2"
-   ]
-  },
-  {
-   "id": 902902568,
-   "home": "Al Quwa Al Jawiya U21",
-   "away": "Amanat Baghdad U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 14:00",
-   "kickoff_utc": "2026-12-24 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc",
-    "odd_even",
-    "pbx_bts_h2"
-   ]
-  },
-  {
-   "id": 902902567,
-   "home": "Al Zawra'a U21",
-   "away": "Al Naft SC U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-24 14:00",
-   "kickoff_utc": "2026-12-24 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "mb_h1_8",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_bts_h2",
-    "pbx_oe_h2"
-   ]
-  },
-  {
    "id": 902904855,
    "home": "ASFA Dakar",
    "away": "Dakar FC",
@@ -114,7 +53,6 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "dc",
     "pbx_dc_h2"
    ],
    "stored_ft": "0-1"

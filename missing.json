@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 22:23",
- "count": 12,
+ "updated_utc": "2026-12-27 22:38",
+ "count": 11,
  "matches": [
   {
    "id": 902904413,
@@ -114,23 +114,6 @@
    "stored_ft": "2-3"
   },
   {
-   "id": 902918691,
-   "home": "Al Ansar U20",
-   "away": "Tadamon Sour U20",
-   "league": "Lebanon U20 League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 15:00",
-   "kickoff_utc": "2026-12-27 12:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
-   ]
-  },
-  {
    "id": 902918172,
    "home": "ASGNN",
    "away": "US Gendarmerie Nationale",
@@ -209,7 +192,6 @@
     "1x2",
     "btts",
     "dc",
-    "double_chance",
     "ou25",
     "over_under_1_5",
     "over_under_2_5"
@@ -234,7 +216,6 @@
     "1st_half_3_way",
     "1x2",
     "dc",
-    "double_chance",
     "ou25",
     "over_under_1_5",
     "pbx_hsh"

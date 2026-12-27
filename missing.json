@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 17:22",
- "count": 10,
+ "updated_utc": "2026-12-27 17:37",
+ "count": 12,
  "matches": [
   {
    "id": 5782609585,
@@ -73,8 +73,7 @@
     "1x2",
     "dc",
     "double_chance",
-    "over_under_3_5",
-    "pbx_dc_h2"
+    "over_under_3_5"
    ]
   },
   {
@@ -116,8 +115,7 @@
     "1x2",
     "dc",
     "double_chance",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ],
    "stored_ft": "1-0"
   },
@@ -158,35 +156,10 @@
    ],
    "markets": [
     "1x2",
-    "both_teams_to_score",
     "dc",
     "double_chance",
     "over_under_2_5"
    ]
-  },
-  {
-   "id": 902917483,
-   "home": "Union Abong Mbang",
-   "away": "Cotonsport Garoua",
-   "league": "Elite One",
-   "country": "Cameroon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 17:30",
-   "kickoff_utc": "2026-12-27 14:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "ou25"
-   ],
-   "stored_ft": "1-2"
   },
   {
    "id": 902918172,
@@ -206,6 +179,144 @@
     "both_teams_to_score",
     "dc",
     "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902918141,
+   "home": "Sidama Bunna",
+   "away": "Kedus Giorgis",
+   "league": "Premier League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:00",
+   "kickoff_utc": "2026-12-27 15:00",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_1",
+    "handicap_hcp_1_0",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_7_5",
+    "pb_cor_ou_h1_3_5",
+    "pbx_dc_h2",
+    "pbx_iou_t1_h2_0_5",
+    "pbx_iou_t2_h1_0_5",
+    "pbx_iou_t2_h2_0_5",
+    "pbx_oe_h1",
+    "pbx_rtg_1_5",
+    "pbx_rtgnlu_t1_2_5",
+    "pbx_rtgwo_t1_1_5",
+    "pbx_rtgwu_t1_2_5",
+    "pbx_tsg_t2",
+    "pbx_weh_t1"
+   ]
+  },
+  {
+   "id": 902888175,
+   "home": "Racing Genk",
+   "away": "KVSK United Overpelt-Lommel",
+   "league": "First Division A",
+   "country": "Belgium",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:00",
+   "kickoff_utc": "2026-12-27 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_2",
+    "1st_half_over_under_1",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_over_under_0_5",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_highest_scoring_half",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "mb_offsides_ft_62",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "over_under_6_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h2",
+    "pb_cor_ou_10_5",
+    "pb_cor_ou_10_75",
+    "pb_cor_ou_t1_6",
+    "pb_cor_ou_t1_6_5",
+    "pb_cor_ou_t1_7",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_4",
+    "pb_cor_ou_t2_h2_0_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_2_75",
+    "pbx_fls_ou_20_5",
+    "pbx_fls_ou_h1_10_5",
+    "pbx_hsh",
+    "pbx_rbts",
+    "pbx_weh"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 5782896328,
+   "home": "Arba Minch",
+   "away": "Dessie Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:00",
+   "kickoff_utc": "2026-12-27 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "mb_ft_19",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
    ]
   }
  ]

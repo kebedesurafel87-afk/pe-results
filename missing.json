@@ -1,5 +1,51 @@
 {
- "updated_utc": "2026-12-27 08:51",
- "count": 0,
- "matches": []
+ "updated_utc": "2026-12-27 09:36",
+ "count": 2,
+ "matches": [
+  {
+   "id": 902843042,
+   "home": "Melbourne City",
+   "away": "Auckland FC",
+   "league": "A-League",
+   "country": "Australia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 10:00",
+   "kickoff_utc": "2026-12-27 07:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_double_chance",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance_both_teams_to_score",
+    "mb_fouls_ft_62",
+    "over_under_2_5",
+    "pb_cor_ou_10_5"
+   ],
+   "stored_ft": "3-0"
+  },
+  {
+   "id": 5782609585,
+   "home": "Lideta Kifle Ketema (Women)",
+   "away": "Mechal (Women)",
+   "league": "Premier League Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 10:00",
+   "kickoff_utc": "2026-12-27 07:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  }
+ ]
 }

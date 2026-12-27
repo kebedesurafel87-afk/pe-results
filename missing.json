@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 17:52",
- "count": 10,
+ "updated_utc": "2026-12-27 18:07",
+ "count": 16,
  "matches": [
   {
    "id": 5782609585,
@@ -51,7 +51,6 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "both_teams_to_score",
     "dc"
    ]
@@ -93,7 +92,6 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "mb_ft_2",
     "over_under_3_5"
    ]
   },
@@ -136,7 +134,6 @@
     "1st_half_3_way",
     "1x2",
     "dc",
-    "double_chance",
     "over_under_1_5"
    ],
    "stored_ft": "2-3"
@@ -190,12 +187,10 @@
    "sport": "football",
    "kickoff_eat": "2026-12-27 18:00",
    "kickoff_utc": "2026-12-27 15:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_3_way",
@@ -216,16 +211,200 @@
     "pb_cor_ou_h1_3_5",
     "pbx_dc_h2",
     "pbx_iou_t1_h2_0_5",
-    "pbx_iou_t2_h1_0_5",
     "pbx_iou_t2_h2_0_5",
     "pbx_oe_h1",
     "pbx_rtg_1_5",
     "pbx_rtgnlu_t1_2_5",
-    "pbx_rtgwo_t1_1_5",
     "pbx_rtgwu_t1_2_5",
     "pbx_tsg_t2",
     "pbx_weh_t1"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902917480,
+   "home": "AS Ouagadougou",
+   "away": "9 Athletic",
+   "league": "Burkina Faso League 2",
+   "country": "Burkina Faso",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:30",
+   "kickoff_utc": "2026-12-27 15:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou15",
+    "over_under_1_5"
    ]
+  },
+  {
+   "id": 902918340,
+   "home": "AS Denguele",
+   "away": "Sirroco San-Pedro",
+   "league": "League 2",
+   "country": "Ivory Coast",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:30",
+   "kickoff_utc": "2026-12-27 15:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou15",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902917463,
+   "home": "Etoile Filante",
+   "away": "Sahel FC Dori",
+   "league": "Burkina Faso League 2",
+   "country": "Burkina Faso",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:30",
+   "kickoff_utc": "2026-12-27 15:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902918225,
+   "home": "OSA FC",
+   "away": "Athletic Adjame",
+   "league": "League 2",
+   "country": "Ivory Coast",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:30",
+   "kickoff_utc": "2026-12-27 15:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902918728,
+   "home": "AJEB FC",
+   "away": "Royal Bobo-Dioulasso",
+   "league": "Burkina Faso League 2",
+   "country": "Burkina Faso",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:30",
+   "kickoff_utc": "2026-12-27 15:30",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "ou15",
+    "over_under_1_5"
+   ]
+  },
+  {
+   "id": 902889908,
+   "home": "CD Santa Clara",
+   "away": "Estrela Amadora",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-27 18:30",
+   "kickoff_utc": "2026-12-27 15:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners",
+    "corners_h1"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_competitor1_over_under_0_5",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1st_half_over_under_2",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "mb_ft_20",
+    "mb_offsides_ft_17",
+    "mb_offsides_ft_62",
+    "ou15",
+    "ou35",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5",
+    "pb_cor_1x2",
+    "pb_cor_1x2_h1",
+    "pb_cor_ah_2_5",
+    "pb_cor_dc",
+    "pb_cor_ou_3w_10",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_9",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_5",
+    "pb_cor_ou_t1_5_5",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5",
+    "pb_cor_ou_t2_4",
+    "pb_cor_ou_t2_h2_0_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pbx_1x2_10m",
+    "pbx_dc_60m",
+    "pbx_fls_ou_t1_12_5",
+    "pbx_rbts",
+    "pbx_rtg_2_5",
+    "pbx_weh",
+    "pbx_y_iou_t2_h1_0_5"
+   ],
+   "stored_ft": "4-0"
   }
  ]
 }

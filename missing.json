@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 00:05",
- "count": 19,
+ "updated_utc": "2026-12-27 00:20",
+ "count": 18,
  "matches": [
   {
    "id": 902899194,
@@ -37,26 +37,6 @@
     "dc",
     "over_under_1_5"
    ]
-  },
-  {
-   "id": 902898476,
-   "home": "Botafogo PB",
-   "away": "Quinho FC",
-   "league": "Club Friendlies",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-23 21:30",
-   "kickoff_utc": "2026-12-23 18:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1x2",
-    "2nd_half_over_under_2_5",
-    "over_under_1_5"
-   ],
-   "stored_ft": "1-2"
   },
   {
    "id": 902902076,

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 12:37",
- "count": 7,
+ "updated_utc": "2026-12-27 13:22",
+ "count": 6,
  "matches": [
   {
    "id": 5782609585,
@@ -38,24 +38,6 @@
     "double_chance",
     "mb_ft_32",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902918173,
-   "home": "Shan United (W)",
-   "away": "Ayeyawady United (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 12:00",
-   "kickoff_utc": "2026-12-27 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "ou25"
    ]
   },
   {

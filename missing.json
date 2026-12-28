@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28 12:54",
+ "updated_utc": "2026-12-28 13:39",
  "count": 6,
  "matches": [
   {
@@ -103,34 +103,28 @@
    ]
   },
   {
-   "id": 902927334,
-   "home": "Shastri",
-   "away": "CISF New Delhi",
-   "league": "Delhi Senior Division",
-   "country": "India",
+   "id": 902927338,
+   "home": "Berari Kokeboch (w)",
+   "away": "Nifas Silk Lafto (w)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
    "sport": "football",
-   "kickoff_eat": "2026-12-28 12:30",
-   "kickoff_utc": "2026-12-28 09:30",
-   "status": "no_result",
+   "kickoff_eat": "2026-12-28 14:00",
+   "kickoff_utc": "2026-12-28 11:00",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
+    "1st_half_3_way",
     "1x2",
     "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "halftime_fulltime",
-    "handicap_hcp_1_0",
-    "mb_ft_15",
-    "mb_h1_8",
-    "ou35",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_tsg_t1"
-   ]
+    "handicap_hcp_4_0",
+    "mb_h1_17",
+    "over_under_4_5",
+    "over_under_5_5"
+   ],
+   "stored_ft": "0-2"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 11:39",
- "count": 6,
+ "updated_utc": "2026-12-28 12:09",
+ "count": 7,
  "matches": [
   {
    "id": 902904413,
@@ -126,6 +126,36 @@
     "ou35",
     "over_under_3_5",
     "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902927334,
+   "home": "Shastri",
+   "away": "CISF New Delhi",
+   "league": "Delhi Senior Division",
+   "country": "India",
+   "sport": "football",
+   "kickoff_eat": "2026-12-28 12:30",
+   "kickoff_utc": "2026-12-28 09:30",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "halftime_fulltime",
+    "handicap_hcp_1_0",
+    "mb_ft_15",
+    "mb_h1_8",
+    "ou35",
+    "over_under_2_5",
+    "over_under_3_5",
+    "pbx_tsg_t1"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 15:24",
- "count": 8,
+ "updated_utc": "2026-12-28 15:39",
+ "count": 9,
  "matches": [
   {
    "id": 902904413,
@@ -113,8 +113,7 @@
     "1st_half_3_way",
     "1x2",
     "mb_h1_17",
-    "over_under_4_5",
-    "over_under_5_5"
+    "over_under_4_5"
    ],
    "stored_ft": "0-2"
   },
@@ -142,7 +141,6 @@
     "handicap_hcp_0_2",
     "mb_h1_17",
     "mb_h2_11412",
-    "ou35",
     "over_under_4_5",
     "pbx_bts_h2",
     "pbx_iou_t1_h1_0_5"
@@ -172,10 +170,31 @@
     "handicap_hcp_0_2",
     "mb_ft_11412",
     "mb_ft_32",
-    "ou35",
     "over_under_4_5"
    ],
    "stored_ft": "4-1"
+  },
+  {
+   "id": 902927339,
+   "home": "Akaki Kality (w)",
+   "away": "Fasil Kenema (w)",
+   "league": "Higher league Women",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-28 16:00",
+   "kickoff_utc": "2026-12-28 13:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2",
+    "3_way",
+    "dc",
+    "over_under_3_5"
+   ],
+   "stored_ft": "0-1"
   }
  ]
 }

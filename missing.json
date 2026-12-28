@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 00:23",
- "count": 10,
+ "updated_utc": "2026-12-28 06:53",
+ "count": 6,
  "matches": [
   {
    "id": 902904413,
@@ -38,26 +38,6 @@
    ]
   },
   {
-   "id": 902920223,
-   "home": "Bengaluru U21",
-   "away": "South United Bangalore U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 13:00",
-   "kickoff_utc": "2026-12-27 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_3_5"
-   ]
-  },
-  {
    "id": 902918693,
    "home": "Racing Beirut U20",
    "away": "Sagesse SC U20",
@@ -75,67 +55,6 @@
     "dc",
     "over_under_3_5"
    ]
-  },
-  {
-   "id": 902918167,
-   "home": "Ethiopian Sports Academy (W)",
-   "away": "Kedus Giorgis (W)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 14:00",
-   "kickoff_utc": "2026-12-27 11:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "double_chance"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902919400,
-   "home": "Gulele (w)",
-   "away": "Bole Sub City (W)",
-   "league": "Premier League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 14:00",
-   "kickoff_utc": "2026-12-27 11:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way"
-   ],
-   "stored_ft": "2-3"
-  },
-  {
-   "id": 902918141,
-   "home": "Sidama Bunna",
-   "away": "Kedus Giorgis",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 18:00",
-   "kickoff_utc": "2026-12-27 15:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners",
-    "corners_h1"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "handicap_hcp_0_1",
-    "over_under_2_5",
-    "pb_cor_ou_h1_3_5"
-   ],
-   "stored_ft": "0-0"
   },
   {
    "id": 902918728,

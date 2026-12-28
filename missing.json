@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27 23:08",
- "count": 11,
+ "updated_utc": "2026-12-28 00:23",
+ "count": 10,
  "matches": [
   {
    "id": 902904413,
@@ -114,23 +114,6 @@
    "stored_ft": "2-3"
   },
   {
-   "id": 902918172,
-   "home": "ASGNN",
-   "away": "US Gendarmerie Nationale",
-   "league": "Niger Cup",
-   "country": "Niger",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 17:45",
-   "kickoff_utc": "2026-12-27 14:45",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "over_under_2_5"
-   ]
-  },
-  {
    "id": 902918141,
    "home": "Sidama Bunna",
    "away": "Kedus Giorgis",
@@ -187,10 +170,7 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1x2",
-    "dc",
-    "ou25",
-    "over_under_1_5"
+    "dc"
    ],
    "stored_ft": "2-2"
   },
@@ -203,17 +183,16 @@
    "sport": "football",
    "kickoff_eat": "2026-12-27 22:00",
    "kickoff_utc": "2026-12-27 19:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
     "1st_half_3_way",
     "1x2",
-    "dc",
-    "over_under_1_5"
-   ]
+    "dc"
+   ],
+   "stored_ft": "2-2"
   }
  ]
 }

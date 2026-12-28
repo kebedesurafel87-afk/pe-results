@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 17:39",
- "count": 8,
+ "updated_utc": "2026-12-28 18:09",
+ "count": 6,
  "matches": [
   {
    "id": 902904413,
@@ -90,29 +90,8 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "over_under_4_5"
+    "1x2"
    ]
-  },
-  {
-   "id": 902927338,
-   "home": "Berari Kokeboch (w)",
-   "away": "Nifas Silk Lafto (w)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 14:00",
-   "kickoff_utc": "2026-12-28 11:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "over_under_4_5"
-   ],
-   "stored_ft": "0-2"
   },
   {
    "id": 902927339,
@@ -132,28 +111,6 @@
     "1x2"
    ],
    "stored_ft": "0-1"
-  },
-  {
-   "id": 902925862,
-   "home": "AS ZAM",
-   "away": "AS Police Niger",
-   "league": "Niger Cup",
-   "country": "Niger",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 17:45",
-   "kickoff_utc": "2026-12-28 14:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_1_5"
-   ],
-   "stored_ft": "1-3"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 23:25",
- "count": 8,
+ "updated_utc": "2026-12-28 23:40",
+ "count": 7,
  "matches": [
   {
    "id": 902904413,
@@ -133,46 +133,6 @@
     "mb_h2_1"
    ],
    "stored_ft": "1-0"
-  },
-  {
-   "id": 902892946,
-   "home": "FC Porto",
-   "away": "Nacional Madeira",
-   "league": "Primeira Liga",
-   "country": "Portugal",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 23:45",
-   "kickoff_utc": "2026-12-28 20:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_1_5",
-    "competitor1_over_under_4_5",
-    "competitor2_total_0_5",
-    "dc",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_4",
-    "handicap_hcp_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_t2_2_5",
-    "pb_cor_ou_t2_3",
-    "pb_y_iou_t2_1_5",
-    "pbx_1x2_15m",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_wbh"
-   ],
-   "stored_ft": "3-1"
   }
  ]
 }

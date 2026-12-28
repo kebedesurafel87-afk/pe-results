@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 06:53",
- "count": 6,
+ "updated_utc": "2026-12-28 07:08",
+ "count": 3,
  "matches": [
   {
    "id": 902904413,
@@ -55,63 +55,6 @@
     "dc",
     "over_under_3_5"
    ]
-  },
-  {
-   "id": 902918728,
-   "home": "AJEB FC",
-   "away": "Royal Bobo-Dioulasso",
-   "league": "Burkina Faso League 2",
-   "country": "Burkina Faso",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 18:30",
-   "kickoff_utc": "2026-12-27 15:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902899704,
-   "home": "WAC Casablanca",
-   "away": "HUS Agadir",
-   "league": "GNF 1",
-   "country": "Morocco",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 21:00",
-   "kickoff_utc": "2026-12-27 18:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "dc"
-   ],
-   "stored_ft": "2-2"
-  },
-  {
-   "id": 902924078,
-   "home": "IAPE",
-   "away": "Araioses",
-   "league": "Super Cup",
-   "country": "Brazil",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 22:00",
-   "kickoff_utc": "2026-12-27 19:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc"
-   ],
-   "stored_ft": "2-2"
   }
  ]
 }

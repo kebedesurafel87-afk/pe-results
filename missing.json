@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 17:24",
- "count": 10,
+ "updated_utc": "2026-12-28 17:39",
+ "count": 8,
  "matches": [
   {
    "id": 902904413,
@@ -73,8 +73,6 @@
    "markets": [
     "1st_half_correct_score",
     "1x2",
-    "dc",
-    "handicap_hcp_0_2",
     "over_under_3_5"
    ]
   },
@@ -117,61 +115,6 @@
    "stored_ft": "0-2"
   },
   {
-   "id": 902925856,
-   "home": "Al Wasl U21",
-   "away": "Baniyas U21",
-   "league": "UAE U21 Cup",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 15:50",
-   "kickoff_utc": "2026-12-28 12:50",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "mb_h1_17",
-    "mb_h2_11412",
-    "over_under_4_5",
-    "pbx_bts_h2",
-    "pbx_iou_t1_h1_0_5"
-   ],
-   "stored_ft": "1-0"
-  },
-  {
-   "id": 902925857,
-   "home": "Emirates U21",
-   "away": "Al Fujairah U21",
-   "league": "UAE U21 Cup",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 15:50",
-   "kickoff_utc": "2026-12-28 12:50",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "mb_ft_11412",
-    "mb_ft_32",
-    "over_under_4_5"
-   ],
-   "stored_ft": "4-1"
-  },
-  {
    "id": 902927339,
    "home": "Akaki Kality (w)",
    "away": "Fasil Kenema (w)",
@@ -186,10 +129,7 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "dc",
-    "over_under_3_5"
+    "1x2"
    ],
    "stored_ft": "0-1"
   },
@@ -211,9 +151,7 @@
     "1x2",
     "both_teams_to_score",
     "dc",
-    "ou15",
-    "over_under_1_5",
-    "over_under_2_5"
+    "over_under_1_5"
    ],
    "stored_ft": "1-3"
   }

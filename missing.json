@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-29 23:12",
- "count": 4,
+ "updated_utc": "2026-12-29 23:27",
+ "count": 5,
  "matches": [
   {
    "id": 902918692,
@@ -75,6 +75,49 @@
     "dc",
     "over_under_0_5"
    ]
+  },
+  {
+   "id": 902862999,
+   "home": "Benfica",
+   "away": "Sporting Lisbon",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "sport": "football",
+   "kickoff_eat": "2026-12-29 23:45",
+   "kickoff_utc": "2026-12-29 20:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_0_4",
+    "over_under_2_5",
+    "over_under_5_5",
+    "over_under_6_5",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t2_3",
+    "pb_cor_ou_t2_3_5",
+    "pb_y_iou_t1_2_5",
+    "pbx_1x2_10m",
+    "pbx_fls_ou_28_5",
+    "pbx_tgbts_2_5"
+   ],
+   "stored_ft": "3-1"
   }
  ]
 }

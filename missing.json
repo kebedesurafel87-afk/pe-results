@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-29 06:25",
- "count": 3,
+ "updated_utc": "2026-12-29 06:40",
+ "count": 2,
  "matches": [
   {
    "id": 902918692,
@@ -37,28 +37,6 @@
     "dc",
     "over_under_3_5"
    ]
-  },
-  {
-   "id": 902928621,
-   "home": "Necaxa",
-   "away": "Morelia",
-   "league": "Club Friendlies",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 19:00",
-   "kickoff_utc": "2026-12-28 16:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1x2",
-    "3_way",
-    "dc",
-    "mb_h2_1"
-   ],
-   "stored_ft": "1-0"
   }
  ]
 }

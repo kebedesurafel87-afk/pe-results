@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-28 23:40",
- "count": 7,
+ "updated_utc": "2026-12-29 00:25",
+ "count": 6,
  "matches": [
   {
    "id": 902904413,
@@ -65,33 +65,14 @@
    "sport": "football",
    "kickoff_eat": "2026-12-28 11:30",
    "kickoff_utc": "2026-12-28 08:30",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
-    "ft",
     "ht"
    ],
    "markets": [
-    "1st_half_correct_score",
-    "1x2",
-    "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902920446,
-   "home": "Yangon City (w)",
-   "away": "Yangon United (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 12:00",
-   "kickoff_utc": "2026-12-28 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
+    "1st_half_correct_score"
    ],
-   "markets": [
-    "1x2"
-   ]
+   "stored_ft": "0-1"
   },
   {
    "id": 902927339,

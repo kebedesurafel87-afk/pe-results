@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-29 17:56",
- "count": 6,
+ "updated_utc": "2026-12-29 18:11",
+ "count": 4,
  "matches": [
   {
    "id": 902918692,
@@ -85,65 +85,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "pbx_weh"
-   ]
-  },
-  {
-   "id": 902930116,
-   "home": "Al Wehda Mecca",
-   "away": "Jeddah Club",
-   "league": "1st Division",
-   "country": "Saudi Arabia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-29 18:25",
-   "kickoff_utc": "2026-12-29 15:25",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_correct_score",
-    "1st_half_double_chance",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5"
-   ]
-  },
-  {
-   "id": 902932123,
-   "home": "Bahla",
-   "away": "Al Musannah",
-   "league": "Professional League",
-   "country": "Oman",
-   "sport": "football",
-   "kickoff_eat": "2026-12-29 18:25",
-   "kickoff_utc": "2026-12-29 15:25",
-   "status": "no_result",
-   "needs": [
-    "corners",
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_1_5",
-    "pb_cor_ou_9_5",
     "pbx_weh"
    ]
   }

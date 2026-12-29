@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-29 09:10",
- "count": 3,
+ "updated_utc": "2026-12-29 10:55",
+ "count": 2,
  "matches": [
   {
    "id": 902918692,
@@ -36,24 +36,6 @@
     "1x2",
     "dc",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902930594,
-   "home": "Northern United FC",
-   "away": "Friends United",
-   "league": "Delhi Senior Division",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-29 09:30",
-   "kickoff_utc": "2026-12-29 06:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "over_under_1_5"
    ]
   }
  ]

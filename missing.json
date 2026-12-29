@@ -1,25 +1,7 @@
 {
- "updated_utc": "2026-12-29 00:25",
- "count": 6,
+ "updated_utc": "2026-12-29 06:25",
+ "count": 3,
  "matches": [
-  {
-   "id": 902904413,
-   "home": "Phnom Penh City FC",
-   "away": "Chheu Tom FC",
-   "league": "League 2",
-   "country": "Cambodia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 11:30",
-   "kickoff_utc": "2026-12-27 08:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_3_5"
-   ]
-  },
   {
    "id": 902918692,
    "home": "Safa Beirut U20",
@@ -55,43 +37,6 @@
     "dc",
     "over_under_3_5"
    ]
-  },
-  {
-   "id": 902920445,
-   "home": "Adamas United SA U21",
-   "away": "Bidhannagar U21",
-   "league": "RFDL U21",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 11:30",
-   "kickoff_utc": "2026-12-28 08:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_correct_score"
-   ],
-   "stored_ft": "0-1"
-  },
-  {
-   "id": 902927339,
-   "home": "Akaki Kality (w)",
-   "away": "Fasil Kenema (w)",
-   "league": "Higher league Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-28 16:00",
-   "kickoff_utc": "2026-12-28 13:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2"
-   ],
-   "stored_ft": "0-1"
   },
   {
    "id": 902928621,

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29 11:25",
+ "updated_utc": "2026-12-29 11:41",
  "count": 3,
  "matches": [
   {
@@ -39,39 +39,25 @@
    ]
   },
   {
-   "id": 902843039,
-   "home": "Melbourne Victory",
-   "away": "Wellington Phoenix",
-   "league": "A-League",
-   "country": "Australia",
+   "id": 902930458,
+   "home": "Thitsar Arman FC (W)",
+   "away": "Yadanarbon (W)",
+   "league": "League Women",
+   "country": "Myanmar",
    "sport": "football",
-   "kickoff_eat": "2026-12-29 11:45",
-   "kickoff_utc": "2026-12-29 08:45",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2026-12-29 12:00",
+   "kickoff_utc": "2026-12-29 09:00",
+   "status": "no_result",
    "needs": [
-    "cards",
-    "corners"
+    "ft"
    ],
    "markets": [
-    "1st_half_double_chance",
-    "1st_half_over_under_2_5",
     "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "competitor1_to_win_either_half",
     "dc",
     "double_chance",
-    "handicap_hcp_2_0",
-    "mb_shots_on_target_ft_17",
     "over_under_2_5",
-    "over_under_3_5",
-    "pb_cor_ou_10_5",
-    "pb_cor_ou_t1_4_5",
-    "pb_y_ou_3"
-   ],
-   "stored_ft": "1-2"
+    "over_under_3_5"
+   ]
   }
  ]
 }

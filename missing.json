@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30 16:06",
- "count": 11,
+ "updated_utc": "2026-12-30 16:21",
+ "count": 9,
  "matches": [
   {
    "id": 902918692,
@@ -68,15 +68,13 @@
    "kickoff_utc": "2026-12-30 11:00",
    "status": "no_result",
    "needs": [
-    "corners",
     "ft"
    ],
    "markets": [
     "1x2",
     "3_way",
     "dc",
-    "over_under_3_5",
-    "pb_cor_ou_8_5"
+    "over_under_3_5"
    ]
   },
   {
@@ -190,63 +188,6 @@
     "double_chance",
     "over_under_1_5"
    ]
-  },
-  {
-   "id": 902918335,
-   "home": "Al Naft",
-   "away": "Al Zawraa",
-   "league": "Stars League",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 16:30",
-   "kickoff_utc": "2026-12-30 13:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_double_chance",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "draw_no_bet",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_both_teams_to_score_2_5",
-    "pb_cor_ou_7_5",
-    "pbx_ou_h2_0_5"
-   ],
-   "stored_ft": "1-2"
-  },
-  {
-   "id": 902918338,
-   "home": "Minaa",
-   "away": "Al Shorta SC",
-   "league": "Stars League",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 16:30",
-   "kickoff_utc": "2026-12-30 13:30",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_ou_8_5"
-   ],
-   "stored_ft": "1-1"
   }
  ]
 }

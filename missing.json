@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-29 23:42",
- "count": 4,
+ "updated_utc": "2026-12-30 06:12",
+ "count": 2,
  "matches": [
   {
    "id": 902918692,
@@ -36,44 +36,6 @@
     "1x2",
     "dc",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902930458,
-   "home": "Thitsar Arman FC (W)",
-   "away": "Yadanarbon (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-29 12:00",
-   "kickoff_utc": "2026-12-29 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "double_chance",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902910925,
-   "home": "Al Geish",
-   "away": "Ceramika Cleopatra",
-   "league": "Premier League",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-29 18:00",
-   "kickoff_utc": "2026-12-29 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "over_under_0_5"
    ]
   }
  ]

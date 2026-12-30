@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30 17:51",
- "count": 10,
+ "updated_utc": "2026-12-30 18:06",
+ "count": 9,
  "matches": [
   {
    "id": 902918692,
@@ -180,37 +180,6 @@
     "double_chance",
     "over_under_1_5"
    ]
-  },
-  {
-   "id": 902932121,
-   "home": "Seeb",
-   "away": "Al Shabab Sib",
-   "league": "Professional League",
-   "country": "Oman",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 18:15",
-   "kickoff_utc": "2026-12-30 15:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_double_chance",
-    "1st_half_draw_no_bet",
-    "1x2",
-    "both_teams_to_score",
-    "btts",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "over_under_2_5",
-    "pb_cor_ou_8",
-    "pb_cor_ou_8_5",
-    "pbx_iou_t1_h1_0_5"
-   ],
-   "stored_ft": "1-0"
   }
  ]
 }

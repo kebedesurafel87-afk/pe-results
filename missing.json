@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30 21:22",
- "count": 11,
+ "updated_utc": "2026-12-30 21:37",
+ "count": 10,
  "matches": [
   {
    "id": 902918692,
@@ -70,27 +70,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
-    "both_teams_to_score",
     "dc",
-    "double_chance",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902937793,
-   "home": "Duhok U21",
-   "away": "Al Zawra'a U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 14:00",
-   "kickoff_utc": "2026-12-30 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
     "double_chance",
     "over_under_2_5"
    ]
@@ -157,6 +137,23 @@
    ]
   },
   {
+   "id": 902937793,
+   "home": "Duhok U21",
+   "away": "Al Zawra'a U21",
+   "league": "League U21",
+   "country": "Iraq",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 14:00",
+   "kickoff_utc": "2026-12-30 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "over_under_2_5"
+   ]
+  },
+  {
    "id": 902934547,
    "home": "Team FC Cairo",
    "away": "Dayrout",
@@ -206,38 +203,6 @@
     "over_under_4_5",
     "pbx_rtg_2_5"
    ]
-  },
-  {
-   "id": 902879735,
-   "home": "Club Atletico Tijuana",
-   "away": "Indios Juarez",
-   "league": "Club Friendlies",
-   "country": "World",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 21:00",
-   "kickoff_utc": "2026-12-30 18:00",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "dc",
-    "double_chance",
-    "draw_no_bet",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_weh_t1"
-   ],
-   "stored_ft": "2-2"
   }
  ]
 }

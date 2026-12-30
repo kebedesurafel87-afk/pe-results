@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30 13:43",
- "count": 8,
+ "updated_utc": "2026-12-30 14:51",
+ "count": 9,
  "matches": [
   {
    "id": 902918692,
@@ -54,7 +54,6 @@
    "markets": [
     "1x2",
     "both_teams_to_score",
-    "dc",
     "over_under_4_5"
    ]
   },
@@ -104,9 +103,7 @@
     "mb_ft_19",
     "ou25",
     "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_dc_h2"
+    "over_under_2_5"
    ]
   },
   {
@@ -124,8 +121,7 @@
    ],
    "markets": [
     "double_chance",
-    "over_under_2_5",
-    "over_under_3_5"
+    "over_under_2_5"
    ]
   },
   {
@@ -147,8 +143,7 @@
     "double_chance",
     "ou25",
     "over_under_1_5",
-    "over_under_2_5",
-    "pbx_dc_h2"
+    "over_under_2_5"
    ]
   },
   {
@@ -174,9 +169,43 @@
     "ou25",
     "over_under_1_5",
     "over_under_2_5",
-    "over_under_3_5",
-    "pbx_dc_h2"
+    "over_under_3_5"
    ]
+  },
+  {
+   "id": 902930118,
+   "home": "Al Saqer",
+   "away": "Hajer",
+   "league": "1st Division",
+   "country": "Saudi Arabia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 15:20",
+   "kickoff_utc": "2026-12-30 12:20",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "both_teams_to_score",
+    "btts",
+    "dc",
+    "double_chance",
+    "draw_no_bet",
+    "handicap_hcp_1_0",
+    "mb_h1_11412",
+    "ou15",
+    "ou25",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "pb_cor_ou_8_5",
+    "pbx_tsg_t1"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

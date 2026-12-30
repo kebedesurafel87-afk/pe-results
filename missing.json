@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30 14:51",
- "count": 9,
+ "updated_utc": "2026-12-30 15:06",
+ "count": 14,
  "matches": [
   {
    "id": 902918692,
@@ -173,37 +173,155 @@
    ]
   },
   {
-   "id": 902930118,
-   "home": "Al Saqer",
-   "away": "Hajer",
-   "league": "1st Division",
-   "country": "Saudi Arabia",
+   "id": 902934517,
+   "home": "Tersana",
+   "away": "Tanta",
+   "league": "2nd Division A",
+   "country": "Egypt",
    "sport": "football",
-   "kickoff_eat": "2026-12-30 15:20",
-   "kickoff_utc": "2026-12-30 12:20",
+   "kickoff_eat": "2026-12-30 15:30",
+   "kickoff_utc": "2026-12-30 12:30",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners"
    ],
    "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1st_half_over_under_0_5",
+    "1st_half_correct_score",
     "1x2",
-    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "pb_cor_ou_8_5",
+    "pb_cor_ou_9"
+   ],
+   "stored_ft": "1-0"
+  },
+  {
+   "id": 902934546,
+   "home": "Maleyet Kafr El Zayiat",
+   "away": "Ismaily",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 15:30",
+   "kickoff_utc": "2026-12-30 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "3-1"
+  },
+  {
+   "id": 902934547,
+   "home": "Team FC Cairo",
+   "away": "Dayrout",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 15:30",
+   "kickoff_utc": "2026-12-30 12:30",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
     "btts",
     "dc",
     "double_chance",
-    "draw_no_bet",
-    "handicap_hcp_1_0",
-    "mb_h1_11412",
-    "ou15",
+    "mb_h2_11412",
     "ou25",
-    "over_under_0_5",
+    "over_under_1_5",
+    "pb_cor_ou_9"
+   ]
+  },
+  {
+   "id": 902935250,
+   "home": "Delta United",
+   "away": "Al Nasr Cairo",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 15:30",
+   "kickoff_utc": "2026-12-30 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_2_0",
+    "ou25",
+    "over_under_1_5",
+    "pb_cor_ou_7_5"
+   ],
+   "stored_ft": "0-1"
+  },
+  {
+   "id": 902934580,
+   "home": "Baladeyet Al-Mahalla",
+   "away": "Proxy SC",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 15:30",
+   "kickoff_utc": "2026-12-30 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "dc",
+    "double_chance",
+    "ou25",
+    "over_under_1_5",
+    "pb_cor_ou_8_5"
+   ],
+   "stored_ft": "0-0"
+  },
+  {
+   "id": 902935251,
+   "home": "El Daklyeh",
+   "away": "El Mansoura",
+   "league": "2nd Division A",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2026-12-30 15:30",
+   "kickoff_utc": "2026-12-30 12:30",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "dc",
+    "double_chance",
+    "ou25",
     "over_under_1_5",
     "over_under_2_5",
-    "pb_cor_ou_8_5",
-    "pbx_tsg_t1"
+    "pb_cor_ou_8_5"
    ],
    "stored_ft": "2-1"
   }

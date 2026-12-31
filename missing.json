@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 19:38",
- "count": 7,
+ "updated_utc": "2026-12-31 20:09",
+ "count": 6,
  "matches": [
   {
    "id": 902937792,
@@ -124,24 +124,6 @@
     "mb_h2_1",
     "over_under_1_5",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902941031,
-   "home": "MS Hapoel Lod",
-   "away": "Maccabi Ironi Amishav PT",
-   "league": "Liga Bet",
-   "country": "Israel",
-   "sport": "football",
-   "kickoff_eat": "2026-12-31 20:00",
-   "kickoff_utc": "2026-12-31 17:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "mb_h1_17"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 00:22",
- "count": 17,
+ "updated_utc": "2026-12-31 08:37",
+ "count": 18,
  "matches": [
   {
    "id": 902918692,
@@ -554,6 +554,24 @@
     "1x2"
    ],
    "stored_ft": "2-1"
+  },
+  {
+   "id": 5783669465,
+   "home": "Batu Ketema",
+   "away": "Menge Belashangul",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-31 09:00",
+   "kickoff_utc": "2026-12-31 06:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
   }
  ]
 }

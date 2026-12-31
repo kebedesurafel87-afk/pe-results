@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 15:53",
- "count": 7,
+ "updated_utc": "2026-12-31 16:53",
+ "count": 6,
  "matches": [
   {
    "id": 902937792,
@@ -118,34 +118,6 @@
    ],
    "markets": [
     "dc"
-   ]
-  },
-  {
-   "id": 5783599309,
-   "home": "Shashemene City",
-   "away": "Dire Dawa",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-31 15:30",
-   "kickoff_utc": "2026-12-31 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "mb_ft_10037",
-    "mb_ft_10038",
-    "mb_ft_19",
-    "mb_h1_8",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_5_5"
    ]
   }
  ]

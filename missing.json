@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 15:38",
- "count": 9,
+ "updated_utc": "2026-12-31 15:53",
+ "count": 7,
  "matches": [
   {
    "id": 902937792,
@@ -117,25 +117,7 @@
     "ft"
    ],
    "markets": [
-    "1x2",
     "dc"
-   ]
-  },
-  {
-   "id": 5783679279,
-   "home": "Kirkos Addis Ababa (Women)",
-   "away": "Kedus Giorgis (Women)",
-   "league": "Higher League Women",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-31 10:00",
-   "kickoff_utc": "2026-12-31 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -164,48 +146,6 @@
     "over_under_2_5",
     "over_under_3_5",
     "over_under_5_5"
-   ]
-  },
-  {
-   "id": 902936354,
-   "home": "Pyramids",
-   "away": "National Bank (EGP)",
-   "league": "Egypt Cup",
-   "country": "Egypt",
-   "sport": "football",
-   "kickoff_eat": "2026-12-31 16:00",
-   "kickoff_utc": "2026-12-31 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "3_way",
-    "3_way_over_under_1_5",
-    "3_way_over_under_4_5",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_no_bet",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
-    "dc",
-    "double_chance",
-    "double_chance_over_under_3_5",
-    "ou15",
-    "ou25",
-    "ou35",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_rbts",
-    "pbx_rtgwo_t1_1_5"
    ]
   }
  ]

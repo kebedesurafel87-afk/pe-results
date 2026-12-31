@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 00:07",
- "count": 16,
+ "updated_utc": "2026-12-31 00:22",
+ "count": 17,
  "matches": [
   {
    "id": 902918692,
@@ -535,6 +535,25 @@
     "pbx_y_iou_t1_h2_1_5"
    ],
    "stored_ft": "1-1"
+  },
+  {
+   "id": 902937582,
+   "home": "Ypiranga RS",
+   "away": "Sao Luiz",
+   "league": "Club Friendlies",
+   "country": "World",
+   "sport": "football",
+   "kickoff_eat": "2026-12-31 00:45",
+   "kickoff_utc": "2026-12-30 21:45",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1x2"
+   ],
+   "stored_ft": "2-1"
   }
  ]
 }

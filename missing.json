@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 10:08",
- "count": 8,
+ "updated_utc": "2026-12-31 12:38",
+ "count": 10,
  "matches": [
   {
    "id": 902937792,
@@ -159,6 +159,46 @@
    ],
    "markets": [
     "1x2"
+   ]
+  },
+  {
+   "id": 1030375355,
+   "home": "Lideta",
+   "away": "Addis Ketema SC",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-31 13:00",
+   "kickoff_utc": "2026-12-31 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "mb_ft_11412",
+    "mb_ft_19",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 5783599306,
+   "home": "Lideta Kifle Ketema",
+   "away": "Addis Ketema",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-31 13:00",
+   "kickoff_utc": "2026-12-31 10:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "ou25"
    ]
   }
  ]

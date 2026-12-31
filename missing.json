@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-31 16:53",
- "count": 6,
+ "updated_utc": "2026-12-31 17:38",
+ "count": 7,
  "matches": [
   {
    "id": 902937792,
@@ -118,6 +118,35 @@
    ],
    "markets": [
     "dc"
+   ]
+  },
+  {
+   "id": 5783669842,
+   "home": "Melka Nono Kefleketema",
+   "away": "Burayu",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2026-12-31 18:00",
+   "kickoff_utc": "2026-12-31 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "mb_ft_19",
+    "mb_h1_1",
+    "mb_h1_19",
+    "mb_h2_1",
+    "ou15",
+    "ou25",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31 18:38",
+ "updated_utc": "2026-12-31 19:38",
  "count": 7,
  "matches": [
   {
@@ -104,23 +104,6 @@
    ]
   },
   {
-   "id": 5783669465,
-   "home": "Batu Ketema",
-   "away": "Menge Belashangul",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2026-12-31 09:00",
-   "kickoff_utc": "2026-12-31 06:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
    "id": 5783669842,
    "home": "Melka Nono Kefleketema",
    "away": "Burayu",
@@ -138,12 +121,27 @@
     "dc",
     "double_chance",
     "mb_ft_19",
-    "mb_h1_1",
     "mb_h2_1",
-    "over_under_0_5",
     "over_under_1_5",
-    "over_under_2_5",
     "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902941031,
+   "home": "MS Hapoel Lod",
+   "away": "Maccabi Ironi Amishav PT",
+   "league": "Liga Bet",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2026-12-31 20:00",
+   "kickoff_utc": "2026-12-31 17:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "mb_h1_17"
    ]
   }
  ]

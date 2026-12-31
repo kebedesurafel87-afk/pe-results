@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-30 23:07",
- "count": 18,
+ "updated_utc": "2026-12-31 00:07",
+ "count": 16,
  "matches": [
   {
    "id": 902918692,
@@ -36,43 +36,6 @@
     "1x2",
     "dc",
     "over_under_3_5"
-   ]
-  },
-  {
-   "id": 902937804,
-   "home": "Zwekapin United (w)",
-   "away": "Myawady (W)",
-   "league": "League Women",
-   "country": "Myanmar",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 12:00",
-   "kickoff_utc": "2026-12-30 09:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902937791,
-   "home": "Al Jolan U21",
-   "away": "Erbil SC U21",
-   "league": "League U21",
-   "country": "Iraq",
-   "sport": "football",
-   "kickoff_eat": "2026-12-30 14:00",
-   "kickoff_utc": "2026-12-30 11:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc",
-    "double_chance",
-    "over_under_2_5"
    ]
   },
   {

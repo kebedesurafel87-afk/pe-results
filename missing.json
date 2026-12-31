@@ -1,26 +1,7 @@
 {
- "updated_utc": "2026-12-31 09:38",
- "count": 9,
+ "updated_utc": "2026-12-31 10:08",
+ "count": 8,
  "matches": [
-  {
-   "id": 902918693,
-   "home": "Racing Beirut U20",
-   "away": "Sagesse SC U20",
-   "league": "Lebanon U20 League",
-   "country": "Lebanon",
-   "sport": "football",
-   "kickoff_eat": "2026-12-27 13:00",
-   "kickoff_utc": "2026-12-27 10:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_3_5"
-   ]
-  },
   {
    "id": 902937792,
    "home": "Newroz SC U21",

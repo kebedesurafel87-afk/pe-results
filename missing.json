@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01 16:55",
+ "updated_utc": "2027-01-01 17:10",
  "count": 8,
  "matches": [
   {
@@ -162,14 +162,14 @@
    ]
   },
   {
-   "id": 902925881,
-   "home": "Bnei Yehoda",
-   "away": "Hapoel Acre",
-   "league": "Liga Leumit",
-   "country": "Israel",
+   "id": 902942766,
+   "home": "Nova Star",
+   "away": "Dubai United II",
+   "league": "2nd Division",
+   "country": "United Arab Emirates",
    "sport": "football",
-   "kickoff_eat": "2027-01-01 16:00",
-   "kickoff_utc": "2027-01-01 13:00",
+   "kickoff_eat": "2027-01-01 17:30",
+   "kickoff_utc": "2027-01-01 14:30",
    "status": "no_result",
    "needs": [
     "ft",
@@ -177,24 +177,11 @@
    ],
    "markets": [
     "1st_half_3_way",
-    "1st_half_double_chance",
-    "1st_half_over_under_1_5",
     "1x2",
     "3_way",
-    "both_teams_to_score",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
     "dc",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_4",
-    "highest_scoring_half",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5"
+    "double_chance",
+    "pbx_hsh"
    ]
   }
  ]

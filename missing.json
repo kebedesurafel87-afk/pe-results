@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-01 18:55",
- "count": 10,
+ "updated_utc": "2027-01-01 19:10",
+ "count": 9,
  "matches": [
   {
    "id": 902937792,
@@ -141,7 +141,6 @@
     "ht"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_correct_score",
     "1x2",
     "both_teams_to_score",
@@ -155,30 +154,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "pbx_hsh"
-   ]
-  },
-  {
-   "id": 5783761413,
-   "home": "Yeka",
-   "away": "Arba Minch",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-01 18:00",
-   "kickoff_utc": "2027-01-01 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "mb_ft_136",
-    "mb_ft_19",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5"
    ]
   },
   {
@@ -199,7 +174,6 @@
     "1st_half_over_under_0_5",
     "1st_half_over_under_1_5",
     "1x2",
-    "both_teams_to_score",
     "competitor1_over_under_0_5",
     "dc",
     "double_chance_both_teams_to_score",
@@ -208,9 +182,7 @@
     "over_under_0_5",
     "over_under_1_5",
     "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "pbx_1x2_10m"
+    "over_under_4_5"
    ]
   },
   {
@@ -238,8 +210,7 @@
     "ou15",
     "ou35",
     "over_under_1_5",
-    "over_under_4_5",
-    "pbx_1x2_10m"
+    "over_under_4_5"
    ]
   }
  ]

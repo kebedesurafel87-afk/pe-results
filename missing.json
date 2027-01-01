@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01 19:10",
+ "updated_utc": "2027-01-01 20:10",
  "count": 9,
  "matches": [
   {
@@ -137,11 +137,9 @@
    "kickoff_utc": "2027-01-01 12:30",
    "status": "no_result",
    "needs": [
-    "ft",
-    "ht"
+    "ft"
    ],
    "markets": [
-    "1st_half_correct_score",
     "1x2",
     "both_teams_to_score",
     "btts",
@@ -206,10 +204,8 @@
     "dc",
     "handicap_hcp_0_2",
     "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
     "ou15",
     "ou35",
-    "over_under_1_5",
     "over_under_4_5"
    ]
   }

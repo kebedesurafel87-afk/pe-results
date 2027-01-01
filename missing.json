@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-01 17:10",
- "count": 8,
+ "updated_utc": "2027-01-01 17:40",
+ "count": 13,
  "matches": [
   {
    "id": 902937792,
@@ -154,7 +154,6 @@
     "handicap_hcp_1_0",
     "odd_even",
     "ou15",
-    "ou25",
     "over_under_1_5",
     "over_under_2_5",
     "pb_cor_ou_7_5",
@@ -172,16 +171,159 @@
    "kickoff_utc": "2027-01-01 14:30",
    "status": "no_result",
    "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "3_way",
+    "dc",
+    "double_chance"
+   ]
+  },
+  {
+   "id": 902936355,
+   "home": "Al Ahly Cairo",
+   "away": "Petrojet",
+   "league": "Egypt Cup",
+   "country": "Egypt",
+   "sport": "football",
+   "kickoff_eat": "2027-01-01 18:00",
+   "kickoff_utc": "2027-01-01 15:00",
+   "status": "no_result",
+   "needs": [
     "ft",
     "ht"
    ],
    "markets": [
     "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_correct_score",
     "1x2",
-    "3_way",
+    "3_way_over_under_1_5",
     "dc",
     "double_chance",
-    "pbx_hsh"
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "ou15",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_4_5"
+   ]
+  },
+  {
+   "id": 902941934,
+   "home": "Newington",
+   "away": "Armagh City",
+   "league": "Championship",
+   "country": "Northern Ireland",
+   "sport": "football",
+   "kickoff_eat": "2027-01-01 18:00",
+   "kickoff_utc": "2027-01-01 15:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_correct_score",
+    "1x2",
+    "3_way",
+    "both_teams_to_score",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_4",
+    "over_under_2_5",
+    "over_under_5_5"
+   ],
+   "stored_ft": "3-1"
+  },
+  {
+   "id": 5783761413,
+   "home": "Yeka",
+   "away": "Arba Minch",
+   "league": "Higher League",
+   "country": "Ethiopia",
+   "sport": "football",
+   "kickoff_eat": "2027-01-01 18:00",
+   "kickoff_utc": "2027-01-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "mb_ft_136",
+    "mb_ft_19",
+    "ou15",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902921069,
+   "home": "Colchester United",
+   "away": "Rotherham United",
+   "league": "League Two",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-01 18:00",
+   "kickoff_utc": "2027-01-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_1_5",
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "dc",
+    "double_chance_both_teams_to_score",
+    "handicap_hcp_0_2",
+    "handicap_hcp_2_0",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pbx_1x2_10m"
+   ]
+  },
+  {
+   "id": 902921110,
+   "home": "Swindon Town",
+   "away": "Crawley Town",
+   "league": "League Two",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-01 18:00",
+   "kickoff_utc": "2027-01-01 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "both_teams_to_score",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_1_5",
+    "dc",
+    "double_chance",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_1_0",
+    "ou15",
+    "ou35",
+    "over_under_1_5",
+    "over_under_4_5",
+    "pbx_1x2_10m"
    ]
   }
  ]

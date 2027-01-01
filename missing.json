@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01 15:55",
+ "updated_utc": "2027-01-01 16:10",
  "count": 11,
  "matches": [
   {
@@ -252,7 +252,6 @@
     "3_way",
     "both_teams_to_score",
     "competitor1_over_under_1_5",
-    "competitor1_over_under_2_5",
     "competitor2_total_0_5",
     "dc",
     "handicap_hcp_0_1",

@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-01 17:55",
- "count": 11,
+ "updated_utc": "2027-01-01 18:55",
+ "count": 10,
  "matches": [
   {
    "id": 902937792,
@@ -155,26 +155,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "pbx_hsh"
-   ]
-  },
-  {
-   "id": 902942766,
-   "home": "Nova Star",
-   "away": "Dubai United II",
-   "league": "2nd Division",
-   "country": "United Arab Emirates",
-   "sport": "football",
-   "kickoff_eat": "2027-01-01 17:30",
-   "kickoff_utc": "2027-01-01 14:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "double_chance"
    ]
   },
   {

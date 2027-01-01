@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01 15:10",
+ "updated_utc": "2027-01-01 15:40",
  "count": 11,
  "matches": [
   {
@@ -207,7 +207,6 @@
     "3_way",
     "dc",
     "mb_ft_136",
-    "mb_ft_19",
     "mb_ft_92",
     "ou15",
     "over_under_1_5",
@@ -233,21 +232,40 @@
    ]
   },
   {
-   "id": 5783757731,
-   "home": "Defence Force Addis Ababa",
-   "away": "Adama City",
-   "league": "Premier League",
-   "country": "Ethiopia",
+   "id": 902925881,
+   "home": "Bnei Yehoda",
+   "away": "Hapoel Acre",
+   "league": "Liga Leumit",
+   "country": "Israel",
    "sport": "football",
-   "kickoff_eat": "2027-01-01 15:30",
-   "kickoff_utc": "2027-01-01 12:30",
+   "kickoff_eat": "2027-01-01 16:00",
+   "kickoff_utc": "2027-01-01 13:00",
    "status": "no_result",
    "needs": [
-    "ft"
+    "ft",
+    "ht"
    ],
    "markets": [
+    "1st_half_3_way",
+    "1st_half_double_chance",
+    "1st_half_over_under_1_5",
     "1x2",
-    "ou15"
+    "3_way",
+    "both_teams_to_score",
+    "competitor1_over_under_1_5",
+    "competitor1_over_under_2_5",
+    "competitor2_total_0_5",
+    "dc",
+    "handicap_hcp_0_1",
+    "handicap_hcp_0_4",
+    "highest_scoring_half",
+    "ou15",
+    "ou25",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "over_under_5_5"
    ]
   }
  ]

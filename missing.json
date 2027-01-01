@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-01 13:10",
- "count": 6,
+ "updated_utc": "2027-01-01 13:40",
+ "count": 7,
  "matches": [
   {
    "id": 902937792,
@@ -123,6 +123,29 @@
     "mb_ft_19",
     "mb_h2_1",
     "over_under_1_5",
+    "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902947880,
+   "home": "Beitar Petah Tikva",
+   "away": "Hapoel Ironi Hod Hasharon",
+   "league": "Liga Bet",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2027-01-01 14:00",
+   "kickoff_utc": "2027-01-01 11:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc",
+    "double_chance",
+    "mb_ft_15",
+    "mb_ft_19",
+    "mb_ft_2",
     "over_under_3_5"
    ]
   }

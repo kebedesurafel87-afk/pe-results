@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-01 16:10",
- "count": 11,
+ "updated_utc": "2027-01-01 16:55",
+ "count": 8,
  "matches": [
   {
    "id": 902937792,
@@ -159,75 +159,6 @@
     "over_under_2_5",
     "pb_cor_ou_7_5",
     "pbx_hsh"
-   ]
-  },
-  {
-   "id": 5783748238,
-   "home": "Dessie Ketema",
-   "away": "Semien Shewa Debre Birhan",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-01 15:30",
-   "kickoff_utc": "2027-01-01 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "mb_ft_10037",
-    "mb_ft_15",
-    "mb_ft_19",
-    "mb_ft_91",
-    "ou15",
-    "ou35",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_5_5"
-   ]
-  },
-  {
-   "id": 1030375361,
-   "home": "Sululta Ketema",
-   "away": "Mekele 70 Enderta FC",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-01 15:30",
-   "kickoff_utc": "2027-01-01 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "mb_ft_136",
-    "mb_ft_92",
-    "ou15",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 5783748235,
-   "home": "Sululta Ketema",
-   "away": "Mekelle 70 Enderta",
-   "league": "Higher League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-01 15:30",
-   "kickoff_utc": "2027-01-01 12:30",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
    ]
   },
   {

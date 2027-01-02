@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02 15:42",
- "count": 33,
+ "updated_utc": "2027-01-02 15:57",
+ "count": 13,
  "matches": [
   {
    "id": 902937792,
@@ -148,7 +148,6 @@
     "mb_h1_1",
     "mb_h1_19",
     "ou15",
-    "ou25",
     "over_under_0_5",
     "over_under_1_5",
     "over_under_2_5",
@@ -216,72 +215,6 @@
    "stored_ft": "1-4"
   },
   {
-   "id": 902946577,
-   "home": "Esperance ST",
-   "away": "CA Bizertin",
-   "league": "Ligue 1",
-   "country": "Tunisia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902953684,
-   "home": "KCCA",
-   "away": "UPDF",
-   "league": "Premier League",
-   "country": "Uganda",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc"
-   ]
-  },
-  {
-   "id": 902942790,
-   "home": "Selangor",
-   "away": "Kelantan United",
-   "league": "Super League",
-   "country": "Malaysia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "3_way",
-    "btts",
-    "handicap_hcp_0_5",
-    "handicap_hcp_0_6",
-    "over_under_3_5",
-    "over_under_6_5",
-    "over_under_7_5",
-    "pbx_iou_t1_h1_1_5"
-   ]
-  },
-  {
    "id": 902951119,
    "home": "Wolaita Dicha",
    "away": "Sidama Bunna",
@@ -290,12 +223,10 @@
    "sport": "football",
    "kickoff_eat": "2027-01-02 16:00",
    "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "corners",
-    "corners_h1",
-    "ft",
-    "ht"
+    "corners_h1"
    ],
    "markets": [
     "1st_half_3_way",
@@ -320,71 +251,8 @@
     "pb_cor_ou_7_5",
     "pb_cor_ou_h1_3_5",
     "pbx_weh_t2"
-   ]
-  },
-  {
-   "id": 902952021,
-   "home": "Welwalo Adigrat",
-   "away": "Ethiopia Bunna",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
    ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "halftime_fulltime",
-    "handicap_hcp_0_1",
-    "handicap_hcp_2_0",
-    "mb_ft_15",
-    "odd_even",
-    "ou15",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_iou_t2_h2_0_5",
-    "pbx_rtgnlo_t2_1_5",
-    "pbx_tsg_t1_h1"
-   ]
-  },
-  {
-   "id": 902957040,
-   "home": "Fasil Kenema",
-   "away": "EEPCO FC",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou15",
-    "over_under_1_5",
-    "pbx_dc_h2",
-    "pbx_iou_t1_h1_0_5",
-    "pbx_ou_h2_0_5",
-    "pbx_rtg_1_5",
-    "pbx_tsg_t2"
-   ]
+   "stored_ft": "1-1"
   },
   {
    "id": 902844372,
@@ -395,12 +263,10 @@
    "sport": "football",
    "kickoff_eat": "2027-01-02 16:00",
    "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
     "1st_half_3_way",
@@ -436,7 +302,6 @@
     "double_chance_over_under_1_5",
     "double_chance_over_under_4_5",
     "draw_no_bet",
-    "exact_goals",
     "halftime_fulltime",
     "handicap_hcp_0_1",
     "handicap_hcp_0_2",
@@ -498,29 +363,8 @@
     "pbx_rtgnlo_t2_2_5",
     "pbx_tgbts_2_5",
     "pbx_weh"
-   ]
-  },
-  {
-   "id": 902946576,
-   "home": "Olympique Beja",
-   "away": "Club Africain",
-   "league": "Ligue 1",
-   "country": "Tunisia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
    ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "ou15",
-    "over_under_1_5"
-   ]
+   "stored_ft": "1-2"
   },
   {
    "id": 902893336,
@@ -531,15 +375,12 @@
    "sport": "football",
    "kickoff_eat": "2027-01-02 16:00",
    "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
+   "status": "result_saved_parts_missing",
    "needs": [
     "cards",
-    "corners",
-    "ft",
-    "ht"
+    "corners"
    ],
    "markets": [
-    "1st_half_3_way",
     "1st_half_handicap_hcp_1_0",
     "1st_half_over_under_0_5",
     "1x2",
@@ -553,246 +394,14 @@
     "competitor2_total_2_5",
     "dc",
     "double_chance",
-    "double_chance_both_teams_to_score",
     "double_chance_over_under_4_5",
     "handicap_hcp_0_3",
     "over_under_2_5",
     "pb_cor_ou_10",
     "pb_cor_ou_9_5",
     "pb_y_ou_5_5"
-   ]
-  },
-  {
-   "id": 902921269,
-   "home": "Wealdstone",
-   "away": "Aldershot Town",
-   "league": "National League",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
    ],
-   "markets": [
-    "1st_half_handicap_hcp_1_0",
-    "1x2",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902950312,
-   "home": "Zanaco",
-   "away": "Trident",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "btts"
-   ]
-  },
-  {
-   "id": 902934248,
-   "home": "US Biskra",
-   "away": "Olympique Akbou",
-   "league": "1st Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_over_under_0_5",
-    "1x2",
-    "dc",
-    "double_chance",
-    "ou25",
-    "over_under_1_5",
-    "over_under_4_5"
-   ]
-  },
-  {
-   "id": 902949138,
-   "home": "Chanmari FC",
-   "away": "Real Kashmir FC",
-   "league": "I League",
-   "country": "India",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "double_chance",
-    "handicap_hcp_2_0",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902934246,
-   "home": "MB Rouisset",
-   "away": "MC Oran",
-   "league": "1st Division",
-   "country": "Algeria",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "handicap_hcp_0_2",
-    "handicap_hcp_1_0",
-    "ou25",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
-  },
-  {
-   "id": 902942884,
-   "home": "Metlaoui",
-   "away": "PS. de Sakieta Eddaier",
-   "league": "Ligue 1",
-   "country": "Tunisia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902954203,
-   "home": "Airtel Kitara",
-   "away": "URA",
-   "league": "Premier League",
-   "country": "Uganda",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "competitor2_total_0_5",
-    "handicap_hcp_0_2"
-   ]
-  },
-  {
-   "id": 902946578,
-   "home": "AS Marsa",
-   "away": "Stade Tunisien",
-   "league": "Ligue 1",
-   "country": "Tunisia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "3_way",
-    "dc",
-    "double_chance"
-   ]
-  },
-  {
-   "id": 902943081,
-   "home": "Namungo FC",
-   "away": "Singida Black Stars FC",
-   "league": "Premier League",
-   "country": "Tanzania",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc",
-    "double_chance",
-    "handicap_hcp_2_0"
-   ]
-  },
-  {
-   "id": 902949608,
-   "home": "NAPSA Stars",
-   "away": "Kansanshi Dynamos",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts",
-    "over_under_1_5"
-   ]
-  },
-  {
-   "id": 902949545,
-   "home": "Nkana",
-   "away": "Power Dynamos",
-   "league": "Super League",
-   "country": "Zambia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts",
-    "over_under_1_5"
-   ]
+   "stored_ft": "0-0"
   },
   {
    "id": 902938555,
@@ -824,64 +433,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "pb_cor_ou_9_5"
-   ]
-  },
-  {
-   "id": 5784158927,
-   "home": "Fasil Kenema",
-   "away": "Ethio Electric",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "mb_ft_19",
-    "mb_h1_1"
-   ]
-  },
-  {
-   "id": 5783963677,
-   "home": "Welwalo Adigrat",
-   "away": "Ethiopian Buna",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
-   ]
-  },
-  {
-   "id": 5783947075,
-   "home": "Wolaitta Dicha",
-   "away": "Sidama Bunna",
-   "league": "Premier League",
-   "country": "Ethiopia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 16:00",
-   "kickoff_utc": "2027-01-02 13:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "dc",
-    "double_chance",
-    "over_under_2_5"
    ]
   }
  ]

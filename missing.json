@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02 15:12",
- "count": 7,
+ "updated_utc": "2027-01-02 15:27",
+ "count": 10,
  "matches": [
   {
    "id": 902937792,
@@ -153,6 +153,87 @@
     "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5"
+   ]
+  },
+  {
+   "id": 902937991,
+   "home": "Dubai United",
+   "away": "Al Ain",
+   "league": "Premier League",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 15:55",
+   "kickoff_utc": "2027-01-02 12:55",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "corners_h1",
+    "ft",
+    "ht"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_over_under_0_5",
+    "1x2",
+    "3_way_over_under_1_5",
+    "competitor1_over_under_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "competitor2_total_3_5",
+    "dc",
+    "double_chance",
+    "double_chance_over_under_1_5",
+    "handicap_hcp_3_0",
+    "highest_scoring_half",
+    "ou25",
+    "over_under_2_5",
+    "pb_cor_1x2_h1",
+    "pb_cor_ou_9_5"
+   ]
+  },
+  {
+   "id": 902937990,
+   "home": "Dhafra",
+   "away": "Ajman",
+   "league": "Premier League",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 15:55",
+   "kickoff_utc": "2027-01-02 12:55",
+   "status": "no_result",
+   "needs": [
+    "corners",
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "competitor2_total_0_5",
+    "dc",
+    "double_chance",
+    "ou25",
+    "pb_cor_ou_9",
+    "pb_cor_ou_9_5",
+    "pb_cor_ou_t1_3_5"
+   ]
+  },
+  {
+   "id": 902948806,
+   "home": "Al Ittifaq FC",
+   "away": "Al Bataeh",
+   "league": "1st Division",
+   "country": "United Arab Emirates",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 15:55",
+   "kickoff_utc": "2027-01-02 12:55",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "handicap_hcp_2_0",
+    "mb_h1_19",
+    "over_under_1_5"
    ]
   }
  ]

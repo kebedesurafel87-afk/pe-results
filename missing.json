@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02 17:58",
- "count": 49,
+ "updated_utc": "2027-01-02 18:13",
+ "count": 45,
  "matches": [
   {
    "id": 902937792,
@@ -175,47 +175,6 @@
     "over_under_1_5",
     "over_under_2_5",
     "pb_cor_ou_9_5"
-   ]
-  },
-  {
-   "id": 902943271,
-   "home": "Albinoleffe U20",
-   "away": "Inter Milan U20",
-   "league": "Primavera 1",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 17:00",
-   "kickoff_utc": "2027-01-02 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft",
-    "ht"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "dc",
-    "handicap_hcp_4_0",
-    "over_under_2_5",
-    "over_under_3_5",
-    "pbx_ou_h2_1_5"
-   ]
-  },
-  {
-   "id": 902943270,
-   "home": "Cesena U20",
-   "away": "Parma U20",
-   "league": "Primavera 1",
-   "country": "Italy",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 17:00",
-   "kickoff_utc": "2027-01-02 14:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -554,23 +513,6 @@
    "markets": [
     "1st_half_3_way",
     "1x2"
-   ]
-  },
-  {
-   "id": 902943259,
-   "home": "Havant & Waterlooville",
-   "away": "Chichester City",
-   "league": "Southern Premier League South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "dc"
    ]
   },
   {
@@ -918,108 +860,26 @@
    ]
   },
   {
-   "id": 902893335,
-   "home": "Girona CF",
-   "away": "CE Sabadell",
-   "league": "LaLiga 2",
-   "country": "Spain",
+   "id": 902932642,
+   "home": "Maccabi Netanya",
+   "away": "Hapoel Ramat Gan",
+   "league": "Premier League",
+   "country": "Israel",
    "sport": "football",
-   "kickoff_eat": "2027-01-02 18:15",
-   "kickoff_utc": "2027-01-02 15:15",
-   "status": "result_saved_parts_missing",
+   "kickoff_eat": "2027-01-02 18:30",
+   "kickoff_utc": "2027-01-02 15:30",
+   "status": "no_result",
    "needs": [
-    "cards",
-    "corners"
+    "ft"
    ],
    "markets": [
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_1_0",
     "1x2",
     "both_teams_to_score",
-    "btts",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_1_5",
-    "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "handicap_hcp_1_0",
-    "mb_fouls_ft_15",
-    "mb_offsides_ft_8",
-    "over_under_1_5",
-    "over_under_2_5",
-    "pb_cor_dc",
-    "pb_cor_ou_t1_5",
-    "pb_y_iou_t1_1_5",
-    "pb_y_ou_5_5"
-   ],
-   "stored_ft": "3-2"
-  },
-  {
-   "id": 902844368,
-   "home": "Levante UD",
-   "away": "Valencia CF",
-   "league": "LaLiga",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:15",
-   "kickoff_utc": "2027-01-02 15:15",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "cards",
-    "corners"
-   ],
-   "markets": [
-    "1st_half_both_teams_to_score",
-    "1st_half_double_chance",
-    "1st_half_handicap_hcp_0_1",
-    "1st_half_handicap_hcp_0_2",
-    "1st_half_handicap_hcp_1_0",
-    "1st_half_over_under_0_5",
-    "1st_half_over_under_1_5",
-    "1st_half_over_under_2_5",
-    "1x2",
-    "2nd_half_over_under_0_5",
-    "3_way",
-    "both_teams_to_score",
-    "btts",
-    "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
-    "competitor2_total_0_5",
-    "competitor2_total_1_5",
-    "competitor2_total_2_5",
-    "dc",
-    "double_chance",
-    "double_chance_both_teams_to_score",
-    "double_chance_over_under_1_5",
-    "draw_no_bet",
-    "handicap_hcp_0_1",
-    "handicap_hcp_0_2",
-    "handicap_hcp_0_3",
-    "handicap_hcp_2_0",
-    "highest_scoring_half",
-    "ou15",
-    "ou35",
-    "over_under_0_5",
-    "over_under_1_5",
-    "over_under_2_5",
-    "over_under_3_5",
-    "over_under_4_5",
-    "over_under_5_5",
-    "pb_cor_ou_9",
-    "pb_cor_ou_9_5",
-    "pb_cor_ou_t1_5_5",
-    "pb_cor_ou_t1_6_5",
-    "pb_cor_ou_t2_3_5",
-    "pb_y_iou_t2_2_5",
-    "pb_y_ou_5_5",
-    "pbx_1x2_15m",
-    "pbx_fls_ou_28_5",
-    "pbx_fls_ou_29_5",
-    "pbx_fls_ou_t1_11_5",
-    "pbx_fls_ou_t2_13_5",
-    "pbx_gm_0_15"
-   ],
-   "stored_ft": "0-0"
+    "over_under_2_5"
+   ]
   }
  ]
 }

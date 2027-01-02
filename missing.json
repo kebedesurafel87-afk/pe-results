@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02 20:28",
- "count": 44,
+ "updated_utc": "2027-01-02 20:43",
+ "count": 43,
  "matches": [
   {
    "id": 902937792,
@@ -779,7 +779,6 @@
    ],
    "markets": [
     "1x2",
-    "competitor1_over_under_0_5",
     "competitor2_total_0_5",
     "over_under_2_5"
    ]
@@ -798,8 +797,7 @@
     "ft"
    ],
    "markets": [
-    "both_teams_to_score",
-    "competitor1_over_under_0_5"
+    "both_teams_to_score"
    ]
   },
   {
@@ -820,7 +818,6 @@
     "1st_half_3_way",
     "1x2",
     "3_way",
-    "both_teams_to_score",
     "competitor1_over_under_0_5",
     "competitor1_over_under_1_5",
     "competitor1_over_under_2_5",
@@ -852,31 +849,6 @@
     "double_chance",
     "over_under_2_5"
    ]
-  },
-  {
-   "id": 902937780,
-   "home": "UD Salamanca",
-   "away": "UD Logrones",
-   "league": "Primera Division RFEF Group 1",
-   "country": "Spain",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 20:45",
-   "kickoff_utc": "2027-01-02 17:45",
-   "status": "result_saved_parts_missing",
-   "needs": [
-    "corners"
-   ],
-   "markets": [
-    "1st_half_3_way",
-    "1x2",
-    "both_teams_to_score",
-    "competitor1_over_under_0_5",
-    "dc",
-    "double_chance",
-    "pb_cor_ou_3w_8",
-    "pbx_tgbts_2_5"
-   ],
-   "stored_ft": "1-1"
   }
  ]
 }

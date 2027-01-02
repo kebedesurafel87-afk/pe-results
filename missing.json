@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02 09:42",
- "count": 9,
+ "updated_utc": "2027-01-02 09:57",
+ "count": 8,
  "matches": [
   {
    "id": 902937792,
@@ -179,26 +179,6 @@
     "pb_y_iou_t2_1_5"
    ],
    "stored_ft": "2-3"
-  },
-  {
-   "id": 902929198,
-   "home": "Western Sydney (W)",
-   "away": "Adelaide United (W)",
-   "league": "W-League",
-   "country": "Australia",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 10:00",
-   "kickoff_utc": "2027-01-02 07:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "btts",
-    "dc",
-    "over_under_1_5",
-    "over_under_2_5"
-   ]
   }
  ]
 }

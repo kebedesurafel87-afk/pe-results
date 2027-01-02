@@ -1,6 +1,6 @@
 {
- "updated_utc": "2027-01-02 18:28",
- "count": 46,
+ "updated_utc": "2027-01-02 18:43",
+ "count": 44,
  "matches": [
   {
    "id": 902937792,
@@ -281,168 +281,6 @@
    ]
   },
   {
-   "id": 902948817,
-   "home": "Grimsby Borough",
-   "away": "Lincoln United",
-   "league": "NPL Division One North Midlands",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902949133,
-   "home": "Worcester Raiders",
-   "away": "Hartpury University",
-   "league": "SPL Division One South",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902949322,
-   "home": "Nuneaton Town",
-   "away": "Sutton Coldfield Town",
-   "league": "NPL Division One North Midlands",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902957280,
-   "home": "Egham Town",
-   "away": "Westfield",
-   "league": "IPL Division One North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902957278,
-   "home": "Grays Athletic",
-   "away": "Concord Rangers",
-   "league": "IPL Division One North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902957271,
-   "home": "Walthamstow",
-   "away": "Tilbury",
-   "league": "IPL Division One North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902957264,
-   "home": "Raynes Park Vale",
-   "away": "Kingstonian",
-   "league": "IPL Division One North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
-   ]
-  },
-  {
-   "id": 902957262,
-   "home": "Brightlingsea Regent",
-   "away": "Felixstowe & Walton United",
-   "league": "IPL Division One North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score",
-    "dc"
-   ]
-  },
-  {
-   "id": 902948824,
-   "home": "Moneyfields",
-   "away": "Bognor Regis Town",
-   "league": "IPL Division One North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2",
-    "both_teams_to_score"
-   ]
-  },
-  {
    "id": 902957269,
    "home": "Southall",
    "away": "Hendon",
@@ -476,23 +314,6 @@
    "markets": [
     "1x2",
     "dc"
-   ]
-  },
-  {
-   "id": 902944064,
-   "home": "Loughborough Univesity",
-   "away": "Mickleover Sports",
-   "league": "NPL Division One North Midlands",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -533,6 +354,59 @@
     "3_way",
     "competitor2_total_0_5",
     "double_chance"
+   ]
+  },
+  {
+   "id": 902957264,
+   "home": "Raynes Park Vale",
+   "away": "Kingstonian",
+   "league": "IPL Division One North",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 18:00",
+   "kickoff_utc": "2027-01-02 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2"
+   ]
+  },
+  {
+   "id": 902957262,
+   "home": "Brightlingsea Regent",
+   "away": "Felixstowe & Walton United",
+   "league": "IPL Division One North",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 18:00",
+   "kickoff_utc": "2027-01-02 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902957280,
+   "home": "Egham Town",
+   "away": "Westfield",
+   "league": "IPL Division One North",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 18:00",
+   "kickoff_utc": "2027-01-02 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "dc"
    ]
   },
   {
@@ -622,6 +496,23 @@
    ]
   },
   {
+   "id": 902957278,
+   "home": "Grays Athletic",
+   "away": "Concord Rangers",
+   "league": "IPL Division One North",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 18:00",
+   "kickoff_utc": "2027-01-02 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "dc"
+   ]
+  },
+  {
    "id": 902957277,
    "home": "Little Oakley",
    "away": "Witham Town",
@@ -656,6 +547,23 @@
    ]
   },
   {
+   "id": 902957271,
+   "home": "Walthamstow",
+   "away": "Tilbury",
+   "league": "IPL Division One North",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 18:00",
+   "kickoff_utc": "2027-01-02 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score"
+   ]
+  },
+  {
    "id": 902943706,
    "home": "Ashton United",
    "away": "Curzon Ashton",
@@ -670,6 +578,23 @@
    ],
    "markets": [
     "1x2",
+    "dc"
+   ]
+  },
+  {
+   "id": 902949133,
+   "home": "Worcester Raiders",
+   "away": "Hartpury University",
+   "league": "SPL Division One South",
+   "country": "England",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 18:00",
+   "kickoff_utc": "2027-01-02 15:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
     "dc"
    ]
   },
@@ -761,23 +686,6 @@
     "1x2",
     "dc",
     "over_under_0_5"
-   ]
-  },
-  {
-   "id": 902931539,
-   "home": "Spennymoor Town",
-   "away": "Worksop Town",
-   "league": "National League North",
-   "country": "England",
-   "sport": "football",
-   "kickoff_eat": "2027-01-02 18:00",
-   "kickoff_utc": "2027-01-02 15:00",
-   "status": "no_result",
-   "needs": [
-    "ft"
-   ],
-   "markets": [
-    "1x2"
    ]
   },
   {
@@ -880,35 +788,152 @@
    ]
   },
   {
-   "id": 902937085,
-   "home": "Al Wasl SC",
-   "away": "Al Nasr Dubai",
-   "league": "Premier League",
-   "country": "United Arab Emirates",
+   "id": 902893726,
+   "home": "AE Pafos",
+   "away": "AEK Larnaca",
+   "league": "1st Division",
+   "country": "Cyprus",
    "sport": "football",
-   "kickoff_eat": "2027-01-02 18:45",
-   "kickoff_utc": "2027-01-02 15:45",
+   "kickoff_eat": "2027-01-02 19:00",
+   "kickoff_utc": "2027-01-02 16:00",
    "status": "result_saved_parts_missing",
    "needs": [
     "corners"
    ],
    "markets": [
-    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
     "1st_half_over_under_0_5",
     "1st_half_over_under_2_5",
     "1x2",
     "both_teams_to_score",
-    "competitor1_over_under_1_5",
+    "btts",
+    "competitor1_over_under_0_5",
     "competitor2_total_0_5",
     "dc",
     "double_chance",
-    "ou25",
+    "handicap_hcp_0_2",
+    "ou15",
+    "over_under_0_5",
+    "over_under_1_5",
     "over_under_2_5",
     "over_under_3_5",
-    "pb_cor_1x2",
-    "pb_cor_ou_9"
+    "over_under_4_5",
+    "pb_cor_ou_8_5"
    ],
    "stored_ft": "2-2"
+  },
+  {
+   "id": 902803649,
+   "home": "Stade Brest",
+   "away": "Olympique Marseille",
+   "league": "Ligue 1",
+   "country": "France",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 19:00",
+   "kickoff_utc": "2027-01-02 16:00",
+   "status": "result_saved_parts_missing",
+   "needs": [
+    "cards",
+    "corners"
+   ],
+   "markets": [
+    "1st_half_3_way",
+    "1st_half_both_teams_to_score",
+    "1st_half_double_chance",
+    "1st_half_handicap_hcp_0_1",
+    "1st_half_handicap_hcp_2_0",
+    "1st_half_over_under_0_5",
+    "1st_half_over_under_2",
+    "1st_half_over_under_2_5",
+    "1x2",
+    "2nd_half_handicap_hcp_1_0",
+    "3_way",
+    "3_way_both_teams_to_score",
+    "both_teams_to_score",
+    "btts",
+    "competitor1_over_under_0_5",
+    "competitor1_over_under_2_5",
+    "competitor1_over_under_3_5",
+    "competitor2_total_0_5",
+    "competitor2_total_1_5",
+    "competitor2_total_2_5",
+    "competitor2_total_3_5",
+    "dc",
+    "double_chance",
+    "double_chance_both_teams_to_score",
+    "draw_no_bet",
+    "handicap_hcp_0_2",
+    "handicap_hcp_0_3",
+    "handicap_hcp_2_0",
+    "ou15",
+    "ou25",
+    "ou35",
+    "over_under_0_5",
+    "over_under_1_5",
+    "over_under_2_5",
+    "over_under_3_5",
+    "over_under_4_5",
+    "pb_cor_1x2",
+    "pb_cor_ou_8_75",
+    "pb_cor_ou_9",
+    "pb_cor_ou_t1_2_5",
+    "pb_cor_ou_t1_3_5",
+    "pb_cor_ou_t2_4",
+    "pb_cor_ou_t2_4_5",
+    "pb_y_iou_t1_1_5",
+    "pb_y_iou_t2_1_5",
+    "pb_y_ou_3_25",
+    "pb_y_ou_3_5",
+    "pbx_1x2_15m",
+    "pbx_1x2_20m",
+    "pbx_fls_1x2",
+    "pbx_fls_ou_23_5",
+    "pbx_fls_ou_27_5",
+    "pbx_fls_ou_t1_12_5",
+    "pbx_gm_0_15",
+    "pbx_ou_0_15_0_5",
+    "pbx_tgbts_2_5",
+    "pbx_weh"
+   ],
+   "stored_ft": "2-1"
+  },
+  {
+   "id": 902938448,
+   "home": "Hapoel Jerusalem",
+   "away": "Ironi Tiberias",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 19:00",
+   "kickoff_utc": "2027-01-02 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "1x2",
+    "competitor1_over_under_0_5",
+    "competitor2_total_0_5",
+    "over_under_2_5"
+   ]
+  },
+  {
+   "id": 902944300,
+   "home": "Hapoel Bnei Sakhnin",
+   "away": "Hapoel Haifa",
+   "league": "Premier League",
+   "country": "Israel",
+   "sport": "football",
+   "kickoff_eat": "2027-01-02 19:00",
+   "kickoff_utc": "2027-01-02 16:00",
+   "status": "no_result",
+   "needs": [
+    "ft"
+   ],
+   "markets": [
+    "both_teams_to_score",
+    "competitor1_over_under_0_5"
+   ]
   }
  ]
 }

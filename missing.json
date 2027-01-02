@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-02 06:41",
+ "updated_utc": "2027-01-02 08:26",
  "count": 8,
  "matches": [
   {
@@ -167,13 +167,11 @@
     "ht"
    ],
    "markets": [
-    "1st_half_double_chance",
     "1st_half_over_under_0_5",
     "1x2",
     "3_way",
     "both_teams_to_score",
     "competitor1_over_under_0_5",
-    "competitor1_over_under_2_5",
     "competitor1_over_under_4_5",
     "dc",
     "double_chance",
